@@ -1,0 +1,14 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1511,1519,1526-1527]
+Job Nodes List: gl[1511,1519,1526-1527]
+Master node is gl1511
+Preparing from start...
+mkdir: cannot create directory ‘/tmpssd’: Permission denied
+srun: error: gl1527: task 3: Exited with exit code 1
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: got SIGCONT
+slurmstepd: error: *** STEP 32212307.0 ON gl1511 CANCELLED AT 2025-09-09T08:32:47 ***
+slurmstepd: error: *** JOB 32212307 ON gl1511 CANCELLED AT 2025-09-09T08:32:47 ***
+srun: forcing job termination

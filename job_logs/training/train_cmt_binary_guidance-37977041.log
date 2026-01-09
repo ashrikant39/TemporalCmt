@@ -1,0 +1,8 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1505,1510,1513,1526]
+Job Nodes List: gl[1505,1510,1513,1526]
+Master node is gl1505
+RDZV_ENDPOINT=10.164.10.5
+srun: fatal: SLURM_MEM_PER_CPU, SLURM_MEM_PER_GPU, and SLURM_MEM_PER_NODE are mutually exclusive.

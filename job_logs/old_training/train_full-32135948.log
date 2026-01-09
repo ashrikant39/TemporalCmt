@@ -1,0 +1,17 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1503-1505,1517]
+Job Nodes List: gl[1503-1505,1517]
+Master node is gl1503
+Traceback (most recent call last):
+  File "/home/ashri/CMT/tools/create_data.py", line 5, in <module>
+    from data_converter import nuscenes_converter
+  File "/home/ashri/CMT/tools/data_converter/nuscenes_converter.py", line 7, in <module>
+    import mmcv
+ModuleNotFoundError: No module named 'mmcv'
+srun: error: gl1503: task 0: Exited with exit code 1
+srun: got SIGCONT
+slurmstepd: error: *** JOB 32135948 ON gl1503 CANCELLED AT 2025-09-08T07:30:27 ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: forcing job termination

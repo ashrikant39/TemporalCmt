@@ -1,0 +1,2636 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1701,1715-1717]
+Job Nodes List: gl[1701,1715-1717]
+Master node is gl1701
+RDZV_ENDPOINT=10.164.15.31
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 33735791
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.15.31
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 33735791
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.15.31
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 33735791
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.15.31
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 33735791
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.15.31
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_5ts3c92u/33735791_g4pnd7x1
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_5jwn4tlx/33735791_ty5q3ae9
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_xyo5oyxm/33735791_l84jt555
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_udy9h9w9/33735791_1c2kh1s7
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1701.arc-ts.umich.edu
+  master_port=59535
+  group_rank=0
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[0]
+  global_ranks=[0]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_5ts3c92u/33735791_g4pnd7x1/attempt_0/0/error.json
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1701.arc-ts.umich.edu
+  master_port=59535
+  group_rank=2
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[2]
+  global_ranks=[2]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1701.arc-ts.umich.edu
+  master_port=59535
+  group_rank=1
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[1]
+  global_ranks=[1]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1701.arc-ts.umich.edu
+  master_port=59535
+  group_rank=3
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[3]
+  global_ranks=[3]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_udy9h9w9/33735791_1c2kh1s7/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_xyo5oyxm/33735791_l84jt555/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_5jwn4tlx/33735791_ty5q3ae9/attempt_0/0/error.json
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:59535 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1701.arc-ts.umich.edu]:59535 (errno: 97 - Address family not supported by protocol).
+2025-10-04 19:33:57,456 - mmdet - INFO - Environment info:
+------------------------------------------------------------
+sys.platform: linux
+Python: 3.8.20 (default, Oct  3 2024, 15:24:27) [GCC 11.2.0]
+CUDA available: True
+GPU 0: NVIDIA L40S
+CUDA_HOME: None
+GCC: gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-26)
+PyTorch: 1.12.0
+PyTorch compiling details: PyTorch built with:
+  - GCC 9.3
+  - C++ Version: 201402
+  - Intel(R) oneAPI Math Kernel Library Version 2023.1-Product Build 20230303 for Intel(R) 64 architecture applications
+  - Intel(R) MKL-DNN v2.6.0 (Git Hash 52b5f107dd9cf10910aaa19cb47f3abf9b349815)
+  - OpenMP 201511 (a.k.a. OpenMP 4.5)
+  - LAPACK is enabled (usually provided by MKL)
+  - NNPACK is enabled
+  - CPU capability usage: AVX2
+  - CUDA Runtime 11.3
+  - NVCC architecture flags: -gencode;arch=compute_37,code=sm_37;-gencode;arch=compute_50,code=sm_50;-gencode;arch=compute_60,code=sm_60;-gencode;arch=compute_61,code=sm_61;-gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_37,code=compute_37
+  - CuDNN 8.3.2  (built against CUDA 11.5)
+  - Magma 2.5.2
+  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CUDA_VERSION=11.3, CUDNN_VERSION=8.3.2, CXX_COMPILER=/opt/rh/devtoolset-9/root/usr/bin/c++, CXX_FLAGS= -Wno-deprecated -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -fopenmp -DNDEBUG -DUSE_KINETO -DUSE_FBGEMM -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -DEDGE_PROFILER_USE_KINETO -O2 -fPIC -Wno-narrowing -Wall -Wextra -Werror=return-type -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-unused-local-typedefs -Wno-strict-overflow -Wno-strict-aliasing -Wno-error=deprecated-declarations -Wno-stringop-overflow -Wno-psabi -Wno-error=pedantic -Wno-error=redundant-decls -Wno-error=old-style-cast -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Werror=cast-function-type -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_VERSION=1.12.0, USE_CUDA=ON, USE_CUDNN=ON, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_MKL=ON, USE_MKLDNN=OFF, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, 
+
+TorchVision: 0.13.0
+OpenCV: 4.11.0
+MMCV: 1.5.2
+MMCV Compiler: GCC 8.5
+MMCV CUDA Compiler: 11.3
+MMDetection: 2.24.0
+MMSegmentation: 0.29.1
+MMDetection3D: 1.0.0rc6+5bf8fb2
+spconv2.0: True
+------------------------------------------------------------
+
+2025-10-04 19:33:59,305 - mmdet - INFO - Distributed training: True
+2025-10-04 19:34:01,031 - mmdet - INFO - Config:
+plugin = True
+plugin_dir = 'projects/mmdet3d_plugin/'
+point_cloud_range = [-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]
+class_names = [
+    'car', 'truck', 'construction_vehicle', 'bus', 'trailer', 'barrier',
+    'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+]
+voxel_size = [0.075, 0.075, 0.2]
+out_size_factor = 8
+num_frames = 5
+num_prev_queries_used = 25
+dataset_type = 'TemporalNuScenesDataset'
+data_root = 'data/nuscenes/'
+features_root = 'data/nuscenes/nuscenes-cmt-queryFeats/'
+file_client_args = dict(backend='disk')
+input_modality = dict(
+    use_lidar=True,
+    use_camera=True,
+    use_radar=False,
+    use_map=False,
+    use_external=False)
+img_norm_cfg = dict(
+    mean=[103.53, 116.28, 123.675], std=[57.375, 57.12, 58.395], to_rgb=False)
+ida_aug_conf = dict(
+    resize_lim=(0.94, 1.25),
+    final_dim=(640, 1600),
+    bot_pct_lim=(0.0, 0.0),
+    rot_lim=(0.0, 0.0),
+    H=900,
+    W=1600,
+    rand_flip=True)
+train_pipeline = [
+    dict(
+        type='LoadPointsFromFile',
+        coord_type='LIDAR',
+        load_dim=5,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(
+        type='LoadPointsFromMultiSweeps',
+        sweeps_num=10,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(type='LoadMultiViewImageFromFiles'),
+    dict(
+        type='LoadMultiFeaturesFromFile',
+        num_frames=5,
+        file_client_args=dict(backend='disk')),
+    dict(type='LoadAnnotations3D', with_bbox_3d=True, with_label_3d=True),
+    dict(
+        type='GlobalRotScaleTransAll',
+        rot_range=[0, 0],
+        scale_ratio_range=[1.0, 1.0],
+        translation_std=[0, 0, 0]),
+    dict(
+        type='ObjectRangeFilter',
+        point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+    dict(
+        type='ObjectNameFilter',
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ]),
+    dict(
+        type='ResizeCropFlipImage',
+        data_aug_conf=dict(
+            resize_lim=(0.94, 1.25),
+            final_dim=(640, 1600),
+            bot_pct_lim=(0.0, 0.0),
+            rot_lim=(0.0, 0.0),
+            H=900,
+            W=1600,
+            rand_flip=True),
+        training=True),
+    dict(
+        type='NormalizeMultiviewImage',
+        mean=[103.53, 116.28, 123.675],
+        std=[57.375, 57.12, 58.395],
+        to_rgb=False),
+    dict(type='PadMultiViewImage', size_divisor=32),
+    dict(
+        type='DefaultFormatBundle3D',
+        class_names=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ]),
+    dict(
+        type='Collect3D',
+        keys=[
+            'points', 'img', 'gt_bboxes_3d', 'gt_labels_3d', 'queries',
+            'pred_results', 'reference'
+        ],
+        meta_keys=('filename', 'ori_shape', 'img_shape', 'lidar2img',
+                   'depth2img', 'cam2img', 'pad_shape', 'scale_factor', 'flip',
+                   'pcd_horizontal_flip', 'pcd_vertical_flip', 'box_mode_3d',
+                   'box_type_3d', 'img_norm_cfg', 'pcd_trans', 'sample_idx',
+                   'pcd_scale_factor', 'pcd_rotation', 'pts_filename',
+                   'transformation_3d_flow', 'rot_degree', 'gt_bboxes_3d',
+                   'gt_labels_3d', 'prev_sample_idx', 'timestamp', 'poses'))
+]
+test_pipeline = [
+    dict(
+        type='LoadPointsFromFile',
+        coord_type='LIDAR',
+        load_dim=5,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(
+        type='LoadPointsFromMultiSweeps',
+        sweeps_num=10,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(type='LoadMultiViewImageFromFiles'),
+    dict(
+        type='LoadMultiFeaturesFromFile',
+        num_frames=5,
+        file_client_args=dict(backend='disk')),
+    dict(
+        type='MultiScaleFlipAug3D',
+        img_scale=(1333, 800),
+        pts_scale_ratio=1,
+        flip=False,
+        transforms=[
+            dict(
+                type='GlobalRotScaleTrans',
+                rot_range=[0, 0],
+                scale_ratio_range=[1.0, 1.0],
+                translation_std=[0, 0, 0]),
+            dict(type='RandomFlip3D'),
+            dict(
+                type='ResizeCropFlipImage',
+                data_aug_conf=dict(
+                    resize_lim=(0.94, 1.25),
+                    final_dim=(640, 1600),
+                    bot_pct_lim=(0.0, 0.0),
+                    rot_lim=(0.0, 0.0),
+                    H=900,
+                    W=1600,
+                    rand_flip=True),
+                training=False),
+            dict(
+                type='NormalizeMultiviewImage',
+                mean=[103.53, 116.28, 123.675],
+                std=[57.375, 57.12, 58.395],
+                to_rgb=False),
+            dict(type='PadMultiViewImage', size_divisor=32),
+            dict(
+                type='DefaultFormatBundle3D',
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='Collect3D',
+                keys=['points', 'img', 'queries', 'pred_results', 'reference'],
+                meta_keys=('filename', 'ori_shape', 'img_shape', 'lidar2img',
+                           'depth2img', 'cam2img', 'pad_shape', 'scale_factor',
+                           'flip', 'pcd_horizontal_flip', 'pcd_vertical_flip',
+                           'box_mode_3d', 'box_type_3d', 'img_norm_cfg',
+                           'pcd_trans', 'sample_idx', 'pcd_scale_factor',
+                           'pcd_rotation', 'pts_filename',
+                           'transformation_3d_flow', 'rot_degree',
+                           'prev_sample_idx', 'timestamp', 'poses',
+                           'scene_token'))
+        ])
+]
+data = dict(
+    samples_per_gpu=8,
+    workers_per_gpu=4,
+    train=dict(
+        type='TemporalNuScenesDataset',
+        num_frames=5,
+        data_root='data/nuscenes/',
+        ann_file='data/nuscenes/nuscenes_infos_train.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadPointsFromFile',
+                coord_type='LIDAR',
+                load_dim=5,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(
+                type='LoadPointsFromMultiSweeps',
+                sweeps_num=10,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(type='LoadMultiViewImageFromFiles'),
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=5,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='LoadAnnotations3D',
+                with_bbox_3d=True,
+                with_label_3d=True),
+            dict(
+                type='GlobalRotScaleTransAll',
+                rot_range=[0, 0],
+                scale_ratio_range=[1.0, 1.0],
+                translation_std=[0, 0, 0]),
+            dict(
+                type='ObjectRangeFilter',
+                point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+            dict(
+                type='ObjectNameFilter',
+                classes=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='ResizeCropFlipImage',
+                data_aug_conf=dict(
+                    resize_lim=(0.94, 1.25),
+                    final_dim=(640, 1600),
+                    bot_pct_lim=(0.0, 0.0),
+                    rot_lim=(0.0, 0.0),
+                    H=900,
+                    W=1600,
+                    rand_flip=True),
+                training=True),
+            dict(
+                type='NormalizeMultiviewImage',
+                mean=[103.53, 116.28, 123.675],
+                std=[57.375, 57.12, 58.395],
+                to_rgb=False),
+            dict(type='PadMultiViewImage', size_divisor=32),
+            dict(
+                type='DefaultFormatBundle3D',
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='Collect3D',
+                keys=[
+                    'points', 'img', 'gt_bboxes_3d', 'gt_labels_3d', 'queries',
+                    'pred_results', 'reference'
+                ],
+                meta_keys=('filename', 'ori_shape', 'img_shape', 'lidar2img',
+                           'depth2img', 'cam2img', 'pad_shape', 'scale_factor',
+                           'flip', 'pcd_horizontal_flip', 'pcd_vertical_flip',
+                           'box_mode_3d', 'box_type_3d', 'img_norm_cfg',
+                           'pcd_trans', 'sample_idx', 'pcd_scale_factor',
+                           'pcd_rotation', 'pts_filename',
+                           'transformation_3d_flow', 'rot_degree',
+                           'gt_bboxes_3d', 'gt_labels_3d', 'prev_sample_idx',
+                           'timestamp', 'poses'))
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=True,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=False,
+        features_root='data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'),
+    val=dict(
+        type='TemporalNuScenesDataset',
+        num_frames=5,
+        data_root='data/nuscenes/',
+        ann_file='data/nuscenes/nuscenes_infos_val.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadPointsFromFile',
+                coord_type='LIDAR',
+                load_dim=5,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(
+                type='LoadPointsFromMultiSweeps',
+                sweeps_num=10,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(type='LoadMultiViewImageFromFiles'),
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=5,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='MultiScaleFlipAug3D',
+                img_scale=(1333, 800),
+                pts_scale_ratio=1,
+                flip=False,
+                transforms=[
+                    dict(
+                        type='GlobalRotScaleTrans',
+                        rot_range=[0, 0],
+                        scale_ratio_range=[1.0, 1.0],
+                        translation_std=[0, 0, 0]),
+                    dict(type='RandomFlip3D'),
+                    dict(
+                        type='ResizeCropFlipImage',
+                        data_aug_conf=dict(
+                            resize_lim=(0.94, 1.25),
+                            final_dim=(640, 1600),
+                            bot_pct_lim=(0.0, 0.0),
+                            rot_lim=(0.0, 0.0),
+                            H=900,
+                            W=1600,
+                            rand_flip=True),
+                        training=False),
+                    dict(
+                        type='NormalizeMultiviewImage',
+                        mean=[103.53, 116.28, 123.675],
+                        std=[57.375, 57.12, 58.395],
+                        to_rgb=False),
+                    dict(type='PadMultiViewImage', size_divisor=32),
+                    dict(
+                        type='DefaultFormatBundle3D',
+                        class_names=[
+                            'car', 'truck', 'construction_vehicle', 'bus',
+                            'trailer', 'barrier', 'motorcycle', 'bicycle',
+                            'pedestrian', 'traffic_cone'
+                        ]),
+                    dict(
+                        type='Collect3D',
+                        keys=[
+                            'points', 'img', 'queries', 'pred_results',
+                            'reference'
+                        ],
+                        meta_keys=('filename', 'ori_shape', 'img_shape',
+                                   'lidar2img', 'depth2img', 'cam2img',
+                                   'pad_shape', 'scale_factor', 'flip',
+                                   'pcd_horizontal_flip', 'pcd_vertical_flip',
+                                   'box_mode_3d', 'box_type_3d',
+                                   'img_norm_cfg', 'pcd_trans', 'sample_idx',
+                                   'pcd_scale_factor', 'pcd_rotation',
+                                   'pts_filename', 'transformation_3d_flow',
+                                   'rot_degree', 'prev_sample_idx',
+                                   'timestamp', 'poses', 'scene_token'))
+                ])
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=True,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=True,
+        features_root='data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'),
+    test=dict(
+        type='TemporalNuScenesDataset',
+        num_frames=5,
+        data_root='data/nuscenes/',
+        ann_file='data/nuscenes/nuscenes_infos_val.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadPointsFromFile',
+                coord_type='LIDAR',
+                load_dim=5,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(
+                type='LoadPointsFromMultiSweeps',
+                sweeps_num=10,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(type='LoadMultiViewImageFromFiles'),
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=5,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='MultiScaleFlipAug3D',
+                img_scale=(1333, 800),
+                pts_scale_ratio=1,
+                flip=False,
+                transforms=[
+                    dict(
+                        type='GlobalRotScaleTrans',
+                        rot_range=[0, 0],
+                        scale_ratio_range=[1.0, 1.0],
+                        translation_std=[0, 0, 0]),
+                    dict(type='RandomFlip3D'),
+                    dict(
+                        type='ResizeCropFlipImage',
+                        data_aug_conf=dict(
+                            resize_lim=(0.94, 1.25),
+                            final_dim=(640, 1600),
+                            bot_pct_lim=(0.0, 0.0),
+                            rot_lim=(0.0, 0.0),
+                            H=900,
+                            W=1600,
+                            rand_flip=True),
+                        training=False),
+                    dict(
+                        type='NormalizeMultiviewImage',
+                        mean=[103.53, 116.28, 123.675],
+                        std=[57.375, 57.12, 58.395],
+                        to_rgb=False),
+                    dict(type='PadMultiViewImage', size_divisor=32),
+                    dict(
+                        type='DefaultFormatBundle3D',
+                        class_names=[
+                            'car', 'truck', 'construction_vehicle', 'bus',
+                            'trailer', 'barrier', 'motorcycle', 'bicycle',
+                            'pedestrian', 'traffic_cone'
+                        ]),
+                    dict(
+                        type='Collect3D',
+                        keys=[
+                            'points', 'img', 'queries', 'pred_results',
+                            'reference'
+                        ],
+                        meta_keys=('filename', 'ori_shape', 'img_shape',
+                                   'lidar2img', 'depth2img', 'cam2img',
+                                   'pad_shape', 'scale_factor', 'flip',
+                                   'pcd_horizontal_flip', 'pcd_vertical_flip',
+                                   'box_mode_3d', 'box_type_3d',
+                                   'img_norm_cfg', 'pcd_trans', 'sample_idx',
+                                   'pcd_scale_factor', 'pcd_rotation',
+                                   'pts_filename', 'transformation_3d_flow',
+                                   'rot_degree', 'prev_sample_idx',
+                                   'timestamp', 'poses', 'scene_token'))
+                ])
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=True,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=True,
+        features_root='data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'))
+model = dict(
+    type='TemporalCmtDetector',
+    use_grid_mask=True,
+    init_cfg=dict(
+        model_init='work_dir/verified_init_weights/cmt_qtnet_frames5.pth'),
+    img_backbone=dict(
+        type='VoVNet',
+        spec_name='V-99-eSE',
+        norm_eval=True,
+        frozen_stages=-1,
+        input_ch=3,
+        out_features=('stage4', 'stage5')),
+    img_neck=dict(
+        type='CPFPN', in_channels=[768, 1024], out_channels=256, num_outs=2),
+    pts_voxel_layer=dict(
+        num_point_features=5,
+        max_num_points=10,
+        voxel_size=[0.075, 0.075, 0.2],
+        max_voxels=(120000, 160000),
+        point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+    pts_voxel_encoder=dict(type='HardSimpleVFE', num_features=5),
+    pts_middle_encoder=dict(
+        type='SparseEncoder',
+        in_channels=5,
+        sparse_shape=[41, 1440, 1440],
+        output_channels=128,
+        order=('conv', 'norm', 'act'),
+        encoder_channels=((16, 16, 32), (32, 32, 64), (64, 64, 128), (128,
+                                                                      128)),
+        encoder_paddings=((0, 0, 1), (0, 0, 1), (0, 0, [0, 1, 1]), (0, 0)),
+        block_type='basicblock'),
+    pts_backbone=dict(
+        type='SECOND',
+        in_channels=256,
+        out_channels=[128, 256],
+        layer_nums=[5, 5],
+        layer_strides=[1, 2],
+        norm_cfg=dict(type='BN', eps=0.001, momentum=0.01),
+        conv_cfg=dict(type='Conv2d', bias=False)),
+    pts_neck=dict(
+        type='SECONDFPN',
+        in_channels=[128, 256],
+        out_channels=[256, 256],
+        upsample_strides=[1, 2],
+        norm_cfg=dict(type='BN', eps=0.001, momentum=0.01),
+        upsample_cfg=dict(type='deconv', bias=False),
+        use_conv_for_no_stride=True),
+    pts_bbox_head=dict(
+        type='TemporalCmtHead',
+        in_channels=512,
+        hidden_dim=256,
+        downsample_scale=8,
+        num_frames=5,
+        extension=True,
+        num_prev_queries=25,
+        common_heads=dict(
+            center=(2, 2), height=(1, 2), dim=(3, 2), rot=(2, 2), vel=(2, 2)),
+        qtnet_common_heads=dict(
+            center=(2, 3), height=(1, 3), dim=(3, 3), rot=(2, 3), vel=(2, 3)),
+        tasks=[
+            dict(
+                num_class=10,
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ])
+        ],
+        bbox_coder=dict(
+            type='MultiTaskBBoxCoder',
+            post_center_range=[-61.2, -61.2, -10.0, 61.2, 61.2, 10.0],
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            max_num=300,
+            voxel_size=[0.075, 0.075, 0.2],
+            num_classes=10),
+        temporal_bbox_coder=dict(
+            type='MultiTaskBBoxCoder',
+            post_center_range=[-61.2, -61.2, -10.0, 61.2, 61.2, 10.0],
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            max_num=900,
+            voxel_size=[0.075, 0.075, 0.2],
+            num_classes=10),
+        separate_head=dict(
+            type='SeparateTaskHead', init_bias=-2.19, final_kernel=1),
+        transformer=dict(
+            type='CmtTransformer',
+            decoder=dict(
+                type='PETRTransformerDecoder',
+                return_intermediate=True,
+                num_layers=6,
+                transformerlayers=dict(
+                    type='PETRTransformerDecoderLayer',
+                    with_cp=False,
+                    attn_cfgs=[
+                        dict(
+                            type='MultiheadAttention',
+                            embed_dims=256,
+                            num_heads=8,
+                            dropout=0.1),
+                        dict(
+                            type='PETRMultiheadFlashAttention',
+                            embed_dims=256,
+                            num_heads=8,
+                            dropout=0.1)
+                    ],
+                    ffn_cfgs=dict(
+                        type='FFN',
+                        embed_dims=256,
+                        feedforward_channels=1024,
+                        num_fcs=2,
+                        ffn_drop=0.0,
+                        act_cfg=dict(type='ReLU', inplace=True)),
+                    feedforward_channels=1024,
+                    operation_order=('self_attn', 'norm', 'cross_attn', 'norm',
+                                     'ffn', 'norm')))),
+        loss_cls=dict(
+            type='FocalLoss',
+            use_sigmoid=True,
+            gamma=2,
+            alpha=0.25,
+            reduction='mean',
+            loss_weight=2.0),
+        loss_bbox=dict(type='L1Loss', reduction='mean', loss_weight=0.25),
+        loss_heatmap=dict(
+            type='GaussianFocalLoss', reduction='mean', loss_weight=1.0)),
+    train_cfg=dict(
+        pts=dict(
+            dataset='nuScenes',
+            assigner=dict(
+                type='HungarianAssigner3D',
+                cls_cost=dict(type='FocalLossCost', weight=2.0),
+                reg_cost=dict(type='BBox3DL1Cost', weight=0.25),
+                iou_cost=dict(type='IoUCost', weight=0.0),
+                pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+                code_weights=[
+                    2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.2, 0.2
+                ]),
+            pos_weight=-1,
+            gaussian_overlap=0.1,
+            min_radius=2,
+            grid_size=[1440, 1440, 40],
+            voxel_size=[0.075, 0.075, 0.2],
+            out_size_factor=8,
+            code_weights=[2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.2, 0.2],
+            point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0])),
+    test_cfg=dict(
+        pts=dict(
+            dataset='nuScenes',
+            grid_size=[1440, 1440, 40],
+            out_size_factor=8,
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            voxel_size=[0.075, 0.075, 0.2],
+            nms_type=None,
+            nms_thr=0.2,
+            use_rotate_nms=True,
+            max_num=200)))
+optimizer = dict(type='AdamW', lr=1e-05, weight_decay=0.01)
+optimizer_config = dict(
+    type='CustomFp16OptimizerHook',
+    loss_scale='dynamic',
+    grad_clip=dict(max_norm=0.1, norm_type=2),
+    custom_fp16=dict(
+        pts_voxel_encoder=False, pts_middle_encoder=False,
+        pts_bbox_head=False))
+lr_config = dict(
+    policy='cyclic',
+    target_ratio=(8, 0.0001),
+    cyclic_times=1,
+    step_ratio_up=0.4)
+momentum_config = dict(
+    policy='cyclic',
+    target_ratio=(0.8947368421052632, 1),
+    cyclic_times=1,
+    step_ratio_up=0.4)
+total_epochs = 20
+evaluation = dict(interval=5)
+checkpoint_config = dict(interval=5)
+log_config = dict(
+    interval=50,
+    hooks=[dict(type='TextLoggerHook'),
+           dict(type='TensorboardLoggerHook')])
+dist_params = dict(backend='nccl')
+log_level = 'INFO'
+work_dir = 'work_dir/train_temporal_cmt_frames_5'
+load_from = None
+resume_from = None
+workflow = [('train', 1)]
+gpu_ids = range(0, 4)
+find_unused_parameters = True
+
+2025-10-04 19:34:01,032 - mmdet - INFO - Set random seed to 0, deterministic: False
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+2025-10-04 19:34:05,527 - mmdet - INFO - Model:
+TemporalCmtDetector(
+  (pts_voxel_encoder): HardSimpleVFE()
+  (pts_middle_encoder): SparseEncoder(
+    (conv_input): SparseSequential(
+      (0): SubMConv3d(5, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+      (1): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+    )
+    (encoder_layers): SparseSequential(
+      (encoder_layer1): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (2): SparseSequential(
+          (0): SparseConv3d(16, 32, kernel_size=[3, 3, 3], stride=[2, 2, 2], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (1): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (2): ReLU(inplace=True)
+        )
+      )
+      (encoder_layer2): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (2): SparseSequential(
+          (0): SparseConv3d(32, 64, kernel_size=[3, 3, 3], stride=[2, 2, 2], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (1): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (2): ReLU(inplace=True)
+        )
+      )
+      (encoder_layer3): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (2): SparseSequential(
+          (0): SparseConv3d(64, 128, kernel_size=[3, 3, 3], stride=[2, 2, 2], padding=[0, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (2): ReLU(inplace=True)
+        )
+      )
+      (encoder_layer4): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+      )
+    )
+    (conv_out): SparseSequential(
+      (0): SparseConv3d(128, 128, kernel_size=[3, 1, 1], stride=[2, 1, 1], padding=[0, 0, 0], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+      (1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+    )
+  )
+  (pts_backbone): SECOND(
+    (blocks): ModuleList(
+      (0): Sequential(
+        (0): Conv2d(256, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (1): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+        (3): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (4): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (5): ReLU(inplace=True)
+        (6): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (7): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (8): ReLU(inplace=True)
+        (9): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (10): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (11): ReLU(inplace=True)
+        (12): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (13): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (14): ReLU(inplace=True)
+        (15): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (16): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (17): ReLU(inplace=True)
+      )
+      (1): Sequential(
+        (0): Conv2d(128, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+        (1): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+        (3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (4): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (5): ReLU(inplace=True)
+        (6): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (7): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (8): ReLU(inplace=True)
+        (9): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (10): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (11): ReLU(inplace=True)
+        (12): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (13): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (14): ReLU(inplace=True)
+        (15): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (16): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (17): ReLU(inplace=True)
+      )
+    )
+  )
+  init_cfg={'type': 'Kaiming', 'layer': 'Conv2d'}
+  (pts_neck): SECONDFPN(
+    (deblocks): ModuleList(
+      (0): Sequential(
+        (0): Conv2d(128, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (1): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+      )
+      (1): Sequential(
+        (0): ConvTranspose2d(256, 256, kernel_size=(2, 2), stride=(2, 2), bias=False)
+        (1): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+      )
+    )
+  )
+  init_cfg=[{'type': 'Kaiming', 'layer': 'ConvTranspose2d'}, {'type': 'Constant', 'layer': 'NaiveSyncBatchNorm2d', 'val': 1.0}]
+  (pts_bbox_head): TemporalCmtHead(
+    (loss_cls): FocalLoss()
+    (loss_bbox): L1Loss()
+    (loss_heatmap): GaussianFocalLoss()
+    (shared_conv): ConvModule(
+      (conv): Conv2d(512, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (activate): ReLU(inplace=True)
+    )
+    (transformer): CmtTransformer(
+      (decoder): PETRTransformerDecoder(
+        (layers): ModuleList(
+          (0): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (1): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (2): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (3): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (4): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (5): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+        )
+        (post_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+    (reference_points): Embedding(900, 3)
+    (bev_embedding): Sequential(
+      (0): Linear(in_features=512, out_features=256, bias=True)
+      (1): ReLU(inplace=True)
+      (2): Linear(in_features=256, out_features=256, bias=True)
+    )
+    (rv_embedding): Sequential(
+      (0): Linear(in_features=192, out_features=1024, bias=True)
+      (1): ReLU(inplace=True)
+      (2): Linear(in_features=1024, out_features=256, bias=True)
+    )
+    (task_heads): ModuleList(
+      (0): SeparateTaskHead(
+        (center): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (height): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 6, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (dim): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 18, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (rot): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (vel): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (cls_logits): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 60, kernel_size=(1,), stride=(1,), groups=6)
+        )
+      )
+      init_cfg={'type': 'Kaiming', 'layer': 'Conv1d'}
+    )
+    (mtm_decoder): ModuleList(
+      (0): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+    (fuse_query): ModuleList(
+      (0): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (1): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (2): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (3): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (4): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (5): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+    )
+    (qtnet_task_heads): ModuleList(
+      (0): SeparateTaskHead(
+        (center): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (height): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 6, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (dim): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 18, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (rot): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (vel): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (cls_logits): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 60, kernel_size=(1,), stride=(1,), groups=6)
+        )
+      )
+      init_cfg={'type': 'Kaiming', 'layer': 'Conv1d'}
+    )
+  )
+  (img_backbone): VoVNet(
+    (stem): Sequential(
+      (stem_1/conv): Conv2d(3, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (stem_1/norm): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (stem_1/relu): ReLU(inplace=True)
+      (stem_2/conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (stem_2/norm): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (stem_2/relu): ReLU(inplace=True)
+      (stem_3/conv): Conv2d(64, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (stem_3/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (stem_3/relu): ReLU(inplace=True)
+    )
+    (stage2): _OSA_stage(
+      (OSA2_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA2_1_0/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_0/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA2_1_1/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_1/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA2_1_2/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_2/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA2_1_3/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_3/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA2_1_4/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_4/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA2_1_concat/conv): Conv2d(768, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA2_1_concat/norm): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA2_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+    (stage3): _OSA_stage(
+      (Pooling): MaxPool2d(kernel_size=3, stride=2, padding=0, dilation=1, ceil_mode=True)
+      (OSA3_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA3_1_0/conv): Conv2d(256, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_0/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA3_1_1/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_1/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA3_1_2/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_2/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA3_1_3/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_3/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA3_1_4/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_4/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA3_1_concat/conv): Conv2d(1056, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA3_1_concat/norm): BatchNorm2d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA3_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(512, 512, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA3_2): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA3_2_0/conv): Conv2d(512, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_0/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA3_2_1/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_1/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA3_2_2/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_2/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA3_2_3/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_3/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA3_2_4/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_4/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA3_2_concat/conv): Conv2d(1312, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA3_2_concat/norm): BatchNorm2d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA3_2_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(512, 512, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA3_3): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA3_3_0/conv): Conv2d(512, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_0/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA3_3_1/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_1/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA3_3_2/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_2/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA3_3_3/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_3/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA3_3_4/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_4/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA3_3_concat/conv): Conv2d(1312, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA3_3_concat/norm): BatchNorm2d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA3_3_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(512, 512, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+    (stage4): _OSA_stage(
+      (Pooling): MaxPool2d(kernel_size=3, stride=2, padding=0, dilation=1, ceil_mode=True)
+      (OSA4_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_1_0/conv): Conv2d(512, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_1_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_1_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_1_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_1_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_1_concat/conv): Conv2d(1472, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_1_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_2): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_2_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_2_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_2_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_2_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_2_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_2_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_2_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_2_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_3): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_3_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_3_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_3_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_3_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_3_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_3_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_3_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_3_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_4): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_4_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_4_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_4_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_4_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_4_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_4_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_4_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_4_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_5): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_5_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_5_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_5_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_5_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_5_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_5_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_5_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_5_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_6): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_6_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_6_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_6_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_6_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_6_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_6_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_6_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_6_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_7): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_7_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_7_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_7_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_7_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_7_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_7_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_7_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_7_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_8): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_8_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_8_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_8_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_8_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_8_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_8_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_8_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_8_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_9): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_9_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_9_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_9_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_9_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_9_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_9_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_9_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_9_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+    (stage5): _OSA_stage(
+      (Pooling): MaxPool2d(kernel_size=3, stride=2, padding=0, dilation=1, ceil_mode=True)
+      (OSA5_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA5_1_0/conv): Conv2d(768, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_0/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA5_1_1/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_1/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA5_1_2/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_2/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA5_1_3/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_3/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA5_1_4/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_4/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA5_1_concat/conv): Conv2d(1888, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA5_1_concat/norm): BatchNorm2d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA5_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(1024, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA5_2): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA5_2_0/conv): Conv2d(1024, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_0/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA5_2_1/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_1/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA5_2_2/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_2/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA5_2_3/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_3/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA5_2_4/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_4/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA5_2_concat/conv): Conv2d(2144, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA5_2_concat/norm): BatchNorm2d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA5_2_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(1024, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA5_3): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA5_3_0/conv): Conv2d(1024, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_0/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA5_3_1/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_1/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA5_3_2/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_2/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA5_3_3/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_3/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA5_3_4/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_4/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA5_3_concat/conv): Conv2d(2144, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA5_3_concat/norm): BatchNorm2d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA5_3_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(1024, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+  )
+  (img_neck): CPFPN(
+    (lateral_convs): ModuleList(
+      (0): ConvModule(
+        (conv): Conv2d(768, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (1): ConvModule(
+        (conv): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+    )
+    (fpn_convs): ModuleList(
+      (0): ConvModule(
+        (conv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+    )
+  )
+  init_cfg={'type': 'Xavier', 'layer': 'Conv2d', 'distribution': 'uniform'}
+  (grid_mask): GridMask()
+  (pts_voxel_layer): SPConvVoxelization(voxel_size=[0.075 0.075 0.2  ], point_cloud_range=[-54. -54.  -5.  54.  54.   3.], max_num_points=10, max_voxels=(120000, 160000), num_point_features=5)
+)
+init_cfg={'model_init': 'work_dir/verified_init_weights/cmt_qtnet_frames5.pth'}
+gl1701:462749:462749 [0] NCCL INFO Bootstrap : Using ib0:10.255.58.106<0>
+gl1701:462749:462749 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1701:462749:462749 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.58.106<0>
+gl1701:462749:462749 [0] NCCL INFO Using network IB
+NCCL version 2.10.3+cuda11.3
+gl1716:1397737:1397737 [0] NCCL INFO Bootstrap : Using ib0:10.255.58.121<0>
+gl1715:2603158:2603158 [0] NCCL INFO Bootstrap : Using ib0:10.255.58.120<0>
+gl1717:185059:185059 [0] NCCL INFO Bootstrap : Using ib0:10.255.58.122<0>
+gl1716:1397737:1397737 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1715:2603158:2603158 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1717:185059:185059 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1717:185059:185059 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.58.122<0>
+gl1717:185059:185059 [0] NCCL INFO Using network IB
+gl1716:1397737:1397737 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.58.121<0>
+gl1716:1397737:1397737 [0] NCCL INFO Using network IB
+gl1715:2603158:2603158 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.58.120<0>
+gl1715:2603158:2603158 [0] NCCL INFO Using network IB
+gl1701:462749:462858 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+gl1701:462749:462858 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+gl1701:462749:462858 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+gl1701:462749:462858 [0] NCCL INFO Setting affinity for GPU 0 to 1e,00000000
+gl1715:2603158:2603269 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+gl1717:185059:185173 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+gl1715:2603158:2603269 [0] NCCL INFO Setting affinity for GPU 0 to c5,00000000
+gl1716:1397737:1397856 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+gl1717:185059:185173 [0] NCCL INFO Setting affinity for GPU 0 to 0f00,00000000
+gl1716:1397737:1397856 [0] NCCL INFO Setting affinity for GPU 0 to 0f,00000000
+gl1701:462749:462858 [0] NCCL INFO Channel 00 : 3[cc000] -> 0[b4000] [receive] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 00 : 1[b3000] -> 2[b3000] [receive] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 00 : 0[b4000] -> 1[b3000] [receive] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 00 : 2[b3000] -> 3[cc000] [receive] via NET/IB/0
+gl1701:462749:462858 [0] NCCL INFO Channel 01 : 3[cc000] -> 0[b4000] [receive] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 01 : 1[b3000] -> 2[b3000] [receive] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 01 : 0[b4000] -> 1[b3000] [receive] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 01 : 2[b3000] -> 3[cc000] [receive] via NET/IB/0
+gl1701:462749:462858 [0] NCCL INFO Channel 00 : 0[b4000] -> 1[b3000] [send] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 00 : 2[b3000] -> 3[cc000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 00 : 1[b3000] -> 2[b3000] [send] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 00 : 3[cc000] -> 0[b4000] [send] via NET/IB/0
+gl1701:462749:462858 [0] NCCL INFO Channel 01 : 0[b4000] -> 1[b3000] [send] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 01 : 2[b3000] -> 3[cc000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 01 : 1[b3000] -> 2[b3000] [send] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 01 : 3[cc000] -> 0[b4000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Connected all rings
+gl1716:1397737:1397856 [0] NCCL INFO Connected all rings
+gl1701:462749:462858 [0] NCCL INFO Connected all rings
+gl1717:185059:185173 [0] NCCL INFO Connected all rings
+gl1715:2603158:2603269 [0] NCCL INFO Channel 01 : 3[cc000] -> 1[b3000] [receive] via NET/IB/0
+gl1701:462749:462858 [0] NCCL INFO Channel 00 : 2[b3000] -> 0[b4000] [receive] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 00 : 0[b4000] -> 2[b3000] [receive] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 01 : 1[b3000] -> 3[cc000] [receive] via NET/IB/0
+gl1701:462749:462858 [0] NCCL INFO Channel 00 : 0[b4000] -> 2[b3000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 01 : 1[b3000] -> 3[cc000] [send] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 00 : 2[b3000] -> 0[b4000] [send] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 01 : 3[cc000] -> 1[b3000] [send] via NET/IB/0
+gl1701:462749:462858 [0] NCCL INFO Channel 01 : 1[b3000] -> 0[b4000] [receive] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 00 : 3[cc000] -> 2[b3000] [receive] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Channel 00 : 3[cc000] -> 2[b3000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 00 : 2[b3000] -> 1[b3000] [receive] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 00 : 2[b3000] -> 1[b3000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 01 : 2[b3000] -> 1[b3000] [receive] via NET/IB/0
+gl1716:1397737:1397856 [0] NCCL INFO Channel 01 : 2[b3000] -> 1[b3000] [send] via NET/IB/0
+gl1715:2603158:2603269 [0] NCCL INFO Channel 01 : 1[b3000] -> 0[b4000] [send] via NET/IB/0
+gl1717:185059:185173 [0] NCCL INFO Connected all trees
+gl1717:185059:185173 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1717:185059:185173 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1717:185059:185173 [0] NCCL INFO comm 0x153468003060 rank 3 nranks 4 cudaDev 0 busId cc000 - Init COMPLETE
+gl1701:462749:462858 [0] NCCL INFO Connected all trees
+gl1701:462749:462858 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1701:462749:462858 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1701:462749:462858 [0] NCCL INFO comm 0x1463ec003060 rank 0 nranks 4 cudaDev 0 busId b4000 - Init COMPLETE
+gl1701:462749:462749 [0] NCCL INFO Launch mode Parallel
+gl1716:1397737:1397856 [0] NCCL INFO Connected all trees
+gl1716:1397737:1397856 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1716:1397737:1397856 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1715:2603158:2603269 [0] NCCL INFO Connected all trees
+gl1715:2603158:2603269 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1716:1397737:1397856 [0] NCCL INFO comm 0x147ca4003060 rank 2 nranks 4 cudaDev 0 busId b3000 - Init COMPLETE
+gl1715:2603158:2603269 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1715:2603158:2603269 [0] NCCL INFO comm 0x14a5ac003060 rank 1 nranks 4 cudaDev 0 busId b3000 - Init COMPLETE
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:243: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:243: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:243: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:243: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+2025-10-04 19:34:16,581 - mmdet - INFO - Start running, host: ashri@gl1701.arc-ts.umich.edu, work_dir: /home/ashri/TemporalCmt/work_dir/train_temporal_cmt_frames_5
+2025-10-04 19:34:16,581 - mmdet - INFO - Hooks will be executed in the following order:
+before_run:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(ABOVE_NORMAL) CustomFp16OptimizerHook            
+(NORMAL      ) CheckpointHook                     
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_train_epoch:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(NORMAL      ) DistSamplerSeedHook                
+(LOW         ) IterTimerHook                      
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_train_iter:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(LOW         ) IterTimerHook                      
+(LOW         ) DistEvalHook                       
+ -------------------- 
+after_train_iter:
+(ABOVE_NORMAL) CustomFp16OptimizerHook            
+(NORMAL      ) CheckpointHook                     
+(LOW         ) IterTimerHook                      
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+after_train_epoch:
+(NORMAL      ) CheckpointHook                     
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_val_epoch:
+(NORMAL      ) DistSamplerSeedHook                
+(LOW         ) IterTimerHook                      
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_val_iter:
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_val_iter:
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_val_epoch:
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+after_run:
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+2025-10-04 19:34:16,581 - mmdet - INFO - workflow: [('train', 1)], max: 20 epochs
+2025-10-04 19:34:16,584 - mmdet - INFO - Checkpoints will be saved to /home/ashri/TemporalCmt/work_dir/train_temporal_cmt_frames_5 by HardDiskBackend.
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/grid_mask.py:114: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/utils/tensor_numpy.cpp:172.)
+  mask = torch.from_numpy(mask).float().cuda()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/grid_mask.py:114: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/utils/tensor_numpy.cpp:172.)
+  mask = torch.from_numpy(mask).float().cuda()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/grid_mask.py:114: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/utils/tensor_numpy.cpp:172.)
+  mask = torch.from_numpy(mask).float().cuda()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/grid_mask.py:114: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/utils/tensor_numpy.cpp:172.)
+  mask = torch.from_numpy(mask).float().cuda()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:523: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  indices = indices // nc
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:523: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  indices = indices // nc
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:523: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  indices = indices // nc
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:523: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  indices = indices // nc
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+[W reducer.cpp:1251] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[W reducer.cpp:1251] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[W reducer.cpp:1251] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[W reducer.cpp:1251] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py:173: UserWarning: Error detected in MmBackward0. Traceback of forward call that caused the error:
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 51, in train
+    self.run_iter(data_batch, train_mode=True, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 29, in run_iter
+    outputs = self.model.train_step(data_batch, self.optimizer,
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/parallel/distributed.py", line 59, in train_step
+    output = self.module.train_step(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/models/detectors/base.py", line 248, in train_step
+    losses = self(**data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 140, in new_func
+    output = old_func(*new_args, **new_kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 60, in forward
+    return self.forward_train(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 229, in forward_train
+    losses_pts = self.forward_pts_train(pts_feats, img_feats, gt_bboxes_3d,
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 226, in new_func
+    output = old_func(*new_args, **new_kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 272, in forward_pts_train
+    outs, _, _ = self.pts_bbox_head(pts_feats, img_feats, img_metas, [reference], [queries], [pred_results])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 568, in forward
+    return multi_apply(self.forward_single, pts_feats, img_feats, img_metas, reference, queries, pred_results)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/utils/misc.py", line 30, in multi_apply
+    return tuple(map(list, zip(*map_results)))
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 551, in forward_single
+    outs_dec, _ = self.transformer(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/cmt_transformer.py", line 116, in forward
+    out_dec = self.decoder(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/petr_transformer.py", line 365, in forward
+    query = layer(query, *args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/petr_transformer.py", line 476, in forward
+    x = self._forward(
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/petr_transformer.py", line 434, in _forward
+    x = super(PETRTransformerDecoderLayer, self).forward(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/cnn/bricks/transformer.py", line 841, in forward
+    query = self.attentions[attn_index](
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/misc.py", line 340, in new_func
+    output = old_func(*args, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/petr_transformer.py", line 312, in forward
+    out = self.attn(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/attention.py", line 131, in forward
+    q, k, v = _in_projection_packed(q, k, v, self.in_proj_weight, self.in_proj_bias)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/attention.py", line 27, in _in_projection_packed
+    return linear(q, w_q, b_q), linear(k, w_k, b_k), linear(v, w_v, b_v)
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/autograd/python_anomaly_mode.cpp:102.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Traceback (most recent call last):
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 52, in train
+    self.call_hook('after_train_iter')
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/base_runner.py", line 309, in call_hook
+    getattr(hook, fn_name)(self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/hooks/optimizer.py", line 272, in after_train_iter
+    self.loss_scaler.scale(runner.outputs['loss']).backward()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/_tensor.py", line 396, in backward
+    torch.autograd.backward(self, gradient, retain_graph, create_graph, inputs=inputs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py", line 173, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Function 'MmBackward0' returned nan values in its 1th output.
+[E ProcessGroupGloo.cpp:136] Rank 1 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[E ProcessGroupGloo.cpp:136] Rank 2 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py:173: UserWarning: Error detected in torch::autograd::AccumulateGrad. Traceback of forward call that caused the error:
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 226, in train_detector
+    model = MMDistributedDataParallel(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 658, in __init__
+    self._ddp_init_helper(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 724, in _ddp_init_helper
+    self.reducer = dist.Reducer(
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/autograd/python_anomaly_mode.cpp:102.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[E ProcessGroupGloo.cpp:136] Rank 3 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py:173: UserWarning: Error detected in torch::autograd::AccumulateGrad. Traceback of forward call that caused the error:
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 226, in train_detector
+    model = MMDistributedDataParallel(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 658, in __init__
+    self._ddp_init_helper(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 724, in _ddp_init_helper
+    self.reducer = dist.Reducer(
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/autograd/python_anomaly_mode.cpp:102.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py:173: UserWarning: Error detected in torch::autograd::AccumulateGrad. Traceback of forward call that caused the error:
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 226, in train_detector
+    model = MMDistributedDataParallel(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 658, in __init__
+    self._ddp_init_helper(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 724, in _ddp_init_helper
+    self.reducer = dist.Reducer(
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/autograd/python_anomaly_mode.cpp:102.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Traceback (most recent call last):
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+Traceback (most recent call last):
+  File "tools/train.py", line 306, in <module>
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 52, in train
+    self.call_hook('after_train_iter')
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/base_runner.py", line 309, in call_hook
+    getattr(hook, fn_name)(self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/hooks/optimizer.py", line 272, in after_train_iter
+    main()
+  File "tools/train.py", line 283, in main
+    self.loss_scaler.scale(runner.outputs['loss']).backward()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/_tensor.py", line 396, in backward
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    torch.autograd.backward(self, gradient, retain_graph, create_graph, inputs=inputs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py", line 173, in backward
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Rank 2 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+ Original exception: 
+[/opt/conda/conda-bld/pytorch_1656352465323/work/third_party/gloo/gloo/transport/tcp/pair.cc:598] Connection closed by peer [10.164.15.31]:19859
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 52, in train
+    self.call_hook('after_train_iter')
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/base_runner.py", line 309, in call_hook
+    getattr(hook, fn_name)(self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/hooks/optimizer.py", line 272, in after_train_iter
+    self.loss_scaler.scale(runner.outputs['loss']).backward()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/_tensor.py", line 396, in backward
+    torch.autograd.backward(self, gradient, retain_graph, create_graph, inputs=inputs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py", line 173, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Rank 3 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+ Original exception: 
+[/opt/conda/conda-bld/pytorch_1656352465323/work/third_party/gloo/gloo/transport/tcp/pair.cc:598] Connection closed by peer [10.164.15.31]:23438
+Traceback (most recent call last):
+  File "tools/train.py", line 306, in <module>
+    main()
+  File "tools/train.py", line 283, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 52, in train
+    self.call_hook('after_train_iter')
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/base_runner.py", line 309, in call_hook
+    getattr(hook, fn_name)(self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/hooks/optimizer.py", line 272, in after_train_iter
+    self.loss_scaler.scale(runner.outputs['loss']).backward()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/_tensor.py", line 396, in backward
+    torch.autograd.backward(self, gradient, retain_graph, create_graph, inputs=inputs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/autograd/__init__.py", line 173, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Rank 1 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+ Original exception: 
+[/opt/conda/conda-bld/pytorch_1656352465323/work/third_party/gloo/gloo/transport/tcp/pair.cc:598] Connection closed by peer [10.164.15.31]:45976
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 462749) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 1397737) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 2603158) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 185059) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0023651123046875 seconds
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.009540081024169922 seconds
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0010845661163330078 seconds
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 5.009578466415405 seconds
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 1 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 0 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 3 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 2 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-10-04_19:37:46
+  host      : gl1715.arc-ts.umich.edu
+  rank      : 1 (local_rank: 0)
+  exitcode  : 1 (pid: 2603158)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-10-04_19:37:41
+  host      : gl1701.arc-ts.umich.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 462749)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-10-04_19:37:46
+  host      : gl1717.arc-ts.umich.edu
+  rank      : 3 (local_rank: 0)
+  exitcode  : 1 (pid: 185059)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-10-04_19:37:46
+  host      : gl1716.arc-ts.umich.edu
+  rank      : 2 (local_rank: 0)
+  exitcode  : 1 (pid: 1397737)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+srun: error: gl1716: task 2: Exited with exit code 1
+srun: error: gl1715: task 1: Exited with exit code 1
+srun: error: gl1717: task 3: Exited with exit code 1
+srun: error: gl1701: task 0: Exited with exit code 1

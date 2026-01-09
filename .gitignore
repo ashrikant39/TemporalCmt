@@ -1,0 +1,8 @@
+/**/*.png
+/**/*.txt
+/**/*.pkl
+temp_work_dir/
+work_dir/
+commands.sh
+print_model.py
+check_lib.py

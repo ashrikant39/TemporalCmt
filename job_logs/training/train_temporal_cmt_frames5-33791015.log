@@ -1,0 +1,11 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1701,1703-1705]
+Job Nodes List: gl[1701,1703-1705]
+Master node is gl1701
+RDZV_ENDPOINT=10.164.15.31
+ln: failed to create symbolic link './data/nuscenes': No such file or directory
+srun: error: gl1704: task 2: Exited with exit code 1
+ln: failed to create symbolic link './data/nuscenes': No such file or directory
+srun: error: gl1705: task 3: Exited with exit code 1

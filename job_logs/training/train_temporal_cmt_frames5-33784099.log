@@ -1,0 +1,15 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1500,1502-1503,1505]
+Job Nodes List: gl[1500,1502-1503,1505]
+Master node is gl1500
+RDZV_ENDPOINT=10.164.10.0
+slurmstepd: error: execve(): torchrun: No such file or directory
+srun: error: gl1503: task 2: Exited with exit code 2
+slurmstepd: error: execve(): torchrun: No such file or directory
+srun: error: gl1502: task 1: Exited with exit code 2
+slurmstepd: error: execve(): torchrun: No such file or directory
+srun: error: gl1500: task 0: Exited with exit code 2
+slurmstepd: error: execve(): torchrun: No such file or directory
+srun: error: gl1505: task 3: Exited with exit code 2

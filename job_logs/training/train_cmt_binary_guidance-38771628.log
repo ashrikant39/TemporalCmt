@@ -1,0 +1,357 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1502-1505]
+Job Nodes List: gl[1502-1505]
+Master node is gl1502
+RDZV_ENDPOINT=10.164.10.2
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 38771628
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.2
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 38771628
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.2
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 38771628
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.2
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_53rtkmkg/38771628_m4s55o5i
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_vyrgs0f_/38771628_ho4drn_s
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 38771628
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.2
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_4vhn08oj/38771628_y1w_0bhy
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_aynx_ywy/38771628_niz7udxf
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1502.arc-ts.umich.edu
+  master_port=38073
+  group_rank=0
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[0]
+  global_ranks=[0]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1502.arc-ts.umich.edu
+  master_port=38073
+  group_rank=2
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[2]
+  global_ranks=[2]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1502.arc-ts.umich.edu
+  master_port=38073
+  group_rank=1
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[1]
+  global_ranks=[1]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1502.arc-ts.umich.edu
+  master_port=38073
+  group_rank=3
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[3]
+  global_ranks=[3]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_53rtkmkg/38771628_m4s55o5i/attempt_0/0/error.json
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_4vhn08oj/38771628_y1w_0bhy/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_vyrgs0f_/38771628_ho4drn_s/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_aynx_ywy/38771628_niz7udxf/attempt_0/0/error.json
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+tools/train.py:173: UserWarning: `--auto-resume` is only supported when mmdetversion >= 2.20.0 for 3D detection model ormmsegmentation verision >= 0.21.0 for 3Dsegmentation model
+  warnings.warn('`--auto-resume` is only supported when mmdet'
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:38073 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+tools/train.py:173: UserWarning: `--auto-resume` is only supported when mmdetversion >= 2.20.0 for 3D detection model ormmsegmentation verision >= 0.21.0 for 3Dsegmentation model
+  warnings.warn('`--auto-resume` is only supported when mmdet'
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+tools/train.py:173: UserWarning: `--auto-resume` is only supported when mmdetversion >= 2.20.0 for 3D detection model ormmsegmentation verision >= 0.21.0 for 3Dsegmentation model
+  warnings.warn('`--auto-resume` is only supported when mmdet'
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+tools/train.py:173: UserWarning: `--auto-resume` is only supported when mmdetversion >= 2.20.0 for 3D detection model ormmsegmentation verision >= 0.21.0 for 3Dsegmentation model
+  warnings.warn('`--auto-resume` is only supported when mmdet'
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1502.arc-ts.umich.edu]:38073 (errno: 97 - Address family not supported by protocol).
+Total GPUS: 1
+Total GPUS: 1
+Total GPUS: 1
+Total GPUS: 1
+Traceback (most recent call last):
+  File "tools/train.py", line 305, in <module>
+    main()
+  File "tools/train.py", line 209, in main
+Traceback (most recent call last):
+  File "tools/train.py", line 305, in <module>
+    cfg.dump(osp.join(cfg.work_dir, osp.basename(args.config)))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/config.py", line 596, in dump
+    main()
+  File "tools/train.py", line 209, in main
+    cfg.dump(osp.join(cfg.work_dir, osp.basename(args.config)))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/config.py", line 596, in dump
+    f.write(self.pretty_text)
+OSError: [Errno 28] No space left on device
+    f.write(self.pretty_text)
+OSError: [Errno 28] No space left on device
+Traceback (most recent call last):
+  File "tools/train.py", line 305, in <module>
+    main()
+  File "tools/train.py", line 209, in main
+    cfg.dump(osp.join(cfg.work_dir, osp.basename(args.config)))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/config.py", line 596, in dump
+    f.write(self.pretty_text)
+OSError: [Errno 28] No space left on device
+Traceback (most recent call last):
+  File "tools/train.py", line 305, in <module>
+    main()
+  File "tools/train.py", line 209, in main
+    cfg.dump(osp.join(cfg.work_dir, osp.basename(args.config)))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/config.py", line 596, in dump
+    f.write(self.pretty_text)
+OSError: [Errno 28] No space left on device
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 212421) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 1546085) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 3159876) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 3092656) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0022323131561279297 seconds
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0013229846954345703 seconds
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0007135868072509766 seconds
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0013856887817382812 seconds
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 1 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 3 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 2 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 0 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-12-21_10:30:34
+  host      : gl1503.arc-ts.umich.edu
+  rank      : 1 (local_rank: 0)
+  exitcode  : 1 (pid: 3092656)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-12-21_10:30:34
+  host      : gl1504.arc-ts.umich.edu
+  rank      : 2 (local_rank: 0)
+  exitcode  : 1 (pid: 212421)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-12-21_10:30:34
+  host      : gl1505.arc-ts.umich.edu
+  rank      : 3 (local_rank: 0)
+  exitcode  : 1 (pid: 1546085)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-12-21_10:30:34
+  host      : gl1502.arc-ts.umich.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3159876)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+srun: error: gl1503: task 1: Exited with exit code 1
+srun: error: gl1502: task 0: Exited with exit code 1
+srun: error: gl1505: task 3: Exited with exit code 1
+srun: error: gl1504: task 2: Exited with exit code 1

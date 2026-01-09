@@ -1,0 +1,54 @@
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Parsed Args
+projects.mmdet3d_plugin
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/registry.py", line 66, in build_from_cfg
+    return obj_cls(**args)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 1104, in __init__
+    super(TemporalCmtHead, self).__init__(*args, **kwargs)
+TypeError: super(type, obj): obj must be an instance or subtype of type
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/registry.py", line 66, in build_from_cfg
+    return obj_cls(**args)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 77, in __init__
+    super(TemporalCmtDetector, self).__init__(**kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/mvx_two_stage.py", line 62, in __init__
+    self.pts_bbox_head = builder.build_head(pts_bbox_head)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/builder.py", line 68, in build_head
+    return MMDET_HEADS.build(cfg)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/registry.py", line 234, in build
+    return self.build_func(*args, **kwargs, registry=self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/cnn/builder.py", line 27, in build_model_from_cfg
+    return build_from_cfg(cfg, registry, default_args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/registry.py", line 69, in build_from_cfg
+    raise type(e)(f'{obj_cls.__name__}: {e}')
+TypeError: TemporalCmtHeadNoTemp: super(type, obj): obj must be an instance or subtype of type
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "tools/test.py", line 291, in <module>
+    main()
+  File "tools/test.py", line 238, in main
+    model = build_model(cfg.model, test_cfg=cfg.get('test_cfg'))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/builder.py", line 122, in build_model
+    return build_detector(cfg, train_cfg=train_cfg, test_cfg=test_cfg)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/builder.py", line 95, in build_detector
+    return MMDET_DETECTORS.build(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/registry.py", line 234, in build
+    return self.build_func(*args, **kwargs, registry=self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/cnn/builder.py", line 27, in build_model_from_cfg
+    return build_from_cfg(cfg, registry, default_args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/utils/registry.py", line 69, in build_from_cfg
+    raise type(e)(f'{obj_cls.__name__}: {e}')
+TypeError: TemporalCmtDetector: TemporalCmtHeadNoTemp: super(type, obj): obj must be an instance or subtype of type

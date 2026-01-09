@@ -1,0 +1,58 @@
+Parsed Args
+projects.mmdet3d_plugin
+Checkpoint: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+[                                                  ] 0/6019, elapsed: 0s, ETA:/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:523: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  indices = indices // nc
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+Traceback (most recent call last):
+  File "tools/test.py", line 294, in <module>
+    main()
+  File "tools/test.py", line 262, in main
+    outputs = single_gpu_test(model, data_loader, args.show, args.show_dir)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/test.py", line 40, in single_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/parallel/data_parallel.py", line 50, in forward
+    return super().forward(*inputs, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/data_parallel.py", line 166, in forward
+    return self.module(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 110, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 62, in forward
+    return self.forward_test(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 310, in forward_test
+    return self.simple_test(reference[0], queries[0], pred_results[0], points[0], img_metas[0], img[0], **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 341, in simple_test
+    bbox_pts = self.simple_test_pts(reference, queries, pred_results, pts_feats, img_feats, img_metas, rescale=rescale)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 198, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 322, in simple_test_pts
+    outs, _, _ = self.pts_bbox_head(x, x_img, img_metas, [reference], [queries], [pred])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 568, in forward
+    return multi_apply(self.forward_single, pts_feats, img_feats, img_metas, reference, queries, pred_results)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/utils/misc.py", line 30, in multi_apply
+    return tuple(map(list, zip(*map_results)))
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 537, in forward_single
+    bev_query_embeds, rv_query_embeds = self.query_embed(reference_points, img_metas)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 277, in query_embed
+    rv_embeds = self._rv_query_embed(ref_points, img_metas)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 270, in _rv_query_embed
+    rv_embeds = self.rv_embedding(projback_points.reshape(*projback_points.shape[:-2], -1))
+RuntimeError: cannot reshape tensor of 0 elements into shape [8, 6, 0, -1] because the unspecified dimension size -1 can be any value and is ambiguous

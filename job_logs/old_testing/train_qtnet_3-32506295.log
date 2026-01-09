@@ -1,0 +1,760 @@
+CPUS: 4
+GPUS: 1
+NODES: 2
+Nodes List : gl[1503,1505]
+Job Nodes List: gl[1503,1505]
+Master node is gl1503
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 2
+  max_nodes        : 2
+  nproc_per_node   : 1
+  run_id           : 32506295
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.3:29500
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 2
+  max_nodes        : 2
+  nproc_per_node   : 1
+  run_id           : 32506295
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.3:29500
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:29500 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29500 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29500 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_yrsvfjzn/32506295_zklsefhs
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29500 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29500 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_ipcek1yt/32506295_4_u9gta1
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1503.arc-ts.umich.edu
+  master_port=55147
+  group_rank=0
+  group_world_size=2
+  local_ranks=[0]
+  role_ranks=[0]
+  global_ranks=[0]
+  role_world_sizes=[2]
+  global_world_sizes=[2]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1503.arc-ts.umich.edu
+  master_port=55147
+  group_rank=1
+  group_world_size=2
+  local_ranks=[0]
+  role_ranks=[1]
+  global_ranks=[1]
+  role_world_sizes=[2]
+  global_world_sizes=[2]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_yrsvfjzn/32506295_zklsefhs/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_ipcek1yt/32506295_4_u9gta1/attempt_0/0/error.json
+/scratch/hunseok_root/hunseok0/ashri/conda_envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/scratch/hunseok_root/hunseok0/ashri/conda_envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+/scratch/hunseok_root/hunseok0/ashri/conda_envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/scratch/hunseok_root/hunseok0/ashri/conda_envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+tools/train.py:174: UserWarning: `--auto-resume` is only supported when mmdetversion >= 2.20.0 for 3D detection model ormmsegmentation verision >= 0.21.0 for 3Dsegmentation model
+  warnings.warn('`--auto-resume` is only supported when mmdet'
+tools/train.py:174: UserWarning: `--auto-resume` is only supported when mmdetversion >= 2.20.0 for 3D detection model ormmsegmentation verision >= 0.21.0 for 3Dsegmentation model
+  warnings.warn('`--auto-resume` is only supported when mmdet'
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:55147 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:55147 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:55147 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:55147 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:55147 (errno: 97 - Address family not supported by protocol).
+2025-09-15 08:41:17,044 - mmdet - INFO - Environment info:
+------------------------------------------------------------
+sys.platform: linux
+Python: 3.8.20 (default, Oct  3 2024, 15:24:27) [GCC 11.2.0]
+CUDA available: True
+GPU 0: NVIDIA A40
+CUDA_HOME: None
+GCC: gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-26)
+PyTorch: 1.12.0
+PyTorch compiling details: PyTorch built with:
+  - GCC 9.3
+  - C++ Version: 201402
+  - Intel(R) oneAPI Math Kernel Library Version 2023.1-Product Build 20230303 for Intel(R) 64 architecture applications
+  - Intel(R) MKL-DNN v2.6.0 (Git Hash 52b5f107dd9cf10910aaa19cb47f3abf9b349815)
+  - OpenMP 201511 (a.k.a. OpenMP 4.5)
+  - LAPACK is enabled (usually provided by MKL)
+  - NNPACK is enabled
+  - CPU capability usage: AVX2
+  - CUDA Runtime 11.3
+  - NVCC architecture flags: -gencode;arch=compute_37,code=sm_37;-gencode;arch=compute_50,code=sm_50;-gencode;arch=compute_60,code=sm_60;-gencode;arch=compute_61,code=sm_61;-gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_37,code=compute_37
+  - CuDNN 8.3.2  (built against CUDA 11.5)
+  - Magma 2.5.2
+  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CUDA_VERSION=11.3, CUDNN_VERSION=8.3.2, CXX_COMPILER=/opt/rh/devtoolset-9/root/usr/bin/c++, CXX_FLAGS= -Wno-deprecated -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -fopenmp -DNDEBUG -DUSE_KINETO -DUSE_FBGEMM -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -DEDGE_PROFILER_USE_KINETO -O2 -fPIC -Wno-narrowing -Wall -Wextra -Werror=return-type -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-unused-local-typedefs -Wno-strict-overflow -Wno-strict-aliasing -Wno-error=deprecated-declarations -Wno-stringop-overflow -Wno-psabi -Wno-error=pedantic -Wno-error=redundant-decls -Wno-error=old-style-cast -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Werror=cast-function-type -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_VERSION=1.12.0, USE_CUDA=ON, USE_CUDNN=ON, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_MKL=ON, USE_MKLDNN=OFF, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, 
+
+TorchVision: 0.13.0
+OpenCV: 4.11.0
+MMCV: 1.5.2
+MMCV Compiler: GCC 8.5
+MMCV CUDA Compiler: 11.3
+MMDetection: 2.24.0
+MMSegmentation: 0.29.1
+MMDetection3D: 1.0.0rc6+5bf8fb2
+spconv2.0: True
+------------------------------------------------------------
+
+2025-09-15 08:41:18,033 - mmdet - INFO - Distributed training: True
+2025-09-15 08:41:18,978 - mmdet - INFO - Config:
+plugin = True
+plugin_dir = 'projects/mmdet3d_plugin/'
+point_cloud_range = [-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]
+class_names = [
+    'car', 'truck', 'construction_vehicle', 'bus', 'trailer', 'barrier',
+    'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+]
+voxel_size = [0.075, 0.075, 0.2]
+out_size_factor = 8
+num_frames = 3
+dataset_type = 'TemporalNuScenesDataset'
+data_root = './data/nuscenes/'
+features_root = './data/nuscenes/nuscenes-cmt-queryFeats/'
+file_client_args = dict(backend='disk')
+input_modality = dict(
+    use_lidar=True,
+    use_camera=False,
+    use_radar=False,
+    use_map=False,
+    use_external=False)
+train_pipeline = [
+    dict(
+        type='LoadMultiFeaturesFromFile',
+        num_frames=3,
+        file_client_args=dict(backend='disk')),
+    dict(type='LoadAnnotations3D', with_bbox_3d=True, with_label_3d=True),
+    dict(
+        type='ObjectRangeFilter',
+        point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+    dict(
+        type='ObjectNameFilter',
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ]),
+    dict(
+        type='DefaultFormatBundle3D',
+        class_names=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ]),
+    dict(
+        type='Collect3D',
+        keys=[
+            'queries', 'pred_results', 'gt_bboxes_3d', 'gt_labels_3d',
+            'reference'
+        ],
+        meta_keys=('filename', 'lidar2img', 'cam2img', 'box_mode_3d',
+                   'box_type_3d', 'sample_idx', 'pts_filename', 'gt_bboxes_3d',
+                   'gt_labels_3d', 'prev_sample_idx', 'timestamp', 'poses'))
+]
+test_pipeline = [
+    dict(
+        type='LoadMultiFeaturesFromFile',
+        num_frames=3,
+        file_client_args=dict(backend='disk')),
+    dict(
+        type='MultiScaleFlipAug3D',
+        img_scale=(1333, 800),
+        pts_scale_ratio=1,
+        flip=False,
+        transforms=[
+            dict(
+                type='DefaultFormatBundle3D',
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ],
+                with_label=False),
+            dict(
+                type='Collect3D',
+                keys=['queries', 'pred_results', 'reference'],
+                meta_keys=('filename', 'lidar2img', 'cam2img', 'box_mode_3d',
+                           'box_type_3d', 'sample_idx', 'pts_filename',
+                           'gt_bboxes_3d', 'gt_labels_3d', 'prev_sample_idx',
+                           'timestamp', 'poses'))
+        ])
+]
+data = dict(
+    samples_per_gpu=64,
+    workers_per_gpu=4,
+    train=dict(
+        type='TemporalNuScenesDataset',
+        num_frames=3,
+        data_root='./data/nuscenes/',
+        ann_file='./data/nuscenes/nuscenes_infos_train.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=3,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='LoadAnnotations3D',
+                with_bbox_3d=True,
+                with_label_3d=True),
+            dict(
+                type='ObjectRangeFilter',
+                point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+            dict(
+                type='ObjectNameFilter',
+                classes=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='DefaultFormatBundle3D',
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='Collect3D',
+                keys=[
+                    'queries', 'pred_results', 'gt_bboxes_3d', 'gt_labels_3d',
+                    'reference'
+                ],
+                meta_keys=('filename', 'lidar2img', 'cam2img', 'box_mode_3d',
+                           'box_type_3d', 'sample_idx', 'pts_filename',
+                           'gt_bboxes_3d', 'gt_labels_3d', 'prev_sample_idx',
+                           'timestamp', 'poses'))
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=False,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=False,
+        features_root='./data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'),
+    val=dict(
+        type='TemporalNuScenesDataset',
+        num_frames=3,
+        data_root='./data/nuscenes/',
+        ann_file='./data/nuscenes/nuscenes_infos_val.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=3,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='MultiScaleFlipAug3D',
+                img_scale=(1333, 800),
+                pts_scale_ratio=1,
+                flip=False,
+                transforms=[
+                    dict(
+                        type='DefaultFormatBundle3D',
+                        class_names=[
+                            'car', 'truck', 'construction_vehicle', 'bus',
+                            'trailer', 'barrier', 'motorcycle', 'bicycle',
+                            'pedestrian', 'traffic_cone'
+                        ],
+                        with_label=False),
+                    dict(
+                        type='Collect3D',
+                        keys=['queries', 'pred_results', 'reference'],
+                        meta_keys=('filename', 'lidar2img', 'cam2img',
+                                   'box_mode_3d', 'box_type_3d', 'sample_idx',
+                                   'pts_filename', 'gt_bboxes_3d',
+                                   'gt_labels_3d', 'prev_sample_idx',
+                                   'timestamp', 'poses'))
+                ])
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=False,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=True,
+        features_root='./data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'),
+    test=dict(
+        type='TemporalNuScenesDataset',
+        num_frames=3,
+        data_root='./data/nuscenes/',
+        ann_file='./data/nuscenes/nuscenes_infos_val.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=3,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='MultiScaleFlipAug3D',
+                img_scale=(1333, 800),
+                pts_scale_ratio=1,
+                flip=False,
+                transforms=[
+                    dict(
+                        type='DefaultFormatBundle3D',
+                        class_names=[
+                            'car', 'truck', 'construction_vehicle', 'bus',
+                            'trailer', 'barrier', 'motorcycle', 'bicycle',
+                            'pedestrian', 'traffic_cone'
+                        ],
+                        with_label=False),
+                    dict(
+                        type='Collect3D',
+                        keys=['queries', 'pred_results', 'reference'],
+                        meta_keys=('filename', 'lidar2img', 'cam2img',
+                                   'box_mode_3d', 'box_type_3d', 'sample_idx',
+                                   'pts_filename', 'gt_bboxes_3d',
+                                   'gt_labels_3d', 'prev_sample_idx',
+                                   'timestamp', 'poses'))
+                ])
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=False,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=True,
+        features_root='./data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'))
+model = dict(
+    type='QTNetDetector',
+    pts_bbox_head=dict(
+        type='QTNetHead',
+        num_frames=3,
+        extension=True,
+        pred_weight=0.5,
+        hidden_channel=256,
+        common_heads=dict(
+            center=(2, 3), height=(1, 3), dim=(3, 3), rot=(2, 3), vel=(2, 3)),
+        tasks=[
+            dict(
+                num_class=10,
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ])
+        ],
+        bbox_coder=dict(
+            type='MultiTaskBBoxCoder',
+            post_center_range=[-61.2, -61.2, -10.0, 61.2, 61.2, 10.0],
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            max_num=300,
+            voxel_size=[0.075, 0.075, 0.2],
+            num_classes=10),
+        loss_cls=dict(
+            type='FocalLoss',
+            use_sigmoid=True,
+            gamma=2,
+            alpha=0.25,
+            reduction='mean',
+            loss_weight=2.0),
+        loss_bbox=dict(type='L1Loss', reduction='mean', loss_weight=0.25),
+        loss_heatmap=dict(
+            type='GaussianFocalLoss', reduction='mean', loss_weight=1.0),
+        distill_loss=dict(type='QueryDistillLoss', loss_weight=0.002)),
+    train_cfg=dict(
+        pts=dict(
+            dataset='nuScenes',
+            assigner=dict(
+                type='HungarianAssigner3D',
+                cls_cost=dict(
+                    type='FocalLossCost', gamma=2, alpha=0.25, weight=0.15),
+                reg_cost=dict(
+                    type='BBoxBEVL1Cost',
+                    weight=0.25,
+                    pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+                iou_cost=dict(type='IoU3DCost', weight=0.25)),
+            pos_weight=-1,
+            gaussian_overlap=0.1,
+            min_radius=2,
+            grid_size=[1440, 1440, 40],
+            voxel_size=[0.075, 0.075, 0.2],
+            out_size_factor=8,
+            code_weights=[0.2, 0.2, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.2, 0.2],
+            point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0])),
+    test_cfg=dict(
+        pts=dict(
+            dataset='nuScenes',
+            grid_size=[1440, 1440, 40],
+            out_size_factor=8,
+            pc_range=[-54.0, -54.0],
+            voxel_size=[0.075, 0.075],
+            nms_type=None)))
+optimizer = dict(type='AdamW', lr=5e-05, weight_decay=0.001, capturable=True)
+optimizer_config = dict(
+    type='CustomFp16OptimizerHook',
+    loss_scale='dynamic',
+    grad_clip=dict(max_norm=50, norm_type=2))
+lr_config = dict(
+    policy='cyclic',
+    target_ratio=(1, 1e-05),
+    cyclic_times=1,
+    step_ratio_up=0.05)
+momentum_config = dict(
+    policy='cyclic',
+    target_ratio=(0.8947368421052632, 1),
+    cyclic_times=1,
+    step_ratio_up=0.2)
+total_epochs = 30
+evaluation = dict(interval=2)
+checkpoint_config = dict(interval=1)
+log_config = dict(
+    interval=50,
+    hooks=[dict(type='TextLoggerHook'),
+           dict(type='TensorboardLoggerHook')])
+dist_params = dict(backend='nccl')
+log_level = 'INFO'
+work_dir = 'work_dir/train_qtnet_frames_3_improve_epochs30'
+load_from = 'work_dir/train_qtnet_frames_3/epoch_10_use.pth'
+resume_from = None
+workflow = [('train', 1)]
+gpu_ids = range(0, 2)
+find_unused_parameters = False
+auto_resume = True
+
+2025-09-15 08:41:18,978 - mmdet - INFO - Set random seed to 0, deterministic: False
+2025-09-15 08:41:19,556 - mmdet - INFO - Model:
+QTNetDetector(
+  (pts_bbox_head): QTNetHead(
+    (loss_cls): FocalLoss()
+    (loss_bbox): L1Loss()
+    (loss_heatmap): GaussianFocalLoss()
+    (loss_distill): QueryDistillLoss()
+    (mtm_decoder): ModuleList(
+      (0): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+    (task_heads): ModuleList(
+      (0): SeparateTaskHead(
+        (center): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (height): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 6, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (dim): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 18, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (rot): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (vel): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (cls_logits): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 60, kernel_size=(1,), stride=(1,), groups=6)
+        )
+      )
+      init_cfg={'type': 'Kaiming', 'layer': 'Conv1d'}
+    )
+  )
+)
+/scratch/hunseok_root/hunseok0/ashri/conda_envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:244: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+2025-09-15 08:41:42,634 - mmdet - INFO - load checkpoint from local path: work_dir/train_qtnet_frames_3_improve_epochs30/latest.pth
+/scratch/hunseok_root/hunseok0/ashri/conda_envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:244: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+2025-09-15 08:41:43,184 - mmdet - INFO - resumed epoch 10, iter 2200
+2025-09-15 08:41:43,185 - mmdet - INFO - Start running, host: ashri@gl1503.arc-ts.umich.edu, work_dir: /home/ashri/TemporalCmt/work_dir/train_qtnet_frames_3_improve_epochs30
+2025-09-15 08:41:43,185 - mmdet - INFO - Hooks will be executed in the following order:
+before_run:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(ABOVE_NORMAL) CustomFp16OptimizerHook            
+(NORMAL      ) CheckpointHook                     
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_train_epoch:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(NORMAL      ) DistSamplerSeedHook                
+(LOW         ) IterTimerHook                      
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_train_iter:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_train_iter:
+(ABOVE_NORMAL) CustomFp16OptimizerHook            
+(NORMAL      ) CheckpointHook                     
+(LOW         ) IterTimerHook                      
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+after_train_epoch:
+(NORMAL      ) CheckpointHook                     
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_val_epoch:
+(NORMAL      ) DistSamplerSeedHook                
+(LOW         ) IterTimerHook                      
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_val_iter:
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_val_iter:
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_val_epoch:
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+after_run:
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+2025-09-15 08:41:43,185 - mmdet - INFO - workflow: [('train', 1)], max: 30 epochs
+2025-09-15 08:41:43,186 - mmdet - INFO - Checkpoints will be saved to /home/ashri/TemporalCmt/work_dir/train_qtnet_frames_3_improve_epochs30 by HardDiskBackend.
+2025-09-15 08:42:17,137 - mmcv - INFO - Reducer buckets have been rebuilt in this iteration.
+2025-09-15 08:46:32,931 - mmdet - INFO - Epoch [11][50/220]	lr: 3.931e-05, eta: 6:58:17, time: 5.770, data_time: 0.682, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2875, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3515, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3237, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3064, d3.loss_cls: 0.0278, d3.loss_bbox: 0.2985, d4.loss_cls: 0.0275, d4.loss_bbox: 0.2859, loss_distill: 0.1452, loss: 2.1746, grad_norm: inf
+2025-09-15 08:50:53,427 - mmdet - INFO - Epoch [11][100/220]	lr: 3.879e-05, eta: 6:33:27, time: 5.210, data_time: 0.342, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2881, d0.loss_cls: 0.0345, d0.loss_bbox: 0.3498, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3250, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3060, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2987, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2867, loss_distill: 0.1445, loss: 2.1742, grad_norm: 1.0322
+2025-09-15 08:55:12,696 - mmdet - INFO - Epoch [11][150/220]	lr: 3.826e-05, eta: 6:21:41, time: 5.186, data_time: 0.366, memory: 8219, loss_cls: 0.0277, loss_bbox: 0.2888, d0.loss_cls: 0.0346, d0.loss_bbox: 0.3509, d1.loss_cls: 0.0303, d1.loss_bbox: 0.3251, d2.loss_cls: 0.0287, d2.loss_bbox: 0.3079, d3.loss_cls: 0.0279, d3.loss_bbox: 0.3001, d4.loss_cls: 0.0275, d4.loss_bbox: 0.2877, loss_distill: 0.1454, loss: 2.1825, grad_norm: 1.0973
+2025-09-15 08:59:31,037 - mmdet - INFO - Epoch [11][200/220]	lr: 3.773e-05, eta: 6:13:19, time: 5.167, data_time: 0.359, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2910, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3537, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3271, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3100, d3.loss_cls: 0.0273, d3.loss_bbox: 0.3029, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2899, loss_distill: 0.1450, loss: 2.1930, grad_norm: 1.0333
+2025-09-15 09:01:08,407 - mmdet - INFO - Saving checkpoint at 11 epochs
+2025-09-15 09:05:25,240 - mmdet - INFO - Epoch [12][50/220]	lr: 3.696e-05, eta: 5:37:18, time: 5.129, data_time: 0.670, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2866, d0.loss_cls: 0.0344, d0.loss_bbox: 0.3503, d1.loss_cls: 0.0303, d1.loss_bbox: 0.3224, d2.loss_cls: 0.0287, d2.loss_bbox: 0.3052, d3.loss_cls: 0.0278, d3.loss_bbox: 0.2972, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2859, loss_distill: 0.1450, loss: 2.1689, grad_norm: 1.0597
+2025-09-15 09:09:29,542 - mmdet - INFO - Epoch [12][100/220]	lr: 3.641e-05, eta: 5:33:04, time: 4.886, data_time: 0.403, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2895, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3528, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3258, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3087, d3.loss_cls: 0.0276, d3.loss_bbox: 0.3000, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2882, loss_distill: 0.1435, loss: 2.1835, grad_norm: 1.1103
+2025-09-15 09:13:35,952 - mmdet - INFO - Epoch [12][150/220]	lr: 3.585e-05, eta: 5:29:15, time: 4.928, data_time: 0.548, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2880, d0.loss_cls: 0.0340, d0.loss_bbox: 0.3510, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3241, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3075, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2986, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2868, loss_distill: 0.1457, loss: 2.1756, grad_norm: 1.0275
+2025-09-15 09:17:33,591 - mmdet - INFO - Epoch [12][200/220]	lr: 3.528e-05, eta: 5:23:59, time: 4.753, data_time: 0.408, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2894, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3518, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3250, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3085, d3.loss_cls: 0.0275, d3.loss_bbox: 0.3009, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2882, loss_distill: 0.1442, loss: 2.1821, grad_norm: 1.0442
+2025-09-15 09:19:08,304 - mmdet - INFO - Saving checkpoint at 12 epochs
+2025-09-15 09:23:44,519 - mmdet - INFO - Epoch [13][50/220]	lr: 3.448e-05, eta: 5:09:30, time: 5.516, data_time: 0.659, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2871, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3503, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3241, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3050, d3.loss_cls: 0.0277, d3.loss_bbox: 0.2975, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2856, loss_distill: 0.1440, loss: 2.1687, grad_norm: 1.0116
+2025-09-15 09:28:04,521 - mmdet - INFO - Epoch [13][100/220]	lr: 3.390e-05, eta: 5:08:13, time: 5.200, data_time: 0.383, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2891, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3523, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3259, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3081, d3.loss_cls: 0.0277, d3.loss_bbox: 0.3011, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2881, loss_distill: 0.1452, loss: 2.1854, grad_norm: 0.9648
+2025-09-15 09:32:22,462 - mmdet - INFO - Epoch [13][150/220]	lr: 3.331e-05, eta: 5:06:12, time: 5.159, data_time: 0.355, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2902, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3530, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3261, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3092, d3.loss_cls: 0.0275, d3.loss_bbox: 0.3005, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2889, loss_distill: 0.1441, loss: 2.1863, grad_norm: 0.9259
+2025-09-15 09:36:45,538 - mmdet - INFO - Epoch [13][200/220]	lr: 3.271e-05, eta: 5:04:20, time: 5.261, data_time: 0.449, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2893, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3528, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3261, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3083, d3.loss_cls: 0.0277, d3.loss_bbox: 0.3006, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2880, loss_distill: 0.1439, loss: 2.1841, grad_norm: 0.9820
+2025-09-15 09:38:27,118 - mmdet - INFO - Saving checkpoint at 13 epochs
+2025-09-15 09:42:48,631 - mmdet - INFO - Epoch [14][50/220]	lr: 3.188e-05, eta: 4:51:50, time: 5.222, data_time: 0.625, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2896, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3536, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3265, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3091, d3.loss_cls: 0.0278, d3.loss_bbox: 0.3009, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2889, loss_distill: 0.1442, loss: 2.1886, grad_norm: 0.9446
+2025-09-15 09:46:51,476 - mmdet - INFO - Epoch [14][100/220]	lr: 3.127e-05, eta: 4:48:20, time: 4.857, data_time: 0.424, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2883, d0.loss_cls: 0.0340, d0.loss_bbox: 0.3512, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3247, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3069, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2988, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2870, loss_distill: 0.1440, loss: 2.1747, grad_norm: 0.9424
+2025-09-15 09:50:57,401 - mmdet - INFO - Epoch [14][150/220]	lr: 3.066e-05, eta: 4:44:59, time: 4.918, data_time: 0.385, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2880, d0.loss_cls: 0.0344, d0.loss_bbox: 0.3513, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3241, d2.loss_cls: 0.0287, d2.loss_bbox: 0.3068, d3.loss_cls: 0.0277, d3.loss_bbox: 0.2991, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2871, loss_distill: 0.1443, loss: 2.1767, grad_norm: 0.9391
+2025-09-15 09:55:01,249 - mmdet - INFO - Epoch [14][200/220]	lr: 3.005e-05, eta: 4:41:24, time: 4.877, data_time: 0.382, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2857, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3489, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3221, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3046, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2976, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2850, loss_distill: 0.1431, loss: 2.1611, grad_norm: 0.9852
+2025-09-15 09:56:36,555 - mmdet - INFO - Saving checkpoint at 14 epochs
+2025-09-15 10:01:08,921 - mmdet - INFO - Epoch [15][50/220]	lr: 2.919e-05, eta: 4:31:59, time: 5.438, data_time: 0.629, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2860, d0.loss_cls: 0.0340, d0.loss_bbox: 0.3489, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3227, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3056, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2966, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2850, loss_distill: 0.1431, loss: 2.1621, grad_norm: 1.0757
+2025-09-15 10:05:30,698 - mmdet - INFO - Epoch [15][100/220]	lr: 2.857e-05, eta: 4:29:37, time: 5.236, data_time: 0.373, memory: 8219, loss_cls: 0.0278, loss_bbox: 0.2913, d0.loss_cls: 0.0345, d0.loss_bbox: 0.3542, d1.loss_cls: 0.0302, d1.loss_bbox: 0.3281, d2.loss_cls: 0.0288, d2.loss_bbox: 0.3097, d3.loss_cls: 0.0279, d3.loss_bbox: 0.3027, d4.loss_cls: 0.0276, d4.loss_bbox: 0.2898, loss_distill: 0.1447, loss: 2.1974, grad_norm: 0.8991
+2025-09-15 10:09:51,493 - mmdet - INFO - Epoch [15][150/220]	lr: 2.795e-05, eta: 4:27:00, time: 5.216, data_time: 0.409, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2857, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3482, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3226, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3050, d3.loss_cls: 0.0273, d3.loss_bbox: 0.2964, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2845, loss_distill: 0.1435, loss: 2.1591, grad_norm: 0.9348
+2025-09-15 10:14:11,974 - mmdet - INFO - Epoch [15][200/220]	lr: 2.733e-05, eta: 4:24:12, time: 5.209, data_time: 0.370, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2874, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3506, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3228, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3055, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2983, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2865, loss_distill: 0.1431, loss: 2.1686, grad_norm: 0.9826
+2025-09-15 10:15:50,301 - mmdet - INFO - Saving checkpoint at 15 epochs
+2025-09-15 10:20:11,520 - mmdet - INFO - Epoch [16][50/220]	lr: 2.645e-05, eta: 4:15:10, time: 5.215, data_time: 0.651, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2871, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3510, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3238, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3069, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2988, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2859, loss_distill: 0.1434, loss: 2.1705, grad_norm: 0.8588
+2025-09-15 10:24:14,904 - mmdet - INFO - Epoch [16][100/220]	lr: 2.583e-05, eta: 4:11:36, time: 4.868, data_time: 0.396, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2879, d0.loss_cls: 0.0340, d0.loss_bbox: 0.3503, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3233, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3070, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2987, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2873, loss_distill: 0.1437, loss: 2.1722, grad_norm: 0.9404
+2025-09-15 10:28:19,884 - mmdet - INFO - Epoch [16][150/220]	lr: 2.520e-05, eta: 4:08:03, time: 4.900, data_time: 0.413, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2902, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3537, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3271, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3090, d3.loss_cls: 0.0276, d3.loss_bbox: 0.3012, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2897, loss_distill: 0.1436, loss: 2.1896, grad_norm: 0.9634
+2025-09-15 10:32:22,037 - mmdet - INFO - Epoch [16][200/220]	lr: 2.457e-05, eta: 4:04:21, time: 4.843, data_time: 0.395, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2873, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3510, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3248, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3071, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2988, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2869, loss_distill: 0.1424, loss: 2.1733, grad_norm: 0.9239
+2025-09-15 10:33:57,567 - mmdet - INFO - Saving checkpoint at 16 epochs
+2025-09-15 10:38:13,396 - mmdet - INFO - Epoch [17][50/220]	lr: 2.370e-05, eta: 3:56:02, time: 5.108, data_time: 0.656, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2876, d0.loss_cls: 0.0338, d0.loss_bbox: 0.3491, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3233, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3063, d3.loss_cls: 0.0272, d3.loss_bbox: 0.2988, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2864, loss_distill: 0.1427, loss: 2.1669, grad_norm: 0.9016
+2025-09-15 10:42:16,578 - mmdet - INFO - Epoch [17][100/220]	lr: 2.307e-05, eta: 3:52:28, time: 4.864, data_time: 0.398, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2853, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3484, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3204, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3031, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2953, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2836, loss_distill: 0.1433, loss: 2.1534, grad_norm: 0.9053
+2025-09-15 10:46:17,892 - mmdet - INFO - Epoch [17][150/220]	lr: 2.245e-05, eta: 3:48:49, time: 4.826, data_time: 0.405, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2887, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3523, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3257, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3085, d3.loss_cls: 0.0277, d3.loss_bbox: 0.3007, d4.loss_cls: 0.0275, d4.loss_bbox: 0.2870, loss_distill: 0.1433, loss: 2.1820, grad_norm: 0.9320
+2025-09-15 10:50:26,000 - mmdet - INFO - Epoch [17][200/220]	lr: 2.183e-05, eta: 3:45:21, time: 4.962, data_time: 0.483, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2902, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3534, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3276, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3092, d3.loss_cls: 0.0277, d3.loss_bbox: 0.3010, d4.loss_cls: 0.0275, d4.loss_bbox: 0.2890, loss_distill: 0.1435, loss: 2.1896, grad_norm: 0.8255
+2025-09-15 10:52:01,911 - mmdet - INFO - Saving checkpoint at 17 epochs
+2025-09-15 10:56:19,471 - mmdet - INFO - Epoch [18][50/220]	lr: 2.096e-05, eta: 3:37:46, time: 5.142, data_time: 0.620, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2902, d0.loss_cls: 0.0340, d0.loss_bbox: 0.3531, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3262, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3089, d3.loss_cls: 0.0275, d3.loss_bbox: 0.3018, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2897, loss_distill: 0.1434, loss: 2.1875, grad_norm: 0.8202
+2025-09-15 11:00:20,337 - mmdet - INFO - Epoch [18][100/220]	lr: 2.034e-05, eta: 3:34:07, time: 4.817, data_time: 0.394, memory: 8219, loss_cls: 0.0269, loss_bbox: 0.2843, d0.loss_cls: 0.0337, d0.loss_bbox: 0.3485, d1.loss_cls: 0.0295, d1.loss_bbox: 0.3218, d2.loss_cls: 0.0279, d2.loss_bbox: 0.3039, d3.loss_cls: 0.0271, d3.loss_bbox: 0.2960, d4.loss_cls: 0.0267, d4.loss_bbox: 0.2837, loss_distill: 0.1415, loss: 2.1514, grad_norm: 0.8307
+2025-09-15 11:04:23,533 - mmdet - INFO - Epoch [18][150/220]	lr: 1.973e-05, eta: 3:30:31, time: 4.864, data_time: 0.395, memory: 8219, loss_cls: 0.0277, loss_bbox: 0.2912, d0.loss_cls: 0.0344, d0.loss_bbox: 0.3530, d1.loss_cls: 0.0302, d1.loss_bbox: 0.3278, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3101, d3.loss_cls: 0.0278, d3.loss_bbox: 0.3026, d4.loss_cls: 0.0276, d4.loss_bbox: 0.2899, loss_distill: 0.1438, loss: 2.1946, grad_norm: 0.8705
+2025-09-15 11:08:23,889 - mmdet - INFO - Epoch [18][200/220]	lr: 1.912e-05, eta: 3:26:49, time: 4.807, data_time: 0.384, memory: 8219, loss_cls: 0.0277, loss_bbox: 0.2853, d0.loss_cls: 0.0345, d0.loss_bbox: 0.3489, d1.loss_cls: 0.0303, d1.loss_bbox: 0.3223, d2.loss_cls: 0.0288, d2.loss_bbox: 0.3050, d3.loss_cls: 0.0278, d3.loss_bbox: 0.2974, d4.loss_cls: 0.0276, d4.loss_bbox: 0.2849, loss_distill: 0.1430, loss: 2.1634, grad_norm: 0.8608
+2025-09-15 11:09:58,674 - mmdet - INFO - Saving checkpoint at 18 epochs
+2025-09-15 11:14:19,547 - mmdet - INFO - Epoch [19][50/220]	lr: 1.827e-05, eta: 3:19:48, time: 5.209, data_time: 0.652, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2872, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3507, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3244, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3056, d3.loss_cls: 0.0273, d3.loss_bbox: 0.2985, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2863, loss_distill: 0.1428, loss: 2.1688, grad_norm: 0.7855
+2025-09-15 11:18:21,728 - mmdet - INFO - Epoch [19][100/220]	lr: 1.767e-05, eta: 3:16:11, time: 4.844, data_time: 0.430, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2876, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3510, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3245, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3063, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2994, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2868, loss_distill: 0.1422, loss: 2.1727, grad_norm: 0.7940
+2025-09-15 11:22:24,503 - mmdet - INFO - Epoch [19][150/220]	lr: 1.707e-05, eta: 3:12:34, time: 4.855, data_time: 0.454, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2877, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3518, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3247, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3077, d3.loss_cls: 0.0277, d3.loss_bbox: 0.2993, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2871, loss_distill: 0.1439, loss: 2.1774, grad_norm: 0.8440
+2025-09-15 11:26:23,517 - mmdet - INFO - Epoch [19][200/220]	lr: 1.648e-05, eta: 3:08:51, time: 4.780, data_time: 0.405, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2874, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3504, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3230, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3065, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2982, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2866, loss_distill: 0.1420, loss: 2.1678, grad_norm: 0.8457
+2025-09-15 11:27:56,949 - mmdet - INFO - Saving checkpoint at 19 epochs
+2025-09-15 11:32:26,661 - mmdet - INFO - Epoch [20][50/220]	lr: 1.566e-05, eta: 3:02:20, time: 5.385, data_time: 0.663, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2866, d0.loss_cls: 0.0338, d0.loss_bbox: 0.3482, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3219, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3056, d3.loss_cls: 0.0273, d3.loss_bbox: 0.2979, d4.loss_cls: 0.0269, d4.loss_bbox: 0.2855, loss_distill: 0.1420, loss: 2.1605, grad_norm: 0.8402
+2025-09-15 11:36:43,038 - mmdet - INFO - Epoch [20][100/220]	lr: 1.508e-05, eta: 2:58:58, time: 5.127, data_time: 0.437, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2905, d0.loss_cls: 0.0340, d0.loss_bbox: 0.3544, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3268, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3091, d3.loss_cls: 0.0275, d3.loss_bbox: 0.3018, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2896, loss_distill: 0.1422, loss: 2.1887, grad_norm: 0.8204
+2025-09-15 11:41:12,777 - mmdet - INFO - Epoch [20][150/220]	lr: 1.451e-05, eta: 2:55:47, time: 5.394, data_time: 0.457, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2866, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3510, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3241, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3058, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2985, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2851, loss_distill: 0.1427, loss: 2.1687, grad_norm: 0.7982
+2025-09-15 11:45:44,512 - mmdet - INFO - Epoch [20][200/220]	lr: 1.395e-05, eta: 2:52:35, time: 5.435, data_time: 0.397, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2892, d0.loss_cls: 0.0344, d0.loss_bbox: 0.3515, d1.loss_cls: 0.0302, d1.loss_bbox: 0.3247, d2.loss_cls: 0.0287, d2.loss_bbox: 0.3081, d3.loss_cls: 0.0279, d3.loss_bbox: 0.3002, d4.loss_cls: 0.0275, d4.loss_bbox: 0.2885, loss_distill: 0.1439, loss: 2.1825, grad_norm: 0.7999
+2025-09-15 11:47:29,261 - mmdet - INFO - Saving checkpoint at 20 epochs
+2025-09-15 11:52:28,562 - mmdet - INFO - Epoch [21][50/220]	lr: 1.317e-05, eta: 2:46:42, time: 5.976, data_time: 0.655, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2880, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3505, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3239, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3060, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2981, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2866, loss_distill: 0.1422, loss: 2.1691, grad_norm: 0.7901
+2025-09-15 11:57:04,228 - mmdet - INFO - Epoch [21][100/220]	lr: 1.262e-05, eta: 2:43:29, time: 5.513, data_time: 0.414, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2870, d0.loss_cls: 0.0338, d0.loss_bbox: 0.3490, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3216, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3044, d3.loss_cls: 0.0272, d3.loss_bbox: 0.2980, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2857, loss_distill: 0.1423, loss: 2.1610, grad_norm: 0.8170
+2025-09-15 12:01:46,127 - mmdet - INFO - Epoch [21][150/220]	lr: 1.208e-05, eta: 2:40:18, time: 5.638, data_time: 0.415, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2879, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3504, d1.loss_cls: 0.0302, d1.loss_bbox: 0.3235, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3065, d3.loss_cls: 0.0278, d3.loss_bbox: 0.2987, d4.loss_cls: 0.0275, d4.loss_bbox: 0.2864, loss_distill: 0.1428, loss: 2.1723, grad_norm: inf
+2025-09-15 12:06:18,620 - mmdet - INFO - Epoch [21][200/220]	lr: 1.155e-05, eta: 2:36:55, time: 5.450, data_time: 0.445, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2895, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3531, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3265, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3088, d3.loss_cls: 0.0276, d3.loss_bbox: 0.3010, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2888, loss_distill: 0.1431, loss: 2.1853, grad_norm: 0.8385
+2025-09-15 12:08:05,150 - mmdet - INFO - Saving checkpoint at 21 epochs
+2025-09-15 12:14:03,322 - mmdet - INFO - Epoch [22][50/220]	lr: 1.082e-05, eta: 2:31:47, time: 7.155, data_time: 0.797, memory: 8219, loss_cls: 0.0277, loss_bbox: 0.2908, d0.loss_cls: 0.0344, d0.loss_bbox: 0.3541, d1.loss_cls: 0.0302, d1.loss_bbox: 0.3278, d2.loss_cls: 0.0287, d2.loss_bbox: 0.3103, d3.loss_cls: 0.0279, d3.loss_bbox: 0.3022, d4.loss_cls: 0.0276, d4.loss_bbox: 0.2900, loss_distill: 0.1436, loss: 2.1954, grad_norm: 0.7404
+2025-09-15 12:19:24,495 - mmdet - INFO - Epoch [22][100/220]	lr: 1.031e-05, eta: 2:28:55, time: 6.423, data_time: 0.420, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2879, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3509, d1.loss_cls: 0.0295, d1.loss_bbox: 0.3243, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3066, d3.loss_cls: 0.0273, d3.loss_bbox: 0.2989, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2869, loss_distill: 0.1427, loss: 2.1711, grad_norm: 0.7918
+2025-09-15 12:24:49,306 - mmdet - INFO - Epoch [22][150/220]	lr: 9.804e-06, eta: 2:25:59, time: 6.496, data_time: 0.387, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2866, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3499, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3229, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3060, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2986, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2855, loss_distill: 0.1431, loss: 2.1676, grad_norm: 0.7402
+2025-09-15 12:30:13,416 - mmdet - INFO - Epoch [22][200/220]	lr: 9.311e-06, eta: 2:22:57, time: 6.482, data_time: 0.386, memory: 8219, loss_cls: 0.0270, loss_bbox: 0.2880, d0.loss_cls: 0.0337, d0.loss_bbox: 0.3509, d1.loss_cls: 0.0294, d1.loss_bbox: 0.3241, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3059, d3.loss_cls: 0.0271, d3.loss_bbox: 0.2993, d4.loss_cls: 0.0269, d4.loss_bbox: 0.2872, loss_distill: 0.1408, loss: 2.1683, grad_norm: 0.7683
+2025-09-15 12:32:09,352 - mmdet - INFO - Saving checkpoint at 22 epochs
+2025-09-15 12:37:29,893 - mmdet - INFO - Epoch [23][50/220]	lr: 8.638e-06, eta: 2:17:09, time: 6.402, data_time: 0.620, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2887, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3514, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3249, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3086, d3.loss_cls: 0.0274, d3.loss_bbox: 0.3007, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2882, loss_distill: 0.1427, loss: 2.1785, grad_norm: 0.7650
+2025-09-15 12:42:53,977 - mmdet - INFO - Epoch [23][100/220]	lr: 8.170e-06, eta: 2:13:59, time: 6.482, data_time: 0.433, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2875, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3512, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3234, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3060, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2986, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2864, loss_distill: 0.1420, loss: 2.1700, grad_norm: 0.7322
+2025-09-15 12:48:21,308 - mmdet - INFO - Epoch [23][150/220]	lr: 7.712e-06, eta: 2:10:46, time: 6.546, data_time: 0.411, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2877, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3508, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3243, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3065, d3.loss_cls: 0.0278, d3.loss_bbox: 0.2984, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2862, loss_distill: 0.1433, loss: 2.1726, grad_norm: 0.7442
+2025-09-15 12:53:43,193 - mmdet - INFO - Epoch [23][200/220]	lr: 7.265e-06, eta: 2:07:25, time: 6.438, data_time: 0.405, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2861, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3499, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3227, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3048, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2976, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2857, loss_distill: 0.1412, loss: 2.1622, grad_norm: 0.7552
+2025-09-15 12:55:41,939 - mmdet - INFO - Saving checkpoint at 23 epochs
+2025-09-15 13:00:40,280 - mmdet - INFO - Epoch [24][50/220]	lr: 6.658e-06, eta: 2:01:19, time: 5.959, data_time: 0.605, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2889, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3506, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3242, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3076, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2996, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2879, loss_distill: 0.1424, loss: 2.1759, grad_norm: 0.7409
+2025-09-15 13:04:48,224 - mmdet - INFO - Epoch [24][100/220]	lr: 6.239e-06, eta: 1:57:17, time: 4.958, data_time: 0.395, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2869, d0.loss_cls: 0.0338, d0.loss_bbox: 0.3512, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3242, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3065, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2990, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2872, loss_distill: 0.1418, loss: 2.1703, grad_norm: 0.7664
+2025-09-15 13:09:05,588 - mmdet - INFO - Epoch [24][150/220]	lr: 5.831e-06, eta: 1:53:18, time: 5.148, data_time: 0.381, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2881, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3508, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3246, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3076, d3.loss_cls: 0.0273, d3.loss_bbox: 0.2999, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2874, loss_distill: 0.1423, loss: 2.1740, grad_norm: 0.8097
+2025-09-15 13:13:21,455 - mmdet - INFO - Epoch [24][200/220]	lr: 5.435e-06, eta: 1:49:19, time: 5.117, data_time: 0.413, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2876, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3510, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3235, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3063, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2983, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2861, loss_distill: 0.1420, loss: 2.1699, grad_norm: 0.7561
+2025-09-15 13:15:01,623 - mmdet - INFO - Saving checkpoint at 24 epochs
+2025-09-15 13:19:32,827 - mmdet - INFO - Epoch [25][50/220]	lr: 4.901e-06, eta: 1:43:07, time: 5.415, data_time: 0.652, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2866, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3493, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3232, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3055, d3.loss_cls: 0.0277, d3.loss_bbox: 0.2975, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2854, loss_distill: 0.1419, loss: 2.1643, grad_norm: 0.7163
+2025-09-15 13:23:45,929 - mmdet - INFO - Epoch [25][100/220]	lr: 4.535e-06, eta: 1:39:07, time: 5.062, data_time: 0.390, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2879, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3495, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3236, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3064, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2981, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2866, loss_distill: 0.1418, loss: 2.1684, grad_norm: 0.7192
+2025-09-15 13:27:52,310 - mmdet - INFO - Epoch [25][150/220]	lr: 4.182e-06, eta: 1:35:04, time: 4.928, data_time: 0.430, memory: 8219, loss_cls: 0.0270, loss_bbox: 0.2869, d0.loss_cls: 0.0337, d0.loss_bbox: 0.3495, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3229, d2.loss_cls: 0.0280, d2.loss_bbox: 0.3055, d3.loss_cls: 0.0271, d3.loss_bbox: 0.2991, d4.loss_cls: 0.0269, d4.loss_bbox: 0.2864, loss_distill: 0.1426, loss: 2.1652, grad_norm: 0.7751
+2025-09-15 13:31:56,811 - mmdet - INFO - Epoch [25][200/220]	lr: 3.841e-06, eta: 1:31:01, time: 4.890, data_time: 0.420, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2872, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3504, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3238, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3059, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2979, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2862, loss_distill: 0.1423, loss: 2.1671, grad_norm: 0.7517
+2025-09-15 13:33:34,264 - mmdet - INFO - Saving checkpoint at 25 epochs
+2025-09-15 13:38:04,282 - mmdet - INFO - Epoch [26][50/220]	lr: 3.388e-06, eta: 1:24:57, time: 5.391, data_time: 0.657, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2893, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3508, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3257, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3088, d3.loss_cls: 0.0274, d3.loss_bbox: 0.3011, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2887, loss_distill: 0.1422, loss: 2.1806, grad_norm: 0.7244
+2025-09-15 13:42:17,944 - mmdet - INFO - Epoch [26][100/220]	lr: 3.080e-06, eta: 1:20:57, time: 5.073, data_time: 0.395, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2909, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3543, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3273, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3097, d3.loss_cls: 0.0276, d3.loss_bbox: 0.3017, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2899, loss_distill: 0.1425, loss: 2.1910, grad_norm: 0.7478
+2025-09-15 13:46:34,610 - mmdet - INFO - Epoch [26][150/220]	lr: 2.785e-06, eta: 1:16:58, time: 5.133, data_time: 0.385, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2861, d0.loss_cls: 0.0337, d0.loss_bbox: 0.3490, d1.loss_cls: 0.0297, d1.loss_bbox: 0.3222, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3047, d3.loss_cls: 0.0274, d3.loss_bbox: 0.2971, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2844, loss_distill: 0.1420, loss: 2.1587, grad_norm: 0.7150
+2025-09-15 13:50:50,169 - mmdet - INFO - Epoch [26][200/220]	lr: 2.505e-06, eta: 1:12:58, time: 5.111, data_time: 0.406, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2857, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3489, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3217, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3043, d3.loss_cls: 0.0277, d3.loss_bbox: 0.2968, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2852, loss_distill: 0.1419, loss: 2.1598, grad_norm: 0.7054
+2025-09-15 13:52:29,783 - mmdet - INFO - Saving checkpoint at 26 epochs
+2025-09-15 13:56:59,024 - mmdet - INFO - Epoch [27][50/220]	lr: 2.136e-06, eta: 1:07:01, time: 5.376, data_time: 0.647, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2853, d0.loss_cls: 0.0343, d0.loss_bbox: 0.3473, d1.loss_cls: 0.0301, d1.loss_bbox: 0.3208, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3047, d3.loss_cls: 0.0278, d3.loss_bbox: 0.2965, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2846, loss_distill: 0.1420, loss: 2.1567, grad_norm: 0.7689
+2025-09-15 14:01:17,759 - mmdet - INFO - Epoch [27][100/220]	lr: 1.890e-06, eta: 1:03:02, time: 5.175, data_time: 0.412, memory: 8219, loss_cls: 0.0274, loss_bbox: 0.2888, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3527, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3248, d2.loss_cls: 0.0284, d2.loss_bbox: 0.3079, d3.loss_cls: 0.0275, d3.loss_bbox: 0.3001, d4.loss_cls: 0.0273, d4.loss_bbox: 0.2877, loss_distill: 0.1421, loss: 2.1788, grad_norm: 0.7400
+2025-09-15 14:05:37,248 - mmdet - INFO - Epoch [27][150/220]	lr: 1.659e-06, eta: 0:59:03, time: 5.190, data_time: 0.408, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2887, d0.loss_cls: 0.0337, d0.loss_bbox: 0.3515, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3244, d2.loss_cls: 0.0281, d2.loss_bbox: 0.3079, d3.loss_cls: 0.0273, d3.loss_bbox: 0.3002, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2880, loss_distill: 0.1424, loss: 2.1759, grad_norm: 0.7564
+2025-09-15 14:09:55,025 - mmdet - INFO - Epoch [27][200/220]	lr: 1.442e-06, eta: 0:55:03, time: 5.155, data_time: 0.399, memory: 8219, loss_cls: 0.0271, loss_bbox: 0.2872, d0.loss_cls: 0.0338, d0.loss_bbox: 0.3496, d1.loss_cls: 0.0296, d1.loss_bbox: 0.3232, d2.loss_cls: 0.0282, d2.loss_bbox: 0.3053, d3.loss_cls: 0.0273, d3.loss_bbox: 0.2980, d4.loss_cls: 0.0270, d4.loss_bbox: 0.2861, loss_distill: 0.1423, loss: 2.1647, grad_norm: 0.6885
+2025-09-15 14:11:34,740 - mmdet - INFO - Saving checkpoint at 27 epochs
+2025-09-15 14:16:08,000 - mmdet - INFO - Epoch [28][50/220]	lr: 1.163e-06, eta: 0:49:12, time: 5.457, data_time: 0.627, memory: 8219, loss_cls: 0.0270, loss_bbox: 0.2861, d0.loss_cls: 0.0336, d0.loss_bbox: 0.3495, d1.loss_cls: 0.0295, d1.loss_bbox: 0.3232, d2.loss_cls: 0.0280, d2.loss_bbox: 0.3056, d3.loss_cls: 0.0272, d3.loss_bbox: 0.2979, d4.loss_cls: 0.0269, d4.loss_bbox: 0.2859, loss_distill: 0.1414, loss: 2.1619, grad_norm: 0.7174
+2025-09-15 14:20:25,926 - mmdet - INFO - Epoch [28][100/220]	lr: 9.816e-07, eta: 0:45:13, time: 5.159, data_time: 0.393, memory: 8219, loss_cls: 0.0276, loss_bbox: 0.2911, d0.loss_cls: 0.0342, d0.loss_bbox: 0.3548, d1.loss_cls: 0.0300, d1.loss_bbox: 0.3269, d2.loss_cls: 0.0286, d2.loss_bbox: 0.3093, d3.loss_cls: 0.0278, d3.loss_bbox: 0.3013, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2902, loss_distill: 0.1425, loss: 2.1917, grad_norm: 0.7202
+2025-09-15 14:24:42,306 - mmdet - INFO - Epoch [28][150/220]	lr: 8.155e-07, eta: 0:41:12, time: 5.128, data_time: 0.457, memory: 8219, loss_cls: 0.0272, loss_bbox: 0.2878, d0.loss_cls: 0.0339, d0.loss_bbox: 0.3490, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3224, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3065, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2982, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2865, loss_distill: 0.1419, loss: 2.1662, grad_norm: 0.6470
+2025-09-15 14:29:00,671 - mmdet - INFO - Epoch [28][200/220]	lr: 6.645e-07, eta: 0:37:12, time: 5.167, data_time: 0.398, memory: 8219, loss_cls: 0.0275, loss_bbox: 0.2863, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3507, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3231, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3063, d3.loss_cls: 0.0276, d3.loss_bbox: 0.2977, d4.loss_cls: 0.0274, d4.loss_bbox: 0.2854, loss_distill: 0.1428, loss: 2.1672, grad_norm: 0.7023
+2025-09-15 14:30:40,324 - mmdet - INFO - Saving checkpoint at 28 epochs
+2025-09-15 14:35:09,100 - mmdet - INFO - Epoch [29][50/220]	lr: 4.787e-07, eta: 0:31:25, time: 5.367, data_time: 0.624, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2886, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3514, d1.loss_cls: 0.0299, d1.loss_bbox: 0.3243, d2.loss_cls: 0.0283, d2.loss_bbox: 0.3074, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2996, d4.loss_cls: 0.0271, d4.loss_bbox: 0.2879, loss_distill: 0.1424, loss: 2.1758, grad_norm: 0.7527
+2025-09-15 14:39:14,115 - mmdet - INFO - Epoch [29][100/220]	lr: 3.645e-07, eta: 0:27:24, time: 4.901, data_time: 0.418, memory: 8219, loss_cls: 0.0273, loss_bbox: 0.2862, d0.loss_cls: 0.0341, d0.loss_bbox: 0.3497, d1.loss_cls: 0.0298, d1.loss_bbox: 0.3229, d2.loss_cls: 0.0285, d2.loss_bbox: 0.3048, d3.loss_cls: 0.0275, d3.loss_bbox: 0.2970, d4.loss_cls: 0.0272, d4.loss_bbox: 0.2852, loss_distill: 0.1418, loss: 2.1622, grad_norm: 0.7722
+slurmstepd: error: *** STEP 32506295.1 ON gl1503 CANCELLED AT 2025-09-15T14:40:19 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 32506295 ON gl1503 CANCELLED AT 2025-09-15T14:40:19 DUE TO TIME LIMIT ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+WARNING:torch.distributed.elastic.agent.server.api:Received 15 death signal, shutting down workers
+WARNING:torch.distributed.elastic.multiprocessing.api:Sending process 3758723 closing signal SIGTERM
+WARNING:torch.distributed.elastic.agent.server.api:Received 15 death signal, shutting down workers
+WARNING:torch.distributed.elastic.multiprocessing.api:Sending process 2305913 closing signal SIGTERM
+srun: got SIGCONT
+WARNING:torch.distributed.elastic.multiprocessing.api:Sending process 3758723 closing signal SIGTERM
+srun: forcing job termination

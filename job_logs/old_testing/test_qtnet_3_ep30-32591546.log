@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "tools/test.py", line 6, in <module>
+    import mmcv
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/__init__.py", line 5, in <module>
+    from .image import *
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/image/__init__.py", line 10, in <module>
+    from .misc import tensor2imgs
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/image/misc.py", line 7, in <module>
+    import torch
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/__init__.py", line 233, in <module>
+    for name in dir(_C):
+NameError: name '_C' is not defined

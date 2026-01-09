@@ -1,0 +1,2373 @@
+CPUS: 4
+GPUS: 1
+NODES: 2
+Nodes List : gl[1510,1515]
+Job Nodes List: gl[1510,1515]
+Master node is gl1510
+RDZV_ENDPOINT=10.164.10.10
+srun: Step created for StepId=35976405.1
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 2
+  max_nodes        : 2
+  nproc_per_node   : 1
+  run_id           : 35976405
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.10
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_0zz0q8_p/35976405_vorkp_1s
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/train.py
+  min_nodes        : 2
+  max_nodes        : 2
+  nproc_per_node   : 1
+  run_id           : 35976405
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.10
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_5ctczj4t/35976405_tzli52od
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1510.arc-ts.umich.edu
+  master_port=53705
+  group_rank=0
+  group_world_size=2
+  local_ranks=[0]
+  role_ranks=[0]
+  global_ranks=[0]
+  role_world_sizes=[2]
+  global_world_sizes=[2]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_0zz0q8_p/35976405_vorkp_1s/attempt_0/0/error.json
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1510.arc-ts.umich.edu
+  master_port=53705
+  group_rank=1
+  group_world_size=2
+  local_ranks=[0]
+  role_ranks=[1]
+  global_ranks=[1]
+  role_world_sizes=[2]
+  global_world_sizes=[2]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_5ctczj4t/35976405_tzli52od/attempt_0/0/error.json
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:53705 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:53705 (errno: 97 - Address family not supported by protocol).
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+projects.mmdet3d_plugin
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:53705 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:53705 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1510.arc-ts.umich.edu]:53705 (errno: 97 - Address family not supported by protocol).
+Total GPUS: 1
+Total GPUS: 1
+2025-11-14 00:40:57,524 - mmdet - INFO - Environment info:
+------------------------------------------------------------
+sys.platform: linux
+Python: 3.8.20 (default, Oct  3 2024, 15:24:27) [GCC 11.2.0]
+CUDA available: True
+GPU 0: NVIDIA A40
+CUDA_HOME: None
+GCC: gcc (GCC) 8.5.0 20210514 (Red Hat 8.5.0-26)
+PyTorch: 1.12.0
+PyTorch compiling details: PyTorch built with:
+  - GCC 9.3
+  - C++ Version: 201402
+  - Intel(R) oneAPI Math Kernel Library Version 2023.1-Product Build 20230303 for Intel(R) 64 architecture applications
+  - Intel(R) MKL-DNN v2.6.0 (Git Hash 52b5f107dd9cf10910aaa19cb47f3abf9b349815)
+  - OpenMP 201511 (a.k.a. OpenMP 4.5)
+  - LAPACK is enabled (usually provided by MKL)
+  - NNPACK is enabled
+  - CPU capability usage: AVX2
+  - CUDA Runtime 11.3
+  - NVCC architecture flags: -gencode;arch=compute_37,code=sm_37;-gencode;arch=compute_50,code=sm_50;-gencode;arch=compute_60,code=sm_60;-gencode;arch=compute_61,code=sm_61;-gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_37,code=compute_37
+  - CuDNN 8.3.2  (built against CUDA 11.5)
+  - Magma 2.5.2
+  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CUDA_VERSION=11.3, CUDNN_VERSION=8.3.2, CXX_COMPILER=/opt/rh/devtoolset-9/root/usr/bin/c++, CXX_FLAGS= -Wno-deprecated -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -fopenmp -DNDEBUG -DUSE_KINETO -DUSE_FBGEMM -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -DEDGE_PROFILER_USE_KINETO -O2 -fPIC -Wno-narrowing -Wall -Wextra -Werror=return-type -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-unused-local-typedefs -Wno-strict-overflow -Wno-strict-aliasing -Wno-error=deprecated-declarations -Wno-stringop-overflow -Wno-psabi -Wno-error=pedantic -Wno-error=redundant-decls -Wno-error=old-style-cast -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Werror=cast-function-type -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_VERSION=1.12.0, USE_CUDA=ON, USE_CUDNN=ON, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_MKL=ON, USE_MKLDNN=OFF, USE_MPI=OFF, USE_NCCL=ON, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, 
+
+TorchVision: 0.13.0
+OpenCV: 4.11.0
+MMCV: 1.5.2
+MMCV Compiler: GCC 8.5
+MMCV CUDA Compiler: 11.3
+MMDetection: 2.24.0
+MMSegmentation: 0.29.1
+MMDetection3D: 1.0.0rc6+5bf8fb2
+spconv2.0: True
+------------------------------------------------------------
+
+2025-11-14 00:40:59,684 - mmdet - INFO - Distributed training: True
+2025-11-14 00:41:01,749 - mmdet - INFO - Config:
+plugin = True
+plugin_dir = 'projects/mmdet3d_plugin/'
+point_cloud_range = [-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]
+class_names = [
+    'car', 'truck', 'construction_vehicle', 'bus', 'trailer', 'barrier',
+    'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+]
+voxel_size = [0.075, 0.075, 0.2]
+out_size_factor = 8
+num_frames = 5
+num_prev_queries_used = 300
+num_max_qtnet_queries_used = 300
+dataset_type = 'TemporalNuScenesGTDataset'
+data_root = 'data/nuscenes/'
+features_root = 'data/nuscenes/nuscenes-cmt-queryFeats/'
+file_client_args = dict(backend='disk')
+input_modality = dict(
+    use_lidar=True,
+    use_camera=True,
+    use_radar=False,
+    use_map=False,
+    use_external=False)
+img_norm_cfg = dict(
+    mean=[103.53, 116.28, 123.675], std=[57.375, 57.12, 58.395], to_rgb=False)
+ida_aug_conf = dict(
+    resize_lim=(0.94, 1.25),
+    final_dim=(640, 1600),
+    bot_pct_lim=(0.0, 0.0),
+    rot_lim=(0.0, 0.0),
+    H=900,
+    W=1600,
+    rand_flip=True)
+train_pipeline = [
+    dict(
+        type='LoadPointsFromFile',
+        coord_type='LIDAR',
+        load_dim=5,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(
+        type='LoadPointsFromMultiSweeps',
+        sweeps_num=10,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(type='LoadMultiViewImageFromFiles'),
+    dict(
+        type='LoadMultiFeaturesFromFile',
+        num_frames=5,
+        file_client_args=dict(backend='disk')),
+    dict(type='LoadAnnotations3D', with_bbox_3d=True, with_label_3d=True),
+    dict(
+        type='GlobalRotScaleTransAll',
+        rot_range=[0, 0],
+        scale_ratio_range=[1.0, 1.0],
+        translation_std=[0, 0, 0]),
+    dict(
+        type='ObjectRangeFilter',
+        point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+    dict(
+        type='ObjectNameFilter',
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ]),
+    dict(
+        type='ResizeCropFlipImage',
+        data_aug_conf=dict(
+            resize_lim=(0.94, 1.25),
+            final_dim=(640, 1600),
+            bot_pct_lim=(0.0, 0.0),
+            rot_lim=(0.0, 0.0),
+            H=900,
+            W=1600,
+            rand_flip=True),
+        training=True),
+    dict(
+        type='NormalizeMultiviewImage',
+        mean=[103.53, 116.28, 123.675],
+        std=[57.375, 57.12, 58.395],
+        to_rgb=False),
+    dict(type='PadMultiViewImage', size_divisor=32),
+    dict(
+        type='DefaultFormatBundle3D',
+        class_names=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ]),
+    dict(
+        type='Collect3D',
+        keys=[
+            'points', 'img', 'gt_bboxes_3d', 'gt_labels_3d', 'queries',
+            'pred_results', 'reference'
+        ],
+        meta_keys=('filename', 'ori_shape', 'img_shape', 'lidar2img',
+                   'depth2img', 'cam2img', 'pad_shape', 'scale_factor', 'flip',
+                   'pcd_horizontal_flip', 'pcd_vertical_flip', 'box_mode_3d',
+                   'box_type_3d', 'img_norm_cfg', 'pcd_trans', 'sample_idx',
+                   'pcd_scale_factor', 'pcd_rotation', 'pts_filename',
+                   'transformation_3d_flow', 'rot_degree', 'gt_bboxes_3d',
+                   'gt_labels_3d', 'prev_sample_idx', 'timestamp', 'poses'))
+]
+test_pipeline = [
+    dict(
+        type='LoadPointsFromFile',
+        coord_type='LIDAR',
+        load_dim=5,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(
+        type='LoadPointsFromMultiSweeps',
+        sweeps_num=10,
+        use_dim=[0, 1, 2, 3, 4]),
+    dict(type='LoadMultiViewImageFromFiles'),
+    dict(
+        type='LoadMultiFeaturesFromFile',
+        num_frames=5,
+        file_client_args=dict(backend='disk')),
+    dict(type='LoadAnnotations3D', with_bbox_3d=True, with_label_3d=True),
+    dict(
+        type='MultiScaleFlipAug3D',
+        img_scale=(1333, 800),
+        pts_scale_ratio=1,
+        flip=False,
+        transforms=[
+            dict(
+                type='GlobalRotScaleTrans',
+                rot_range=[0, 0],
+                scale_ratio_range=[1.0, 1.0],
+                translation_std=[0, 0, 0]),
+            dict(type='RandomFlip3D'),
+            dict(
+                type='ResizeCropFlipImage',
+                data_aug_conf=dict(
+                    resize_lim=(0.94, 1.25),
+                    final_dim=(640, 1600),
+                    bot_pct_lim=(0.0, 0.0),
+                    rot_lim=(0.0, 0.0),
+                    H=900,
+                    W=1600,
+                    rand_flip=True),
+                training=False),
+            dict(
+                type='NormalizeMultiviewImage',
+                mean=[103.53, 116.28, 123.675],
+                std=[57.375, 57.12, 58.395],
+                to_rgb=False),
+            dict(type='PadMultiViewImage', size_divisor=32),
+            dict(
+                type='DefaultFormatBundle3D',
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='Collect3D',
+                keys=[
+                    'points', 'img', 'queries', 'pred_results', 'reference',
+                    'gt_bboxes_3d'
+                ],
+                meta_keys=('filename', 'ori_shape', 'img_shape', 'lidar2img',
+                           'depth2img', 'cam2img', 'pad_shape', 'scale_factor',
+                           'flip', 'pcd_horizontal_flip', 'pcd_vertical_flip',
+                           'box_mode_3d', 'box_type_3d', 'img_norm_cfg',
+                           'pcd_trans', 'sample_idx', 'pcd_scale_factor',
+                           'pcd_rotation', 'pts_filename',
+                           'transformation_3d_flow', 'rot_degree',
+                           'prev_sample_idx', 'timestamp', 'poses',
+                           'scene_token'))
+        ])
+]
+data = dict(
+    samples_per_gpu=4,
+    workers_per_gpu=4,
+    train=dict(
+        type='TemporalNuScenesGTDataset',
+        num_frames=5,
+        data_root='data/nuscenes/',
+        ann_file='data/nuscenes/nuscenes_infos_train.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadPointsFromFile',
+                coord_type='LIDAR',
+                load_dim=5,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(
+                type='LoadPointsFromMultiSweeps',
+                sweeps_num=10,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(type='LoadMultiViewImageFromFiles'),
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=5,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='LoadAnnotations3D',
+                with_bbox_3d=True,
+                with_label_3d=True),
+            dict(
+                type='GlobalRotScaleTransAll',
+                rot_range=[0, 0],
+                scale_ratio_range=[1.0, 1.0],
+                translation_std=[0, 0, 0]),
+            dict(
+                type='ObjectRangeFilter',
+                point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+            dict(
+                type='ObjectNameFilter',
+                classes=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='ResizeCropFlipImage',
+                data_aug_conf=dict(
+                    resize_lim=(0.94, 1.25),
+                    final_dim=(640, 1600),
+                    bot_pct_lim=(0.0, 0.0),
+                    rot_lim=(0.0, 0.0),
+                    H=900,
+                    W=1600,
+                    rand_flip=True),
+                training=True),
+            dict(
+                type='NormalizeMultiviewImage',
+                mean=[103.53, 116.28, 123.675],
+                std=[57.375, 57.12, 58.395],
+                to_rgb=False),
+            dict(type='PadMultiViewImage', size_divisor=32),
+            dict(
+                type='DefaultFormatBundle3D',
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ]),
+            dict(
+                type='Collect3D',
+                keys=[
+                    'points', 'img', 'gt_bboxes_3d', 'gt_labels_3d', 'queries',
+                    'pred_results', 'reference'
+                ],
+                meta_keys=('filename', 'ori_shape', 'img_shape', 'lidar2img',
+                           'depth2img', 'cam2img', 'pad_shape', 'scale_factor',
+                           'flip', 'pcd_horizontal_flip', 'pcd_vertical_flip',
+                           'box_mode_3d', 'box_type_3d', 'img_norm_cfg',
+                           'pcd_trans', 'sample_idx', 'pcd_scale_factor',
+                           'pcd_rotation', 'pts_filename',
+                           'transformation_3d_flow', 'rot_degree',
+                           'gt_bboxes_3d', 'gt_labels_3d', 'prev_sample_idx',
+                           'timestamp', 'poses'))
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=True,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=False,
+        features_root='data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'),
+    val=dict(
+        type='TemporalNuScenesGTDataset',
+        num_frames=5,
+        data_root='data/nuscenes/',
+        ann_file='data/nuscenes/nuscenes_infos_val.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadPointsFromFile',
+                coord_type='LIDAR',
+                load_dim=5,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(
+                type='LoadPointsFromMultiSweeps',
+                sweeps_num=10,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(type='LoadMultiViewImageFromFiles'),
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=5,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='LoadAnnotations3D',
+                with_bbox_3d=True,
+                with_label_3d=True),
+            dict(
+                type='MultiScaleFlipAug3D',
+                img_scale=(1333, 800),
+                pts_scale_ratio=1,
+                flip=False,
+                transforms=[
+                    dict(
+                        type='GlobalRotScaleTrans',
+                        rot_range=[0, 0],
+                        scale_ratio_range=[1.0, 1.0],
+                        translation_std=[0, 0, 0]),
+                    dict(type='RandomFlip3D'),
+                    dict(
+                        type='ResizeCropFlipImage',
+                        data_aug_conf=dict(
+                            resize_lim=(0.94, 1.25),
+                            final_dim=(640, 1600),
+                            bot_pct_lim=(0.0, 0.0),
+                            rot_lim=(0.0, 0.0),
+                            H=900,
+                            W=1600,
+                            rand_flip=True),
+                        training=False),
+                    dict(
+                        type='NormalizeMultiviewImage',
+                        mean=[103.53, 116.28, 123.675],
+                        std=[57.375, 57.12, 58.395],
+                        to_rgb=False),
+                    dict(type='PadMultiViewImage', size_divisor=32),
+                    dict(
+                        type='DefaultFormatBundle3D',
+                        class_names=[
+                            'car', 'truck', 'construction_vehicle', 'bus',
+                            'trailer', 'barrier', 'motorcycle', 'bicycle',
+                            'pedestrian', 'traffic_cone'
+                        ]),
+                    dict(
+                        type='Collect3D',
+                        keys=[
+                            'points', 'img', 'queries', 'pred_results',
+                            'reference', 'gt_bboxes_3d'
+                        ],
+                        meta_keys=('filename', 'ori_shape', 'img_shape',
+                                   'lidar2img', 'depth2img', 'cam2img',
+                                   'pad_shape', 'scale_factor', 'flip',
+                                   'pcd_horizontal_flip', 'pcd_vertical_flip',
+                                   'box_mode_3d', 'box_type_3d',
+                                   'img_norm_cfg', 'pcd_trans', 'sample_idx',
+                                   'pcd_scale_factor', 'pcd_rotation',
+                                   'pts_filename', 'transformation_3d_flow',
+                                   'rot_degree', 'prev_sample_idx',
+                                   'timestamp', 'poses', 'scene_token'))
+                ])
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=True,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=True,
+        features_root='data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'),
+    test=dict(
+        type='TemporalNuScenesGTDataset',
+        num_frames=5,
+        data_root='data/nuscenes/',
+        ann_file='data/nuscenes/nuscenes_infos_val.pkl',
+        load_interval=1,
+        pipeline=[
+            dict(
+                type='LoadPointsFromFile',
+                coord_type='LIDAR',
+                load_dim=5,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(
+                type='LoadPointsFromMultiSweeps',
+                sweeps_num=10,
+                use_dim=[0, 1, 2, 3, 4]),
+            dict(type='LoadMultiViewImageFromFiles'),
+            dict(
+                type='LoadMultiFeaturesFromFile',
+                num_frames=5,
+                file_client_args=dict(backend='disk')),
+            dict(
+                type='LoadAnnotations3D',
+                with_bbox_3d=True,
+                with_label_3d=True),
+            dict(
+                type='MultiScaleFlipAug3D',
+                img_scale=(1333, 800),
+                pts_scale_ratio=1,
+                flip=False,
+                transforms=[
+                    dict(
+                        type='GlobalRotScaleTrans',
+                        rot_range=[0, 0],
+                        scale_ratio_range=[1.0, 1.0],
+                        translation_std=[0, 0, 0]),
+                    dict(type='RandomFlip3D'),
+                    dict(
+                        type='ResizeCropFlipImage',
+                        data_aug_conf=dict(
+                            resize_lim=(0.94, 1.25),
+                            final_dim=(640, 1600),
+                            bot_pct_lim=(0.0, 0.0),
+                            rot_lim=(0.0, 0.0),
+                            H=900,
+                            W=1600,
+                            rand_flip=True),
+                        training=False),
+                    dict(
+                        type='NormalizeMultiviewImage',
+                        mean=[103.53, 116.28, 123.675],
+                        std=[57.375, 57.12, 58.395],
+                        to_rgb=False),
+                    dict(type='PadMultiViewImage', size_divisor=32),
+                    dict(
+                        type='DefaultFormatBundle3D',
+                        class_names=[
+                            'car', 'truck', 'construction_vehicle', 'bus',
+                            'trailer', 'barrier', 'motorcycle', 'bicycle',
+                            'pedestrian', 'traffic_cone'
+                        ]),
+                    dict(
+                        type='Collect3D',
+                        keys=[
+                            'points', 'img', 'queries', 'pred_results',
+                            'reference', 'gt_bboxes_3d'
+                        ],
+                        meta_keys=('filename', 'ori_shape', 'img_shape',
+                                   'lidar2img', 'depth2img', 'cam2img',
+                                   'pad_shape', 'scale_factor', 'flip',
+                                   'pcd_horizontal_flip', 'pcd_vertical_flip',
+                                   'box_mode_3d', 'box_type_3d',
+                                   'img_norm_cfg', 'pcd_trans', 'sample_idx',
+                                   'pcd_scale_factor', 'pcd_rotation',
+                                   'pts_filename', 'transformation_3d_flow',
+                                   'rot_degree', 'prev_sample_idx',
+                                   'timestamp', 'poses', 'scene_token'))
+                ])
+        ],
+        classes=[
+            'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+            'barrier', 'motorcycle', 'bicycle', 'pedestrian', 'traffic_cone'
+        ],
+        modality=dict(
+            use_lidar=True,
+            use_camera=True,
+            use_radar=False,
+            use_map=False,
+            use_external=False),
+        test_mode=True,
+        features_root='data/nuscenes/nuscenes-cmt-queryFeats/',
+        box_type_3d='LiDAR'))
+model = dict(
+    type='TemporalCmtDetector',
+    use_grid_mask=True,
+    init_cfg=dict(
+        model_init='work_dir/verified_init_weights/cmt_qtnet_frames5.pth'),
+    img_backbone=dict(
+        type='VoVNet',
+        spec_name='V-99-eSE',
+        norm_eval=True,
+        frozen_stages=-1,
+        input_ch=3,
+        out_features=('stage4', 'stage5')),
+    img_neck=dict(
+        type='CPFPN', in_channels=[768, 1024], out_channels=256, num_outs=2),
+    pts_voxel_layer=dict(
+        num_point_features=5,
+        max_num_points=10,
+        voxel_size=[0.075, 0.075, 0.2],
+        max_voxels=(120000, 160000),
+        point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0]),
+    pts_voxel_encoder=dict(type='HardSimpleVFE', num_features=5),
+    pts_middle_encoder=dict(
+        type='SparseEncoder',
+        in_channels=5,
+        sparse_shape=[41, 1440, 1440],
+        output_channels=128,
+        order=('conv', 'norm', 'act'),
+        encoder_channels=((16, 16, 32), (32, 32, 64), (64, 64, 128), (128,
+                                                                      128)),
+        encoder_paddings=((0, 0, 1), (0, 0, 1), (0, 0, [0, 1, 1]), (0, 0)),
+        block_type='basicblock'),
+    pts_backbone=dict(
+        type='SECOND',
+        in_channels=256,
+        out_channels=[128, 256],
+        layer_nums=[5, 5],
+        layer_strides=[1, 2],
+        norm_cfg=dict(type='BN', eps=0.001, momentum=0.01),
+        conv_cfg=dict(type='Conv2d', bias=False)),
+    pts_neck=dict(
+        type='SECONDFPN',
+        in_channels=[128, 256],
+        out_channels=[256, 256],
+        upsample_strides=[1, 2],
+        norm_cfg=dict(type='BN', eps=0.001, momentum=0.01),
+        upsample_cfg=dict(type='deconv', bias=False),
+        use_conv_for_no_stride=True),
+    pts_bbox_head=dict(
+        type='TemporalCmtHeadQTNetPoses',
+        in_channels=512,
+        hidden_dim=256,
+        downsample_scale=8,
+        num_frames=5,
+        enable_dn_training=False,
+        extension=True,
+        num_prev_queries=300,
+        common_heads=dict(
+            center=(2, 2), height=(1, 2), dim=(3, 2), rot=(2, 2), vel=(2, 2)),
+        qtnet_common_heads=dict(
+            center=(2, 3), height=(1, 3), dim=(3, 3), rot=(2, 3), vel=(2, 3)),
+        tasks=[
+            dict(
+                num_class=10,
+                class_names=[
+                    'car', 'truck', 'construction_vehicle', 'bus', 'trailer',
+                    'barrier', 'motorcycle', 'bicycle', 'pedestrian',
+                    'traffic_cone'
+                ])
+        ],
+        bbox_coder=dict(
+            type='MultiTaskBBoxCoder',
+            post_center_range=[-61.2, -61.2, -10.0, 61.2, 61.2, 10.0],
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            max_num=300,
+            voxel_size=[0.075, 0.075, 0.2],
+            num_classes=10),
+        temporal_bbox_coder=dict(
+            type='MultiTaskBBoxCoder',
+            post_center_range=[-61.2, -61.2, -10.0, 61.2, 61.2, 10.0],
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            max_num=300,
+            voxel_size=[0.075, 0.075, 0.2],
+            num_classes=10),
+        separate_head=dict(
+            type='SeparateTaskHead', init_bias=-2.19, final_kernel=1),
+        transformer=dict(
+            type='CmtTransformer',
+            decoder=dict(
+                type='PETRTransformerDecoder',
+                return_intermediate=True,
+                num_layers=6,
+                transformerlayers=dict(
+                    type='PETRTransformerDecoderLayer',
+                    with_cp=False,
+                    attn_cfgs=[
+                        dict(
+                            type='MultiheadAttention',
+                            embed_dims=256,
+                            num_heads=8,
+                            dropout=0.1),
+                        dict(
+                            type='PETRMultiheadFlashAttention',
+                            embed_dims=256,
+                            num_heads=8,
+                            dropout=0.1)
+                    ],
+                    ffn_cfgs=dict(
+                        type='FFN',
+                        embed_dims=256,
+                        feedforward_channels=1024,
+                        num_fcs=2,
+                        ffn_drop=0.0,
+                        act_cfg=dict(type='ReLU', inplace=True)),
+                    feedforward_channels=1024,
+                    operation_order=('self_attn', 'norm', 'cross_attn', 'norm',
+                                     'ffn', 'norm')))),
+        loss_cls=dict(
+            type='FocalLoss',
+            use_sigmoid=True,
+            gamma=2,
+            alpha=0.25,
+            reduction='mean',
+            loss_weight=2.0),
+        loss_bbox=dict(type='L1Loss', reduction='mean', loss_weight=0.25),
+        loss_heatmap=dict(
+            type='GaussianFocalLoss', reduction='mean', loss_weight=1.0)),
+    train_cfg=dict(
+        pts=dict(
+            dataset='nuScenes',
+            assigner=dict(
+                type='HungarianAssigner3D',
+                cls_cost=dict(type='FocalLossCost', weight=2.0),
+                reg_cost=dict(type='BBox3DL1Cost', weight=0.25),
+                iou_cost=dict(type='IoUCost', weight=0.0),
+                pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+                code_weights=[
+                    2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.2, 0.2
+                ]),
+            pos_weight=-1,
+            gaussian_overlap=0.1,
+            min_radius=2,
+            grid_size=[1440, 1440, 40],
+            voxel_size=[0.075, 0.075, 0.2],
+            out_size_factor=8,
+            code_weights=[2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.2, 0.2],
+            point_cloud_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0])),
+    test_cfg=dict(
+        pts=dict(
+            dataset='nuScenes',
+            grid_size=[1440, 1440, 40],
+            out_size_factor=8,
+            pc_range=[-54.0, -54.0, -5.0, 54.0, 54.0, 3.0],
+            voxel_size=[0.075, 0.075, 0.2],
+            nms_type=None,
+            nms_thr=0.2,
+            use_rotate_nms=True,
+            max_num=200)))
+optimizer = dict(
+    type='AdamW',
+    lr=1e-05,
+    capturable=True,
+    weight_decay=0.001,
+    paramwise_cfg=dict(
+        custom_keys=dict(
+            img_backbone=dict(lr_mult=0.01, decay_mult=5),
+            img_neck=dict(lr_mult=0.1))))
+optimizer_config = dict(grad_clip=dict(max_norm=50, norm_type=2))
+lr_config = dict(
+    policy='cyclic',
+    target_ratio=(1, 1e-05),
+    cyclic_times=1,
+    step_ratio_up=0.05)
+momentum_config = dict(
+    policy='cyclic',
+    target_ratio=(0.8947368421052632, 1),
+    cyclic_times=1,
+    step_ratio_up=0.4)
+total_epochs = 20
+evaluation = dict(
+    interval=1, gpu_collect=True, save_best='pts_bbox_NuScenes/mAP')
+checkpoint_config = dict(interval=1, max_keep_ckpts=2, save_last=True)
+log_config = dict(
+    interval=50,
+    hooks=[dict(type='TextLoggerHook'),
+           dict(type='TensorboardLoggerHook')])
+dist_params = dict(backend='nccl')
+log_level = 'INFO'
+work_dir = 'work_dir/train_temporal_cmt_qtnet_no_dn_lr1e5'
+load_from = None
+resume_from = None
+workflow = [('train', 1)]
+gpu_ids = range(0, 2)
+find_unused_parameters = True
+
+2025-11-14 00:41:01,749 - mmdet - INFO - Set random seed to 0, deterministic: False
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+2025-11-14 00:41:04,911 - mmdet - INFO - Model:
+TemporalCmtDetector(
+  (pts_voxel_encoder): HardSimpleVFE()
+  (pts_middle_encoder): SparseEncoder(
+    (conv_input): SparseSequential(
+      (0): SubMConv3d(5, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+      (1): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+    )
+    (encoder_layers): SparseSequential(
+      (encoder_layer1): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(16, 16, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(16, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (2): SparseSequential(
+          (0): SparseConv3d(16, 32, kernel_size=[3, 3, 3], stride=[2, 2, 2], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (1): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (2): ReLU(inplace=True)
+        )
+      )
+      (encoder_layer2): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(32, 32, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(32, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (2): SparseSequential(
+          (0): SparseConv3d(32, 64, kernel_size=[3, 3, 3], stride=[2, 2, 2], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (1): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (2): ReLU(inplace=True)
+        )
+      )
+      (encoder_layer3): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(64, 64, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(64, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (2): SparseSequential(
+          (0): SparseConv3d(64, 128, kernel_size=[3, 3, 3], stride=[2, 2, 2], padding=[0, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (2): ReLU(inplace=True)
+        )
+      )
+      (encoder_layer4): SparseSequential(
+        (0): SparseBasicBlock(
+          (conv1): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+        (1): SparseBasicBlock(
+          (conv1): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (conv2): SubMConv3d(128, 128, kernel_size=[3, 3, 3], stride=[1, 1, 1], padding=[1, 1, 1], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+          (bn2): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+          (relu): ReLU(inplace=True)
+        )
+      )
+    )
+    (conv_out): SparseSequential(
+      (0): SparseConv3d(128, 128, kernel_size=[3, 1, 1], stride=[2, 1, 1], padding=[0, 0, 0], dilation=[1, 1, 1], output_padding=[0, 0, 0], bias=False, algo=ConvAlgo.MaskImplicitGemm)
+      (1): BatchNorm1d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+      (2): ReLU(inplace=True)
+    )
+  )
+  (pts_backbone): SECOND(
+    (blocks): ModuleList(
+      (0): Sequential(
+        (0): Conv2d(256, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (1): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+        (3): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (4): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (5): ReLU(inplace=True)
+        (6): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (7): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (8): ReLU(inplace=True)
+        (9): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (10): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (11): ReLU(inplace=True)
+        (12): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (13): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (14): ReLU(inplace=True)
+        (15): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (16): BatchNorm2d(128, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (17): ReLU(inplace=True)
+      )
+      (1): Sequential(
+        (0): Conv2d(128, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+        (1): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+        (3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (4): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (5): ReLU(inplace=True)
+        (6): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (7): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (8): ReLU(inplace=True)
+        (9): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (10): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (11): ReLU(inplace=True)
+        (12): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (13): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (14): ReLU(inplace=True)
+        (15): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+        (16): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (17): ReLU(inplace=True)
+      )
+    )
+  )
+  init_cfg={'type': 'Kaiming', 'layer': 'Conv2d'}
+  (pts_neck): SECONDFPN(
+    (deblocks): ModuleList(
+      (0): Sequential(
+        (0): Conv2d(128, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (1): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+      )
+      (1): Sequential(
+        (0): ConvTranspose2d(256, 256, kernel_size=(2, 2), stride=(2, 2), bias=False)
+        (1): BatchNorm2d(256, eps=0.001, momentum=0.01, affine=True, track_running_stats=True)
+        (2): ReLU(inplace=True)
+      )
+    )
+  )
+  init_cfg=[{'type': 'Kaiming', 'layer': 'ConvTranspose2d'}, {'type': 'Constant', 'layer': 'NaiveSyncBatchNorm2d', 'val': 1.0}]
+  (pts_bbox_head): TemporalCmtHeadQTNetPoses(
+    (loss_cls): FocalLoss()
+    (loss_bbox): L1Loss()
+    (loss_heatmap): GaussianFocalLoss()
+    (shared_conv): ConvModule(
+      (conv): Conv2d(512, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (activate): ReLU(inplace=True)
+    )
+    (transformer): CmtTransformer(
+      (decoder): PETRTransformerDecoder(
+        (layers): ModuleList(
+          (0): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (1): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (2): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (3): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (4): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+          (5): PETRTransformerDecoderLayer(
+            (attentions): ModuleList(
+              (0): MultiheadAttention(
+                (attn): MultiheadAttention(
+                  (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+              (1): PETRMultiheadFlashAttention(
+                (attn): FlashMHA(
+                  (inner_attn): FlashAttention()
+                  (out_proj): Linear(in_features=256, out_features=256, bias=True)
+                )
+                (proj_drop): Dropout(p=0.0, inplace=False)
+                (dropout_layer): Dropout(p=0.1, inplace=False)
+              )
+            )
+            (ffns): ModuleList(
+              (0): FFN(
+                (activate): ReLU(inplace=True)
+                (layers): Sequential(
+                  (0): Sequential(
+                    (0): Linear(in_features=256, out_features=1024, bias=True)
+                    (1): ReLU(inplace=True)
+                    (2): Dropout(p=0.0, inplace=False)
+                  )
+                  (1): Linear(in_features=1024, out_features=256, bias=True)
+                  (2): Dropout(p=0.0, inplace=False)
+                )
+                (dropout_layer): Identity()
+              )
+            )
+            (norms): ModuleList(
+              (0): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+              (2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+            )
+          )
+        )
+        (post_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+    (reference_points): Embedding(900, 3)
+    (bev_embedding): Sequential(
+      (0): Linear(in_features=512, out_features=256, bias=True)
+      (1): ReLU(inplace=True)
+      (2): Linear(in_features=256, out_features=256, bias=True)
+    )
+    (rv_embedding): Sequential(
+      (0): Linear(in_features=192, out_features=1024, bias=True)
+      (1): ReLU(inplace=True)
+      (2): Linear(in_features=1024, out_features=256, bias=True)
+    )
+    (task_heads): ModuleList(
+      (0): SeparateTaskHead(
+        (center): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (height): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 6, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (dim): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 18, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (rot): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (vel): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (cls_logits): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 60, kernel_size=(1,), stride=(1,), groups=6)
+        )
+      )
+      init_cfg={'type': 'Kaiming', 'layer': 'Conv1d'}
+    )
+    (mtm_decoder): ModuleList(
+      (0): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (1): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (2): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (3): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (4): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (5): MTMDecoder(
+        (linear_attn_v): Linear(in_features=256, out_features=256, bias=True)
+        (linear_attn_out): Linear(in_features=256, out_features=256, bias=True)
+        (linear1): Linear(in_features=256, out_features=256, bias=True)
+        (linear2): Linear(in_features=256, out_features=256, bias=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+    )
+    (fuse_query): ModuleList(
+      (0): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (1): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (2): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (3): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (4): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      (5): Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+    )
+    (qtnet_task_heads): ModuleList(
+      (0): SeparateTaskHead(
+        (center): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (height): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 6, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (dim): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 18, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (rot): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (vel): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (4): GroupLayerNorm1d()
+          (5): ReLU(inplace=True)
+          (6): Conv1d(384, 12, kernel_size=(1,), stride=(1,), groups=6)
+        )
+        (cls_logits): Sequential(
+          (0): Conv1d(1536, 384, kernel_size=(1,), stride=(1,), groups=6, bias=False)
+          (1): GroupLayerNorm1d()
+          (2): ReLU(inplace=True)
+          (3): Conv1d(384, 60, kernel_size=(1,), stride=(1,), groups=6)
+        )
+      )
+      init_cfg={'type': 'Kaiming', 'layer': 'Conv1d'}
+    )
+  )
+  (img_backbone): VoVNet(
+    (stem): Sequential(
+      (stem_1/conv): Conv2d(3, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (stem_1/norm): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (stem_1/relu): ReLU(inplace=True)
+      (stem_2/conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+      (stem_2/norm): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (stem_2/relu): ReLU(inplace=True)
+      (stem_3/conv): Conv2d(64, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (stem_3/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (stem_3/relu): ReLU(inplace=True)
+    )
+    (stage2): _OSA_stage(
+      (OSA2_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA2_1_0/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_0/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA2_1_1/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_1/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA2_1_2/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_2/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA2_1_3/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_3/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA2_1_4/conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA2_1_4/norm): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA2_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA2_1_concat/conv): Conv2d(768, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA2_1_concat/norm): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA2_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+    (stage3): _OSA_stage(
+      (Pooling): MaxPool2d(kernel_size=3, stride=2, padding=0, dilation=1, ceil_mode=True)
+      (OSA3_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA3_1_0/conv): Conv2d(256, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_0/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA3_1_1/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_1/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA3_1_2/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_2/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA3_1_3/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_3/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA3_1_4/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_1_4/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA3_1_concat/conv): Conv2d(1056, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA3_1_concat/norm): BatchNorm2d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA3_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(512, 512, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA3_2): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA3_2_0/conv): Conv2d(512, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_0/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA3_2_1/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_1/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA3_2_2/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_2/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA3_2_3/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_3/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA3_2_4/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_2_4/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_2_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA3_2_concat/conv): Conv2d(1312, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA3_2_concat/norm): BatchNorm2d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA3_2_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(512, 512, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA3_3): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA3_3_0/conv): Conv2d(512, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_0/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA3_3_1/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_1/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA3_3_2/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_2/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA3_3_3/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_3/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA3_3_4/conv): Conv2d(160, 160, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA3_3_4/norm): BatchNorm2d(160, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA3_3_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA3_3_concat/conv): Conv2d(1312, 512, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA3_3_concat/norm): BatchNorm2d(512, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA3_3_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(512, 512, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+    (stage4): _OSA_stage(
+      (Pooling): MaxPool2d(kernel_size=3, stride=2, padding=0, dilation=1, ceil_mode=True)
+      (OSA4_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_1_0/conv): Conv2d(512, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_1_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_1_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_1_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_1_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_1_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_1_concat/conv): Conv2d(1472, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_1_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_2): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_2_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_2_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_2_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_2_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_2_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_2_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_2_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_2_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_2_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_2_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_3): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_3_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_3_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_3_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_3_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_3_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_3_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_3_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_3_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_3_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_3_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_4): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_4_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_4_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_4_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_4_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_4_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_4_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_4_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_4_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_4_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_4_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_5): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_5_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_5_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_5_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_5_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_5_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_5_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_5_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_5_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_5_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_5_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_6): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_6_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_6_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_6_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_6_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_6_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_6_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_6_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_6_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_6_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_6_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_7): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_7_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_7_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_7_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_7_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_7_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_7_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_7_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_7_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_7_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_7_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_8): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_8_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_8_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_8_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_8_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_8_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_8_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_8_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_8_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_8_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_8_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA4_9): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA4_9_0/conv): Conv2d(768, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_0/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA4_9_1/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_1/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA4_9_2/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_2/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA4_9_3/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_3/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA4_9_4/conv): Conv2d(192, 192, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA4_9_4/norm): BatchNorm2d(192, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA4_9_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA4_9_concat/conv): Conv2d(1728, 768, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA4_9_concat/norm): BatchNorm2d(768, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA4_9_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(768, 768, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+    (stage5): _OSA_stage(
+      (Pooling): MaxPool2d(kernel_size=3, stride=2, padding=0, dilation=1, ceil_mode=True)
+      (OSA5_1): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA5_1_0/conv): Conv2d(768, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_0/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA5_1_1/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_1/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA5_1_2/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_2/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA5_1_3/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_3/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA5_1_4/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_1_4/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_1_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA5_1_concat/conv): Conv2d(1888, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA5_1_concat/norm): BatchNorm2d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA5_1_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(1024, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA5_2): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA5_2_0/conv): Conv2d(1024, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_0/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA5_2_1/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_1/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA5_2_2/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_2/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA5_2_3/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_3/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA5_2_4/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_2_4/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_2_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA5_2_concat/conv): Conv2d(2144, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA5_2_concat/norm): BatchNorm2d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA5_2_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(1024, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+      (OSA5_3): _OSA_module(
+        (layers): ModuleList(
+          (0): Sequential(
+            (OSA5_3_0/conv): Conv2d(1024, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_0/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_0/relu): ReLU(inplace=True)
+          )
+          (1): Sequential(
+            (OSA5_3_1/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_1/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_1/relu): ReLU(inplace=True)
+          )
+          (2): Sequential(
+            (OSA5_3_2/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_2/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_2/relu): ReLU(inplace=True)
+          )
+          (3): Sequential(
+            (OSA5_3_3/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_3/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_3/relu): ReLU(inplace=True)
+          )
+          (4): Sequential(
+            (OSA5_3_4/conv): Conv2d(224, 224, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (OSA5_3_4/norm): BatchNorm2d(224, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+            (OSA5_3_4/relu): ReLU(inplace=True)
+          )
+        )
+        (concat): Sequential(
+          (OSA5_3_concat/conv): Conv2d(2144, 1024, kernel_size=(1, 1), stride=(1, 1), bias=False)
+          (OSA5_3_concat/norm): BatchNorm2d(1024, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+          (OSA5_3_concat/relu): ReLU(inplace=True)
+        )
+        (ese): eSEModule(
+          (avg_pool): AdaptiveAvgPool2d(output_size=1)
+          (fc): Conv2d(1024, 1024, kernel_size=(1, 1), stride=(1, 1))
+          (hsigmoid): Hsigmoid()
+        )
+      )
+    )
+  )
+  (img_neck): CPFPN(
+    (lateral_convs): ModuleList(
+      (0): ConvModule(
+        (conv): Conv2d(768, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+      (1): ConvModule(
+        (conv): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+      )
+    )
+    (fpn_convs): ModuleList(
+      (0): ConvModule(
+        (conv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      )
+    )
+  )
+  init_cfg={'type': 'Xavier', 'layer': 'Conv2d', 'distribution': 'uniform'}
+  (grid_mask): GridMask()
+  (pts_voxel_layer): SPConvVoxelization(voxel_size=[0.075 0.075 0.2  ], point_cloud_range=[-54. -54.  -5.  54.  54.   3.], max_num_points=10, max_voxels=(120000, 160000), num_point_features=5)
+)
+init_cfg={'model_init': 'work_dir/verified_init_weights/cmt_qtnet_frames5.pth'}
+load checkpoint from local path: work_dir/verified_init_weights/cmt_qtnet_frames5.pth
+gl1510:1937934:1937934 [0] NCCL INFO Bootstrap : Using ib0:10.255.57.236<0>
+gl1510:1937934:1937934 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1510:1937934:1937934 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.57.236<0>
+gl1510:1937934:1937934 [0] NCCL INFO Using network IB
+NCCL version 2.10.3+cuda11.3
+gl1515:20341:20341 [0] NCCL INFO Bootstrap : Using ib0:10.255.57.241<0>
+gl1515:20341:20341 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1515:20341:20341 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.57.241<0>
+gl1515:20341:20341 [0] NCCL INFO Using network IB
+gl1510:1937934:1938079 [0] NCCL INFO Channel 00/02 :    0   1
+gl1510:1937934:1938079 [0] NCCL INFO Channel 01/02 :    0   1
+gl1515:20341:20601 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] 0/-1/-1->1->-1
+gl1510:1937934:1938079 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] -1/-1/-1->0->1
+gl1515:20341:20601 [0] NCCL INFO Setting affinity for GPU 0 to 03
+gl1510:1937934:1938079 [0] NCCL INFO Setting affinity for GPU 0 to 0280
+gl1515:20341:20601 [0] NCCL INFO Channel 00 : 0[1e000] -> 1[1e000] [receive] via NET/IB/0
+gl1510:1937934:1938079 [0] NCCL INFO Channel 00 : 1[1e000] -> 0[1e000] [receive] via NET/IB/0
+gl1515:20341:20601 [0] NCCL INFO Channel 01 : 0[1e000] -> 1[1e000] [receive] via NET/IB/0
+gl1510:1937934:1938079 [0] NCCL INFO Channel 01 : 1[1e000] -> 0[1e000] [receive] via NET/IB/0
+gl1515:20341:20601 [0] NCCL INFO Channel 00 : 1[1e000] -> 0[1e000] [send] via NET/IB/0
+gl1510:1937934:1938079 [0] NCCL INFO Channel 00 : 0[1e000] -> 1[1e000] [send] via NET/IB/0
+gl1515:20341:20601 [0] NCCL INFO Channel 01 : 1[1e000] -> 0[1e000] [send] via NET/IB/0
+gl1510:1937934:1938079 [0] NCCL INFO Channel 01 : 0[1e000] -> 1[1e000] [send] via NET/IB/0
+gl1510:1937934:1938079 [0] NCCL INFO Connected all rings
+gl1510:1937934:1938079 [0] NCCL INFO Connected all trees
+gl1510:1937934:1938079 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 8/8/512
+gl1510:1937934:1938079 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1510:1937934:1938079 [0] NCCL INFO comm 0x152d68003060 rank 0 nranks 2 cudaDev 0 busId 1e000 - Init COMPLETE
+gl1510:1937934:1937934 [0] NCCL INFO Launch mode Parallel
+gl1515:20341:20601 [0] NCCL INFO Connected all rings
+gl1515:20341:20601 [0] NCCL INFO Connected all trees
+gl1515:20341:20601 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 8/8/512
+gl1515:20341:20601 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1515:20341:20601 [0] NCCL INFO comm 0x149288003060 rank 1 nranks 2 cudaDev 0 busId 1e000 - Init COMPLETE
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:243: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py:243: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+2025-11-14 00:41:23,182 - mmdet - INFO - Start running, host: ashri@gl1510.arc-ts.umich.edu, work_dir: /home/ashri/TemporalCmt/work_dir/train_temporal_cmt_qtnet_no_dn_lr1e5
+2025-11-14 00:41:23,182 - mmdet - INFO - Hooks will be executed in the following order:
+before_run:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(NORMAL      ) CheckpointHook                     
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_train_epoch:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(NORMAL      ) DistSamplerSeedHook                
+(LOW         ) IterTimerHook                      
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_train_iter:
+(VERY_HIGH   ) CyclicLrUpdaterHook                
+(HIGH        ) CyclicMomentumUpdaterHook          
+(LOW         ) IterTimerHook                      
+(LOW         ) DistEvalHook                       
+ -------------------- 
+after_train_iter:
+(ABOVE_NORMAL) OptimizerHook                      
+(NORMAL      ) CheckpointHook                     
+(LOW         ) IterTimerHook                      
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+after_train_epoch:
+(NORMAL      ) CheckpointHook                     
+(LOW         ) DistEvalHook                       
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_val_epoch:
+(NORMAL      ) DistSamplerSeedHook                
+(LOW         ) IterTimerHook                      
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+before_val_iter:
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_val_iter:
+(LOW         ) IterTimerHook                      
+ -------------------- 
+after_val_epoch:
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+after_run:
+(VERY_LOW    ) TextLoggerHook                     
+(VERY_LOW    ) TensorboardLoggerHook              
+ -------------------- 
+2025-11-14 00:41:23,182 - mmdet - INFO - workflow: [('train', 1)], max: 20 epochs
+2025-11-14 00:41:23,183 - mmdet - INFO - Checkpoints will be saved to /home/ashri/TemporalCmt/work_dir/train_temporal_cmt_qtnet_no_dn_lr1e5 by HardDiskBackend.
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/grid_mask.py:114: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/utils/tensor_numpy.cpp:172.)
+  mask = torch.from_numpy(mask).float().cuda()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/utils/grid_mask.py:114: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/torch/csrc/utils/tensor_numpy.cpp:172.)
+  mask = torch.from_numpy(mask).float().cuda()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  bbox_index = indexs // self.num_classes
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:83: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.post_center_range = torch.tensor(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  bbox_index = indexs // self.num_classes
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:83: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.post_center_range = torch.tensor(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+[W reducer.cpp:1251] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[W reducer.cpp:1251] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+2025-11-14 00:46:15,196 - mmdet - INFO - Epoch [1][50/3517]	lr: 1.000e-05, eta: 4 days, 17:57:28, time: 5.837, data_time: 1.055, memory: 17709, loss_cls: 0.2152, loss_bbox: 0.5720, d0.loss_cls: 0.1110, d0.loss_bbox: 0.4394, d1.loss_cls: 0.2123, d1.loss_bbox: 0.4506, d2.loss_cls: 0.2191, d2.loss_bbox: 0.5086, d3.loss_cls: 0.2081, d3.loss_bbox: 0.5998, d4.loss_cls: 0.2124, d4.loss_bbox: 0.5915, loss: 4.3400, grad_norm: 32.4394
+2025-11-14 00:50:37,545 - mmdet - INFO - Epoch [1][100/3517]	lr: 1.000e-05, eta: 4 days, 12:07:31, time: 5.247, data_time: 0.531, memory: 17709, loss_cls: 0.1165, loss_bbox: 0.3729, d0.loss_cls: 0.1041, d0.loss_bbox: 0.4174, d1.loss_cls: 0.1365, d1.loss_bbox: 0.3909, d2.loss_cls: 0.1262, d2.loss_bbox: 0.3795, d3.loss_cls: 0.1187, d3.loss_bbox: 0.3830, d4.loss_cls: 0.1174, d4.loss_bbox: 0.3806, loss: 3.0438, grad_norm: 14.6903
+2025-11-14 00:55:05,477 - mmdet - INFO - Epoch [1][150/3517]	lr: 1.000e-05, eta: 4 days, 10:51:34, time: 5.359, data_time: 0.558, memory: 17709, loss_cls: 0.0969, loss_bbox: 0.3623, d0.loss_cls: 0.1000, d0.loss_bbox: 0.4320, d1.loss_cls: 0.1121, d1.loss_bbox: 0.3996, d2.loss_cls: 0.1007, d2.loss_bbox: 0.3804, d3.loss_cls: 0.0978, d3.loss_bbox: 0.3741, d4.loss_cls: 0.0977, d4.loss_bbox: 0.3694, loss: 2.9230, grad_norm: 11.6949
+2025-11-14 00:59:22,695 - mmdet - INFO - Epoch [1][200/3517]	lr: 1.000e-05, eta: 4 days, 9:08:49, time: 5.145, data_time: 0.510, memory: 17709, loss_cls: 0.0838, loss_bbox: 0.3373, d0.loss_cls: 0.0941, d0.loss_bbox: 0.4129, d1.loss_cls: 0.0975, d1.loss_bbox: 0.3818, d2.loss_cls: 0.0879, d2.loss_bbox: 0.3594, d3.loss_cls: 0.0851, d3.loss_bbox: 0.3505, d4.loss_cls: 0.0846, d4.loss_bbox: 0.3439, loss: 2.7188, grad_norm: 10.1872
+2025-11-14 01:03:44,851 - mmdet - INFO - Epoch [1][250/3517]	lr: 1.000e-05, eta: 4 days, 8:28:23, time: 5.243, data_time: 0.601, memory: 17709, loss_cls: 0.0765, loss_bbox: 0.3323, d0.loss_cls: 0.0898, d0.loss_bbox: 0.4163, d1.loss_cls: 0.0895, d1.loss_bbox: 0.3816, d2.loss_cls: 0.0799, d2.loss_bbox: 0.3555, d3.loss_cls: 0.0782, d3.loss_bbox: 0.3452, d4.loss_cls: 0.0777, d4.loss_bbox: 0.3386, loss: 2.6611, grad_norm: 11.0686
+2025-11-14 01:08:06,305 - mmdet - INFO - Epoch [1][300/3517]	lr: 1.000e-05, eta: 4 days, 7:57:09, time: 5.228, data_time: 0.525, memory: 17709, loss_cls: 0.0782, loss_bbox: 0.3363, d0.loss_cls: 0.0910, d0.loss_bbox: 0.4202, d1.loss_cls: 0.0899, d1.loss_bbox: 0.3869, d2.loss_cls: 0.0808, d2.loss_bbox: 0.3616, d3.loss_cls: 0.0802, d3.loss_bbox: 0.3474, d4.loss_cls: 0.0796, d4.loss_bbox: 0.3419, loss: 2.6940, grad_norm: 11.2805
+2025-11-14 01:12:29,418 - mmdet - INFO - Epoch [1][350/3517]	lr: 1.000e-05, eta: 4 days, 7:39:23, time: 5.263, data_time: 0.543, memory: 17709, loss_cls: 0.0800, loss_bbox: 0.3372, d0.loss_cls: 0.0936, d0.loss_bbox: 0.4249, d1.loss_cls: 0.0907, d1.loss_bbox: 0.3886, d2.loss_cls: 0.0831, d2.loss_bbox: 0.3619, d3.loss_cls: 0.0832, d3.loss_bbox: 0.3485, d4.loss_cls: 0.0822, d4.loss_bbox: 0.3422, loss: 2.7160, grad_norm: 10.5970
+2025-11-14 01:16:44,594 - mmdet - INFO - Epoch [1][400/3517]	lr: 1.000e-05, eta: 4 days, 7:01:41, time: 5.103, data_time: 0.562, memory: 17709, loss_cls: 0.0785, loss_bbox: 0.3306, d0.loss_cls: 0.0921, d0.loss_bbox: 0.4182, d1.loss_cls: 0.0897, d1.loss_bbox: 0.3831, d2.loss_cls: 0.0834, d2.loss_bbox: 0.3558, d3.loss_cls: 0.0830, d3.loss_bbox: 0.3418, d4.loss_cls: 0.0809, d4.loss_bbox: 0.3358, loss: 2.6731, grad_norm: 10.0231
+2025-11-14 01:21:11,191 - mmdet - INFO - Epoch [1][450/3517]	lr: 1.000e-05, eta: 4 days, 7:00:57, time: 5.332, data_time: 0.552, memory: 17709, loss_cls: 0.0700, loss_bbox: 0.3294, d0.loss_cls: 0.0848, d0.loss_bbox: 0.4178, d1.loss_cls: 0.0822, d1.loss_bbox: 0.3806, d2.loss_cls: 0.0752, d2.loss_bbox: 0.3534, d3.loss_cls: 0.0748, d3.loss_bbox: 0.3369, d4.loss_cls: 0.0727, d4.loss_bbox: 0.3325, loss: 2.6103, grad_norm: 9.2522
+2025-11-14 01:25:33,975 - mmdet - INFO - Epoch [1][500/3517]	lr: 1.000e-05, eta: 4 days, 6:50:41, time: 5.256, data_time: 0.537, memory: 17709, loss_cls: 0.0703, loss_bbox: 0.3298, d0.loss_cls: 0.0858, d0.loss_bbox: 0.4191, d1.loss_cls: 0.0817, d1.loss_bbox: 0.3829, d2.loss_cls: 0.0750, d2.loss_bbox: 0.3545, d3.loss_cls: 0.0748, d3.loss_bbox: 0.3389, d4.loss_cls: 0.0727, d4.loss_bbox: 0.3334, loss: 2.6189, grad_norm: 9.3132
+2025-11-14 01:30:00,829 - mmdet - INFO - Epoch [1][550/3517]	lr: 1.000e-05, eta: 4 days, 6:50:04, time: 5.337, data_time: 0.588, memory: 17709, loss_cls: 0.0691, loss_bbox: 0.3200, d0.loss_cls: 0.0853, d0.loss_bbox: 0.4132, d1.loss_cls: 0.0813, d1.loss_bbox: 0.3752, d2.loss_cls: 0.0751, d2.loss_bbox: 0.3466, d3.loss_cls: 0.0748, d3.loss_bbox: 0.3281, d4.loss_cls: 0.0719, d4.loss_bbox: 0.3231, loss: 2.5638, grad_norm: 9.9499
+2025-11-14 01:34:18,076 - mmdet - INFO - Epoch [1][600/3517]	lr: 1.000e-05, eta: 4 days, 6:30:08, time: 5.144, data_time: 0.577, memory: 17709, loss_cls: 0.0708, loss_bbox: 0.3336, d0.loss_cls: 0.0880, d0.loss_bbox: 0.4202, d1.loss_cls: 0.0833, d1.loss_bbox: 0.3824, d2.loss_cls: 0.0773, d2.loss_bbox: 0.3560, d3.loss_cls: 0.0771, d3.loss_bbox: 0.3403, d4.loss_cls: 0.0737, d4.loss_bbox: 0.3361, loss: 2.6388, grad_norm: 9.6562
+2025-11-14 01:38:45,055 - mmdet - INFO - Epoch [1][650/3517]	lr: 1.000e-05, eta: 4 days, 6:30:04, time: 5.340, data_time: 0.528, memory: 17709, loss_cls: 0.0625, loss_bbox: 0.3261, d0.loss_cls: 0.0797, d0.loss_bbox: 0.4104, d1.loss_cls: 0.0762, d1.loss_bbox: 0.3726, d2.loss_cls: 0.0692, d2.loss_bbox: 0.3470, d3.loss_cls: 0.0682, d3.loss_bbox: 0.3311, d4.loss_cls: 0.0651, d4.loss_bbox: 0.3261, loss: 2.5342, grad_norm: 10.3041
+2025-11-14 01:43:17,022 - mmdet - INFO - Epoch [1][700/3517]	lr: 1.000e-05, eta: 4 days, 6:37:37, time: 5.439, data_time: 0.587, memory: 17709, loss_cls: 0.0677, loss_bbox: 0.3334, d0.loss_cls: 0.0861, d0.loss_bbox: 0.4182, d1.loss_cls: 0.0819, d1.loss_bbox: 0.3788, d2.loss_cls: 0.0752, d2.loss_bbox: 0.3522, d3.loss_cls: 0.0734, d3.loss_bbox: 0.3381, d4.loss_cls: 0.0701, d4.loss_bbox: 0.3339, loss: 2.6092, grad_norm: 9.9427
+2025-11-14 01:47:35,234 - mmdet - INFO - Epoch [1][750/3517]	lr: 1.000e-05, eta: 4 days, 6:22:15, time: 5.164, data_time: 0.543, memory: 17709, loss_cls: 0.0682, loss_bbox: 0.3296, d0.loss_cls: 0.0874, d0.loss_bbox: 0.4168, d1.loss_cls: 0.0826, d1.loss_bbox: 0.3787, d2.loss_cls: 0.0753, d2.loss_bbox: 0.3487, d3.loss_cls: 0.0740, d3.loss_bbox: 0.3330, d4.loss_cls: 0.0703, d4.loss_bbox: 0.3306, loss: 2.5953, grad_norm: 9.4797
+2025-11-14 01:52:00,934 - mmdet - INFO - Epoch [1][800/3517]	lr: 1.000e-05, eta: 4 days, 6:19:13, time: 5.315, data_time: 0.574, memory: 17709, loss_cls: 0.0646, loss_bbox: 0.3313, d0.loss_cls: 0.0847, d0.loss_bbox: 0.4162, d1.loss_cls: 0.0792, d1.loss_bbox: 0.3764, d2.loss_cls: 0.0727, d2.loss_bbox: 0.3489, d3.loss_cls: 0.0704, d3.loss_bbox: 0.3339, d4.loss_cls: 0.0667, d4.loss_bbox: 0.3315, loss: 2.5766, grad_norm: 10.6924
+2025-11-14 01:56:14,009 - mmdet - INFO - Epoch [1][850/3517]	lr: 1.000e-05, eta: 4 days, 5:58:43, time: 5.061, data_time: 0.562, memory: 17709, loss_cls: 0.0623, loss_bbox: 0.3314, d0.loss_cls: 0.0826, d0.loss_bbox: 0.4217, d1.loss_cls: 0.0768, d1.loss_bbox: 0.3794, d2.loss_cls: 0.0694, d2.loss_bbox: 0.3511, d3.loss_cls: 0.0674, d3.loss_bbox: 0.3355, d4.loss_cls: 0.0639, d4.loss_bbox: 0.3323, loss: 2.5739, grad_norm: 9.4406
+2025-11-14 02:00:34,151 - mmdet - INFO - Epoch [1][900/3517]	lr: 1.000e-05, eta: 4 days, 5:49:11, time: 5.203, data_time: 0.552, memory: 17709, loss_cls: 0.0651, loss_bbox: 0.3263, d0.loss_cls: 0.0869, d0.loss_bbox: 0.4097, d1.loss_cls: 0.0813, d1.loss_bbox: 0.3719, d2.loss_cls: 0.0734, d2.loss_bbox: 0.3417, d3.loss_cls: 0.0701, d3.loss_bbox: 0.3279, d4.loss_cls: 0.0668, d4.loss_bbox: 0.3259, loss: 2.5470, grad_norm: 9.7231
+2025-11-14 02:05:02,913 - mmdet - INFO - Epoch [1][950/3517]	lr: 1.000e-05, eta: 4 days, 5:50:37, time: 5.374, data_time: 0.552, memory: 17709, loss_cls: 0.0610, loss_bbox: 0.3312, d0.loss_cls: 0.0819, d0.loss_bbox: 0.4162, d1.loss_cls: 0.0762, d1.loss_bbox: 0.3750, d2.loss_cls: 0.0678, d2.loss_bbox: 0.3462, d3.loss_cls: 0.0654, d3.loss_bbox: 0.3319, d4.loss_cls: 0.0622, d4.loss_bbox: 0.3303, loss: 2.5453, grad_norm: 9.3328
+2025-11-14 02:09:14,735 - mmdet - INFO - Exp name: temporal_cmt_qtnet_poses_frames5_q300.py
+2025-11-14 02:09:14,736 - mmdet - INFO - Epoch [1][1000/3517]	lr: 1.000e-05, eta: 4 days, 5:31:56, time: 5.037, data_time: 0.566, memory: 17709, loss_cls: 0.0606, loss_bbox: 0.3232, d0.loss_cls: 0.0831, d0.loss_bbox: 0.4024, d1.loss_cls: 0.0766, d1.loss_bbox: 0.3645, d2.loss_cls: 0.0677, d2.loss_bbox: 0.3356, d3.loss_cls: 0.0648, d3.loss_bbox: 0.3239, d4.loss_cls: 0.0617, d4.loss_bbox: 0.3231, loss: 2.4872, grad_norm: 9.3827
+2025-11-14 02:13:41,137 - mmdet - INFO - Epoch [1][1050/3517]	lr: 1.000e-05, eta: 4 days, 5:30:41, time: 5.329, data_time: 0.577, memory: 17709, loss_cls: 0.0615, loss_bbox: 0.3343, d0.loss_cls: 0.0834, d0.loss_bbox: 0.4121, d1.loss_cls: 0.0773, d1.loss_bbox: 0.3763, d2.loss_cls: 0.0686, d2.loss_bbox: 0.3484, d3.loss_cls: 0.0661, d3.loss_bbox: 0.3337, d4.loss_cls: 0.0627, d4.loss_bbox: 0.3335, loss: 2.5579, grad_norm: 9.7969
+2025-11-14 02:18:11,683 - mmdet - INFO - Epoch [1][1100/3517]	lr: 1.000e-05, eta: 4 days, 5:33:24, time: 5.410, data_time: 0.532, memory: 17709, loss_cls: 0.0627, loss_bbox: 0.3228, d0.loss_cls: 0.0853, d0.loss_bbox: 0.3984, d1.loss_cls: 0.0785, d1.loss_bbox: 0.3627, d2.loss_cls: 0.0700, d2.loss_bbox: 0.3353, d3.loss_cls: 0.0670, d3.loss_bbox: 0.3220, d4.loss_cls: 0.0636, d4.loss_bbox: 0.3217, loss: 2.4901, grad_norm: 9.5292
+2025-11-14 02:22:37,302 - mmdet - INFO - Epoch [1][1150/3517]	lr: 1.000e-05, eta: 4 days, 5:30:40, time: 5.313, data_time: 0.542, memory: 17709, loss_cls: 0.0592, loss_bbox: 0.3434, d0.loss_cls: 0.0799, d0.loss_bbox: 0.4217, d1.loss_cls: 0.0740, d1.loss_bbox: 0.3821, d2.loss_cls: 0.0660, d2.loss_bbox: 0.3546, d3.loss_cls: 0.0631, d3.loss_bbox: 0.3421, d4.loss_cls: 0.0601, d4.loss_bbox: 0.3418, loss: 2.5882, grad_norm: 9.7079
+2025-11-14 02:26:59,728 - mmdet - INFO - Epoch [1][1200/3517]	lr: 1.000e-05, eta: 4 days, 5:24:37, time: 5.248, data_time: 0.576, memory: 17709, loss_cls: 0.0617, loss_bbox: 0.3399, d0.loss_cls: 0.0858, d0.loss_bbox: 0.4224, d1.loss_cls: 0.0784, d1.loss_bbox: 0.3854, d2.loss_cls: 0.0686, d2.loss_bbox: 0.3521, d3.loss_cls: 0.0657, d3.loss_bbox: 0.3391, d4.loss_cls: 0.0625, d4.loss_bbox: 0.3391, loss: 2.6007, grad_norm: 10.3390
+2025-11-14 02:31:14,623 - mmdet - INFO - Epoch [1][1250/3517]	lr: 1.000e-05, eta: 4 days, 5:11:52, time: 5.099, data_time: 0.539, memory: 17709, loss_cls: 0.0595, loss_bbox: 0.3303, d0.loss_cls: 0.0813, d0.loss_bbox: 0.4097, d1.loss_cls: 0.0755, d1.loss_bbox: 0.3720, d2.loss_cls: 0.0660, d2.loss_bbox: 0.3415, d3.loss_cls: 0.0622, d3.loss_bbox: 0.3306, d4.loss_cls: 0.0600, d4.loss_bbox: 0.3287, loss: 2.5174, grad_norm: 10.5975
+2025-11-14 02:35:43,491 - mmdet - INFO - Epoch [1][1300/3517]	lr: 1.000e-05, eta: 4 days, 5:12:03, time: 5.377, data_time: 0.555, memory: 17709, loss_cls: 0.0602, loss_bbox: 0.3316, d0.loss_cls: 0.0832, d0.loss_bbox: 0.4070, d1.loss_cls: 0.0771, d1.loss_bbox: 0.3682, d2.loss_cls: 0.0670, d2.loss_bbox: 0.3414, d3.loss_cls: 0.0634, d3.loss_bbox: 0.3302, d4.loss_cls: 0.0608, d4.loss_bbox: 0.3293, loss: 2.5194, grad_norm: 10.6609
+2025-11-14 02:40:02,004 - mmdet - INFO - Epoch [1][1350/3517]	lr: 1.000e-05, eta: 4 days, 5:03:08, time: 5.171, data_time: 0.497, memory: 17709, loss_cls: 0.0574, loss_bbox: 0.3294, d0.loss_cls: 0.0811, d0.loss_bbox: 0.4093, d1.loss_cls: 0.0744, d1.loss_bbox: 0.3696, d2.loss_cls: 0.0642, d2.loss_bbox: 0.3398, d3.loss_cls: 0.0602, d3.loss_bbox: 0.3272, d4.loss_cls: 0.0583, d4.loss_bbox: 0.3261, loss: 2.4969, grad_norm: 10.0651
+2025-11-14 02:44:27,563 - mmdet - INFO - Epoch [1][1400/3517]	lr: 1.000e-05, eta: 4 days, 5:00:20, time: 5.312, data_time: 0.563, memory: 17709, loss_cls: 0.0557, loss_bbox: 0.3247, d0.loss_cls: 0.0793, d0.loss_bbox: 0.4038, d1.loss_cls: 0.0722, d1.loss_bbox: 0.3672, d2.loss_cls: 0.0619, d2.loss_bbox: 0.3379, d3.loss_cls: 0.0587, d3.loss_bbox: 0.3243, d4.loss_cls: 0.0564, d4.loss_bbox: 0.3238, loss: 2.4659, grad_norm: 10.0512
+2025-11-14 02:48:43,406 - mmdet - INFO - Epoch [1][1450/3517]	lr: 1.000e-05, eta: 4 days, 4:49:41, time: 5.116, data_time: 0.557, memory: 17709, loss_cls: 0.0564, loss_bbox: 0.3291, d0.loss_cls: 0.0786, d0.loss_bbox: 0.4047, d1.loss_cls: 0.0728, d1.loss_bbox: 0.3671, d2.loss_cls: 0.0628, d2.loss_bbox: 0.3382, d3.loss_cls: 0.0592, d3.loss_bbox: 0.3282, d4.loss_cls: 0.0569, d4.loss_bbox: 0.3268, loss: 2.4807, grad_norm: 9.3467
+2025-11-14 02:53:12,777 - mmdet - INFO - Epoch [1][1500/3517]	lr: 1.000e-05, eta: 4 days, 4:49:50, time: 5.388, data_time: 0.560, memory: 17709, loss_cls: 0.0578, loss_bbox: 0.3199, d0.loss_cls: 0.0821, d0.loss_bbox: 0.3918, d1.loss_cls: 0.0751, d1.loss_bbox: 0.3583, d2.loss_cls: 0.0637, d2.loss_bbox: 0.3294, d3.loss_cls: 0.0602, d3.loss_bbox: 0.3185, d4.loss_cls: 0.0584, d4.loss_bbox: 0.3177, loss: 2.4329, grad_norm: 9.7199
+2025-11-14 02:57:36,106 - mmdet - INFO - Epoch [1][1550/3517]	lr: 1.000e-05, eta: 4 days, 4:45:11, time: 5.266, data_time: 0.588, memory: 17709, loss_cls: 0.0570, loss_bbox: 0.3299, d0.loss_cls: 0.0821, d0.loss_bbox: 0.4068, d1.loss_cls: 0.0744, d1.loss_bbox: 0.3676, d2.loss_cls: 0.0632, d2.loss_bbox: 0.3369, d3.loss_cls: 0.0594, d3.loss_bbox: 0.3283, d4.loss_cls: 0.0574, d4.loss_bbox: 0.3271, loss: 2.4901, grad_norm: 10.0490
+2025-11-14 03:01:50,320 - mmdet - INFO - Epoch [1][1600/3517]	lr: 1.000e-05, eta: 4 days, 4:34:01, time: 5.084, data_time: 0.546, memory: 17709, loss_cls: 0.0549, loss_bbox: 0.3294, d0.loss_cls: 0.0795, d0.loss_bbox: 0.4058, d1.loss_cls: 0.0719, d1.loss_bbox: 0.3695, d2.loss_cls: 0.0615, d2.loss_bbox: 0.3388, d3.loss_cls: 0.0571, d3.loss_bbox: 0.3295, d4.loss_cls: 0.0553, d4.loss_bbox: 0.3275, loss: 2.4806, grad_norm: 9.7080
+2025-11-14 03:06:18,224 - mmdet - INFO - Epoch [1][1650/3517]	lr: 1.000e-05, eta: 4 days, 4:32:50, time: 5.359, data_time: 0.548, memory: 17709, loss_cls: 0.0570, loss_bbox: 0.3298, d0.loss_cls: 0.0815, d0.loss_bbox: 0.4034, d1.loss_cls: 0.0741, d1.loss_bbox: 0.3679, d2.loss_cls: 0.0627, d2.loss_bbox: 0.3397, d3.loss_cls: 0.0592, d3.loss_bbox: 0.3281, d4.loss_cls: 0.0573, d4.loss_bbox: 0.3276, loss: 2.4883, grad_norm: 9.6625
+2025-11-14 03:10:48,436 - mmdet - INFO - Epoch [1][1700/3517]	lr: 1.000e-05, eta: 4 days, 4:32:58, time: 5.404, data_time: 0.551, memory: 17709, loss_cls: 0.0557, loss_bbox: 0.3306, d0.loss_cls: 0.0802, d0.loss_bbox: 0.4065, d1.loss_cls: 0.0734, d1.loss_bbox: 0.3678, d2.loss_cls: 0.0623, d2.loss_bbox: 0.3356, d3.loss_cls: 0.0581, d3.loss_bbox: 0.3278, d4.loss_cls: 0.0561, d4.loss_bbox: 0.3275, loss: 2.4816, grad_norm: 9.7824
+2025-11-14 03:15:05,642 - mmdet - INFO - Epoch [1][1750/3517]	lr: 1.000e-05, eta: 4 days, 4:24:20, time: 5.144, data_time: 0.582, memory: 17709, loss_cls: 0.0566, loss_bbox: 0.3244, d0.loss_cls: 0.0822, d0.loss_bbox: 0.4037, d1.loss_cls: 0.0749, d1.loss_bbox: 0.3636, d2.loss_cls: 0.0619, d2.loss_bbox: 0.3333, d3.loss_cls: 0.0585, d3.loss_bbox: 0.3240, d4.loss_cls: 0.0567, d4.loss_bbox: 0.3230, loss: 2.4628, grad_norm: 10.4861
+2025-11-14 03:19:38,212 - mmdet - INFO - Epoch [1][1800/3517]	lr: 1.000e-05, eta: 4 days, 4:25:43, time: 5.452, data_time: 0.599, memory: 17709, loss_cls: 0.0538, loss_bbox: 0.3238, d0.loss_cls: 0.0794, d0.loss_bbox: 0.3968, d1.loss_cls: 0.0717, d1.loss_bbox: 0.3632, d2.loss_cls: 0.0597, d2.loss_bbox: 0.3348, d3.loss_cls: 0.0563, d3.loss_bbox: 0.3222, d4.loss_cls: 0.0543, d4.loss_bbox: 0.3225, loss: 2.4386, grad_norm: 9.5266
+2025-11-14 03:23:55,426 - mmdet - INFO - Epoch [1][1850/3517]	lr: 1.000e-05, eta: 4 days, 4:17:13, time: 5.142, data_time: 0.555, memory: 17709, loss_cls: 0.0532, loss_bbox: 0.3204, d0.loss_cls: 0.0785, d0.loss_bbox: 0.3909, d1.loss_cls: 0.0705, d1.loss_bbox: 0.3559, d2.loss_cls: 0.0592, d2.loss_bbox: 0.3270, d3.loss_cls: 0.0552, d3.loss_bbox: 0.3174, d4.loss_cls: 0.0538, d4.loss_bbox: 0.3174, loss: 2.3992, grad_norm: 9.4388
+2025-11-14 03:28:22,476 - mmdet - INFO - Epoch [1][1900/3517]	lr: 1.000e-05, eta: 4 days, 4:14:57, time: 5.342, data_time: 0.546, memory: 17709, loss_cls: 0.0537, loss_bbox: 0.3293, d0.loss_cls: 0.0778, d0.loss_bbox: 0.4032, d1.loss_cls: 0.0706, d1.loss_bbox: 0.3677, d2.loss_cls: 0.0589, d2.loss_bbox: 0.3384, d3.loss_cls: 0.0556, d3.loss_bbox: 0.3289, d4.loss_cls: 0.0538, d4.loss_bbox: 0.3276, loss: 2.4654, grad_norm: 9.4592
+2025-11-14 03:32:40,372 - mmdet - INFO - Epoch [1][1950/3517]	lr: 1.000e-05, eta: 4 days, 4:07:11, time: 5.158, data_time: 0.549, memory: 17709, loss_cls: 0.0562, loss_bbox: 0.3328, d0.loss_cls: 0.0821, d0.loss_bbox: 0.4099, d1.loss_cls: 0.0742, d1.loss_bbox: 0.3710, d2.loss_cls: 0.0618, d2.loss_bbox: 0.3423, d3.loss_cls: 0.0581, d3.loss_bbox: 0.3312, d4.loss_cls: 0.0563, d4.loss_bbox: 0.3299, loss: 2.5060, grad_norm: 9.9435
+2025-11-14 03:37:05,574 - mmdet - INFO - Exp name: temporal_cmt_qtnet_poses_frames5_q300.py
+2025-11-14 03:37:05,575 - mmdet - INFO - Epoch [1][2000/3517]	lr: 1.000e-05, eta: 4 days, 4:03:45, time: 5.304, data_time: 0.527, memory: 17709, loss_cls: 0.0529, loss_bbox: 0.3239, d0.loss_cls: 0.0782, d0.loss_bbox: 0.3982, d1.loss_cls: 0.0707, d1.loss_bbox: 0.3605, d2.loss_cls: 0.0587, d2.loss_bbox: 0.3309, d3.loss_cls: 0.0548, d3.loss_bbox: 0.3213, d4.loss_cls: 0.0528, d4.loss_bbox: 0.3222, loss: 2.4253, grad_norm: 11.1918
+2025-11-14 03:41:22,983 - mmdet - INFO - Epoch [1][2050/3517]	lr: 1.000e-05, eta: 4 days, 3:55:57, time: 5.148, data_time: 0.523, memory: 17709, loss_cls: 0.0549, loss_bbox: 0.3285, d0.loss_cls: 0.0808, d0.loss_bbox: 0.4051, d1.loss_cls: 0.0728, d1.loss_bbox: 0.3682, d2.loss_cls: 0.0603, d2.loss_bbox: 0.3372, d3.loss_cls: 0.0563, d3.loss_bbox: 0.3269, d4.loss_cls: 0.0551, d4.loss_bbox: 0.3263, loss: 2.4724, grad_norm: 9.5581
+2025-11-14 03:45:57,172 - mmdet - INFO - Epoch [1][2100/3517]	lr: 1.000e-05, eta: 4 days, 3:57:22, time: 5.482, data_time: 0.495, memory: 17709, loss_cls: 0.0586, loss_bbox: 0.3347, d0.loss_cls: 0.0857, d0.loss_bbox: 0.4055, d1.loss_cls: 0.0766, d1.loss_bbox: 0.3731, d2.loss_cls: 0.0638, d2.loss_bbox: 0.3427, d3.loss_cls: 0.0603, d3.loss_bbox: 0.3320, d4.loss_cls: 0.0589, d4.loss_bbox: 0.3321, loss: 2.5239, grad_norm: 10.6269
+2025-11-14 03:50:13,876 - mmdet - INFO - Epoch [1][2150/3517]	lr: 1.000e-05, eta: 4 days, 3:49:19, time: 5.135, data_time: 0.515, memory: 17709, loss_cls: 0.0537, loss_bbox: 0.3297, d0.loss_cls: 0.0793, d0.loss_bbox: 0.4057, d1.loss_cls: 0.0712, d1.loss_bbox: 0.3682, d2.loss_cls: 0.0590, d2.loss_bbox: 0.3372, d3.loss_cls: 0.0557, d3.loss_bbox: 0.3262, d4.loss_cls: 0.0541, d4.loss_bbox: 0.3270, loss: 2.4671, grad_norm: 10.2444
+2025-11-14 03:54:42,233 - mmdet - INFO - Epoch [1][2200/3517]	lr: 1.000e-05, eta: 4 days, 3:47:26, time: 5.367, data_time: 0.544, memory: 17709, loss_cls: 0.0533, loss_bbox: 0.3244, d0.loss_cls: 0.0795, d0.loss_bbox: 0.3976, d1.loss_cls: 0.0713, d1.loss_bbox: 0.3635, d2.loss_cls: 0.0586, d2.loss_bbox: 0.3337, d3.loss_cls: 0.0551, d3.loss_bbox: 0.3228, d4.loss_cls: 0.0533, d4.loss_bbox: 0.3249, loss: 2.4379, grad_norm: 9.4906
+2025-11-14 03:59:00,723 - mmdet - INFO - Epoch [1][2250/3517]	lr: 1.000e-05, eta: 4 days, 3:40:28, time: 5.170, data_time: 0.538, memory: 17709, loss_cls: 0.0513, loss_bbox: 0.3217, d0.loss_cls: 0.0781, d0.loss_bbox: 0.3953, d1.loss_cls: 0.0700, d1.loss_bbox: 0.3602, d2.loss_cls: 0.0570, d2.loss_bbox: 0.3286, d3.loss_cls: 0.0532, d3.loss_bbox: 0.3195, d4.loss_cls: 0.0515, d4.loss_bbox: 0.3199, loss: 2.4063, grad_norm: 9.6220
+2025-11-14 04:03:27,674 - mmdet - INFO - Epoch [1][2300/3517]	lr: 1.000e-05, eta: 4 days, 3:37:46, time: 5.339, data_time: 0.544, memory: 17709, loss_cls: 0.0540, loss_bbox: 0.3320, d0.loss_cls: 0.0804, d0.loss_bbox: 0.4045, d1.loss_cls: 0.0721, d1.loss_bbox: 0.3694, d2.loss_cls: 0.0596, d2.loss_bbox: 0.3394, d3.loss_cls: 0.0555, d3.loss_bbox: 0.3300, d4.loss_cls: 0.0544, d4.loss_bbox: 0.3286, loss: 2.4798, grad_norm: 10.5067
+2025-11-14 04:07:45,449 - mmdet - INFO - Epoch [1][2350/3517]	lr: 1.000e-05, eta: 4 days, 3:30:34, time: 5.155, data_time: 0.571, memory: 17709, loss_cls: 0.0524, loss_bbox: 0.3232, d0.loss_cls: 0.0793, d0.loss_bbox: 0.3958, d1.loss_cls: 0.0705, d1.loss_bbox: 0.3634, d2.loss_cls: 0.0577, d2.loss_bbox: 0.3326, d3.loss_cls: 0.0540, d3.loss_bbox: 0.3224, d4.loss_cls: 0.0528, d4.loss_bbox: 0.3215, loss: 2.4256, grad_norm: 10.1275
+2025-11-14 04:12:05,961 - mmdet - INFO - Epoch [1][2400/3517]	lr: 1.000e-05, eta: 4 days, 3:24:49, time: 5.211, data_time: 0.527, memory: 17709, loss_cls: 0.0558, loss_bbox: 0.3256, d0.loss_cls: 0.0842, d0.loss_bbox: 0.3993, d1.loss_cls: 0.0756, d1.loss_bbox: 0.3681, d2.loss_cls: 0.0619, d2.loss_bbox: 0.3362, d3.loss_cls: 0.0575, d3.loss_bbox: 0.3242, d4.loss_cls: 0.0560, d4.loss_bbox: 0.3239, loss: 2.4684, grad_norm: 9.6023
+2025-11-14 04:16:30,535 - mmdet - INFO - Epoch [1][2450/3517]	lr: 1.000e-05, eta: 4 days, 3:20:56, time: 5.290, data_time: 0.509, memory: 17709, loss_cls: 0.0549, loss_bbox: 0.3366, d0.loss_cls: 0.0830, d0.loss_bbox: 0.4103, d1.loss_cls: 0.0741, d1.loss_bbox: 0.3749, d2.loss_cls: 0.0603, d2.loss_bbox: 0.3461, d3.loss_cls: 0.0566, d3.loss_bbox: 0.3353, d4.loss_cls: 0.0551, d4.loss_bbox: 0.3347, loss: 2.5219, grad_norm: 10.0944
+2025-11-14 04:20:51,647 - mmdet - INFO - Epoch [1][2500/3517]	lr: 1.000e-05, eta: 4 days, 3:15:30, time: 5.222, data_time: 0.515, memory: 17709, loss_cls: 0.0545, loss_bbox: 0.3287, d0.loss_cls: 0.0820, d0.loss_bbox: 0.4017, d1.loss_cls: 0.0733, d1.loss_bbox: 0.3680, d2.loss_cls: 0.0601, d2.loss_bbox: 0.3377, d3.loss_cls: 0.0560, d3.loss_bbox: 0.3265, d4.loss_cls: 0.0548, d4.loss_bbox: 0.3278, loss: 2.4711, grad_norm: 10.6303
+2025-11-14 04:25:11,969 - mmdet - INFO - Epoch [1][2550/3517]	lr: 1.000e-05, eta: 4 days, 3:09:48, time: 5.208, data_time: 0.557, memory: 17709, loss_cls: 0.0548, loss_bbox: 0.3343, d0.loss_cls: 0.0828, d0.loss_bbox: 0.4123, d1.loss_cls: 0.0744, d1.loss_bbox: 0.3764, d2.loss_cls: 0.0604, d2.loss_bbox: 0.3426, d3.loss_cls: 0.0562, d3.loss_bbox: 0.3321, d4.loss_cls: 0.0552, d4.loss_bbox: 0.3315, loss: 2.5130, grad_norm: 9.8925
+2025-11-14 04:29:41,809 - mmdet - INFO - Epoch [1][2600/3517]	lr: 1.000e-05, eta: 4 days, 3:08:15, time: 5.397, data_time: 0.563, memory: 17709, loss_cls: 0.0545, loss_bbox: 0.3335, d0.loss_cls: 0.0822, d0.loss_bbox: 0.4077, d1.loss_cls: 0.0741, d1.loss_bbox: 0.3714, d2.loss_cls: 0.0603, d2.loss_bbox: 0.3417, d3.loss_cls: 0.0558, d3.loss_bbox: 0.3297, d4.loss_cls: 0.0549, d4.loss_bbox: 0.3299, loss: 2.4956, grad_norm: 10.3194
+2025-11-14 04:34:01,992 - mmdet - INFO - Epoch [1][2650/3517]	lr: 1.000e-05, eta: 4 days, 3:02:28, time: 5.203, data_time: 0.554, memory: 17709, loss_cls: 0.0533, loss_bbox: 0.3272, d0.loss_cls: 0.0814, d0.loss_bbox: 0.4006, d1.loss_cls: 0.0729, d1.loss_bbox: 0.3668, d2.loss_cls: 0.0591, d2.loss_bbox: 0.3340, d3.loss_cls: 0.0544, d3.loss_bbox: 0.3251, d4.loss_cls: 0.0535, d4.loss_bbox: 0.3237, loss: 2.4520, grad_norm: 10.4134
+2025-11-14 04:38:31,349 - mmdet - INFO - Epoch [1][2700/3517]	lr: 1.000e-05, eta: 4 days, 3:00:35, time: 5.387, data_time: 0.569, memory: 17709, loss_cls: 0.0541, loss_bbox: 0.3228, d0.loss_cls: 0.0823, d0.loss_bbox: 0.3968, d1.loss_cls: 0.0737, d1.loss_bbox: 0.3633, d2.loss_cls: 0.0603, d2.loss_bbox: 0.3310, d3.loss_cls: 0.0550, d3.loss_bbox: 0.3226, d4.loss_cls: 0.0541, d4.loss_bbox: 0.3215, loss: 2.4373, grad_norm: 9.3786
+2025-11-14 04:42:45,604 - mmdet - INFO - Epoch [1][2750/3517]	lr: 1.000e-05, eta: 4 days, 2:52:24, time: 5.085, data_time: 0.569, memory: 17709, loss_cls: 0.0518, loss_bbox: 0.3328, d0.loss_cls: 0.0800, d0.loss_bbox: 0.4089, d1.loss_cls: 0.0710, d1.loss_bbox: 0.3720, d2.loss_cls: 0.0572, d2.loss_bbox: 0.3429, d3.loss_cls: 0.0532, d3.loss_bbox: 0.3320, d4.loss_cls: 0.0521, d4.loss_bbox: 0.3305, loss: 2.4844, grad_norm: 10.2051
+2025-11-14 04:47:13,263 - mmdet - INFO - Epoch [1][2800/3517]	lr: 1.000e-05, eta: 4 days, 2:49:45, time: 5.353, data_time: 0.566, memory: 17709, loss_cls: 0.0528, loss_bbox: 0.3250, d0.loss_cls: 0.0814, d0.loss_bbox: 0.4009, d1.loss_cls: 0.0733, d1.loss_bbox: 0.3662, d2.loss_cls: 0.0591, d2.loss_bbox: 0.3348, d3.loss_cls: 0.0542, d3.loss_bbox: 0.3245, d4.loss_cls: 0.0532, d4.loss_bbox: 0.3226, loss: 2.4481, grad_norm: 11.0538
+2025-11-14 04:51:33,678 - mmdet - INFO - Epoch [1][2850/3517]	lr: 1.000e-05, eta: 4 days, 2:44:12, time: 5.209, data_time: 0.519, memory: 17709, loss_cls: 0.0502, loss_bbox: 0.3297, d0.loss_cls: 0.0775, d0.loss_bbox: 0.4020, d1.loss_cls: 0.0689, d1.loss_bbox: 0.3708, d2.loss_cls: 0.0557, d2.loss_bbox: 0.3386, d3.loss_cls: 0.0516, d3.loss_bbox: 0.3285, d4.loss_cls: 0.0505, d4.loss_bbox: 0.3285, loss: 2.4523, grad_norm: 10.2137
+2025-11-14 04:56:05,971 - mmdet - INFO - Epoch [1][2900/3517]	lr: 1.000e-05, eta: 4 days, 2:43:18, time: 5.446, data_time: 0.516, memory: 17709, loss_cls: 0.0496, loss_bbox: 0.3241, d0.loss_cls: 0.0775, d0.loss_bbox: 0.3967, d1.loss_cls: 0.0687, d1.loss_bbox: 0.3650, d2.loss_cls: 0.0559, d2.loss_bbox: 0.3332, d3.loss_cls: 0.0512, d3.loss_bbox: 0.3242, d4.loss_cls: 0.0501, d4.loss_bbox: 0.3226, loss: 2.4186, grad_norm: 11.4386
+2025-11-14 05:00:30,615 - mmdet - INFO - Epoch [1][2950/3517]	lr: 1.000e-05, eta: 4 days, 2:39:20, time: 5.293, data_time: 0.477, memory: 17709, loss_cls: 0.0507, loss_bbox: 0.3177, d0.loss_cls: 0.0781, d0.loss_bbox: 0.3875, d1.loss_cls: 0.0693, d1.loss_bbox: 0.3562, d2.loss_cls: 0.0563, d2.loss_bbox: 0.3273, d3.loss_cls: 0.0518, d3.loss_bbox: 0.3188, d4.loss_cls: 0.0509, d4.loss_bbox: 0.3167, loss: 2.3812, grad_norm: 9.4573
+2025-11-14 05:04:52,776 - mmdet - INFO - Exp name: temporal_cmt_qtnet_poses_frames5_q300.py
+2025-11-14 05:04:52,777 - mmdet - INFO - Epoch [1][3000/3517]	lr: 1.000e-05, eta: 4 days, 2:34:25, time: 5.242, data_time: 0.516, memory: 17709, loss_cls: 0.0562, loss_bbox: 0.3269, d0.loss_cls: 0.0851, d0.loss_bbox: 0.4032, d1.loss_cls: 0.0765, d1.loss_bbox: 0.3684, d2.loss_cls: 0.0625, d2.loss_bbox: 0.3382, d3.loss_cls: 0.0575, d3.loss_bbox: 0.3286, d4.loss_cls: 0.0564, d4.loss_bbox: 0.3255, loss: 2.4848, grad_norm: 10.6175
+2025-11-14 05:09:14,373 - mmdet - INFO - Epoch [1][3050/3517]	lr: 1.000e-05, eta: 4 days, 2:29:21, time: 5.233, data_time: 0.556, memory: 17709, loss_cls: 0.0543, loss_bbox: 0.3224, d0.loss_cls: 0.0826, d0.loss_bbox: 0.3987, d1.loss_cls: 0.0740, d1.loss_bbox: 0.3630, d2.loss_cls: 0.0609, d2.loss_bbox: 0.3317, d3.loss_cls: 0.0556, d3.loss_bbox: 0.3225, d4.loss_cls: 0.0545, d4.loss_bbox: 0.3206, loss: 2.4409, grad_norm: 9.9219
+2025-11-14 05:13:35,552 - mmdet - INFO - Epoch [1][3100/3517]	lr: 1.000e-05, eta: 4 days, 2:24:08, time: 5.224, data_time: 0.487, memory: 17709, loss_cls: 0.0503, loss_bbox: 0.3199, d0.loss_cls: 0.0795, d0.loss_bbox: 0.3945, d1.loss_cls: 0.0700, d1.loss_bbox: 0.3622, d2.loss_cls: 0.0571, d2.loss_bbox: 0.3298, d3.loss_cls: 0.0517, d3.loss_bbox: 0.3207, d4.loss_cls: 0.0504, d4.loss_bbox: 0.3199, loss: 2.4061, grad_norm: 10.1039
+2025-11-14 05:18:10,251 - mmdet - INFO - Epoch [1][3150/3517]	lr: 1.000e-05, eta: 4 days, 2:23:45, time: 5.494, data_time: 0.532, memory: 17709, loss_cls: 0.0524, loss_bbox: 0.3220, d0.loss_cls: 0.0811, d0.loss_bbox: 0.3932, d1.loss_cls: 0.0722, d1.loss_bbox: 0.3597, d2.loss_cls: 0.0588, d2.loss_bbox: 0.3311, d3.loss_cls: 0.0541, d3.loss_bbox: 0.3219, d4.loss_cls: 0.0527, d4.loss_bbox: 0.3205, loss: 2.4198, grad_norm: 11.4976
+2025-11-14 05:22:24,377 - mmdet - INFO - Epoch [1][3200/3517]	lr: 1.000e-05, eta: 4 days, 2:16:03, time: 5.083, data_time: 0.585, memory: 17709, loss_cls: 0.0540, loss_bbox: 0.3226, d0.loss_cls: 0.0811, d0.loss_bbox: 0.4015, d1.loss_cls: 0.0728, d1.loss_bbox: 0.3664, d2.loss_cls: 0.0605, d2.loss_bbox: 0.3353, d3.loss_cls: 0.0561, d3.loss_bbox: 0.3235, d4.loss_cls: 0.0546, d4.loss_bbox: 0.3216, loss: 2.4501, grad_norm: 9.6190
+2025-11-14 05:26:43,332 - mmdet - INFO - Epoch [1][3250/3517]	lr: 1.000e-05, eta: 4 days, 2:10:06, time: 5.179, data_time: 0.522, memory: 17709, loss_cls: 0.0549, loss_bbox: 0.3203, d0.loss_cls: 0.0818, d0.loss_bbox: 0.3960, d1.loss_cls: 0.0744, d1.loss_bbox: 0.3609, d2.loss_cls: 0.0624, d2.loss_bbox: 0.3322, d3.loss_cls: 0.0575, d3.loss_bbox: 0.3214, d4.loss_cls: 0.0554, d4.loss_bbox: 0.3197, loss: 2.4369, grad_norm: 10.2920
+2025-11-14 05:31:09,050 - mmdet - INFO - Epoch [1][3300/3517]	lr: 1.000e-05, eta: 4 days, 2:06:30, time: 5.314, data_time: 0.576, memory: 17709, loss_cls: 0.0534, loss_bbox: 0.3252, d0.loss_cls: 0.0774, d0.loss_bbox: 0.3983, d1.loss_cls: 0.0722, d1.loss_bbox: 0.3646, d2.loss_cls: 0.0616, d2.loss_bbox: 0.3377, d3.loss_cls: 0.0569, d3.loss_bbox: 0.3290, d4.loss_cls: 0.0540, d4.loss_bbox: 0.3274, loss: 2.4577, grad_norm: 10.0948
+2025-11-14 05:35:30,664 - mmdet - INFO - Epoch [1][3350/3517]	lr: 1.000e-05, eta: 4 days, 2:01:31, time: 5.233, data_time: 0.549, memory: 17709, loss_cls: 0.0585, loss_bbox: 0.3271, d0.loss_cls: 0.0833, d0.loss_bbox: 0.3956, d1.loss_cls: 0.0782, d1.loss_bbox: 0.3640, d2.loss_cls: 0.0681, d2.loss_bbox: 0.3368, d3.loss_cls: 0.0620, d3.loss_bbox: 0.3315, d4.loss_cls: 0.0592, d4.loss_bbox: 0.3285, loss: 2.4928, grad_norm: 9.2315
+2025-11-14 05:39:57,592 - mmdet - INFO - Epoch [1][3400/3517]	lr: 1.000e-05, eta: 4 days, 1:58:16, time: 5.337, data_time: 0.549, memory: 17709, loss_cls: 0.0572, loss_bbox: 0.3255, d0.loss_cls: 0.0820, d0.loss_bbox: 0.3907, d1.loss_cls: 0.0774, d1.loss_bbox: 0.3594, d2.loss_cls: 0.0673, d2.loss_bbox: 0.3341, d3.loss_cls: 0.0609, d3.loss_bbox: 0.3315, d4.loss_cls: 0.0581, d4.loss_bbox: 0.3270, loss: 2.4712, grad_norm: 10.1761
+2025-11-14 05:44:17,445 - mmdet - INFO - Epoch [1][3450/3517]	lr: 1.000e-05, eta: 4 days, 1:52:44, time: 5.198, data_time: 0.521, memory: 17709, loss_cls: 0.0594, loss_bbox: 0.3284, d0.loss_cls: 0.0825, d0.loss_bbox: 0.3944, d1.loss_cls: 0.0783, d1.loss_bbox: 0.3571, d2.loss_cls: 0.0683, d2.loss_bbox: 0.3351, d3.loss_cls: 0.0623, d3.loss_bbox: 0.3334, d4.loss_cls: 0.0601, d4.loss_bbox: 0.3299, loss: 2.4891, grad_norm: 10.9809
+2025-11-14 05:48:41,939 - mmdet - INFO - Epoch [1][3500/3517]	lr: 1.000e-05, eta: 4 days, 1:48:42, time: 5.290, data_time: 0.566, memory: 17709, loss_cls: 0.0591, loss_bbox: 0.3355, d0.loss_cls: 0.0826, d0.loss_bbox: 0.3996, d1.loss_cls: 0.0775, d1.loss_bbox: 0.3637, d2.loss_cls: 0.0667, d2.loss_bbox: 0.3390, d3.loss_cls: 0.0617, d3.loss_bbox: 0.3423, d4.loss_cls: 0.0598, d4.loss_bbox: 0.3376, loss: 2.5249, grad_norm: 9.9238
+2025-11-14 05:49:58,056 - mmdet - INFO - Saving checkpoint at 1 epochs
+Traceback (most recent call last):
+  File "tools/train.py", line 305, in <module>
+    main()
+  File "tools/train.py", line 282, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 56, in train
+    self.call_hook('after_train_epoch')
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/base_runner.py", line 309, in call_hook
+    getattr(hook, fn_name)(self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/hooks/evaluation.py", line 267, in after_train_epoch
+    self._do_evaluate(runner)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/evaluation/eval_hooks.py", line 118, in _do_evaluate
+    results = multi_gpu_test(
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/mmcv_custom/utils/multi_gpu_test.py", line 38, in multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1008, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 969, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 110, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 62, in forward
+    return self.forward_test(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 316, in forward_test
+    return self.simple_test(reference[0], queries[0], pred_results[0], points[0], img_metas[0], img[0], **kwargs)
+TypeError: simple_test() got an unexpected keyword argument 'gt_bboxes_3d'
+Traceback (most recent call last):
+  File "tools/train.py", line 305, in <module>
+    main()
+  File "tools/train.py", line 282, in main
+    train_model(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 344, in train_model
+    train_detector(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/apis/train.py", line 319, in train_detector
+    runner.run(data_loaders, cfg.workflow)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 130, in run
+    epoch_runner(data_loaders[i], **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/epoch_based_runner.py", line 56, in train
+    self.call_hook('after_train_epoch')
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/base_runner.py", line 309, in call_hook
+    getattr(hook, fn_name)(self)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/hooks/evaluation.py", line 267, in after_train_epoch
+    self._do_evaluate(runner)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/evaluation/eval_hooks.py", line 118, in _do_evaluate
+    results = multi_gpu_test(
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/mmcv_custom/utils/multi_gpu_test.py", line 38, in multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1008, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 969, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 110, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 62, in forward
+    return self.forward_test(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 316, in forward_test
+    return self.simple_test(reference[0], queries[0], pred_results[0], points[0], img_metas[0], img[0], **kwargs)
+TypeError: simple_test() got an unexpected keyword argument 'gt_bboxes_3d'
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 1937934) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 20341) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 0.0013844966888427734 seconds
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1510.arc-ts.umich.edu_1937914_0' has failed to send a keep-alive heartbeat to the rendezvous '35976405' due to an error of type RendezvousTimeoutError.
+INFO:torch.distributed.elastic.agent.server.api:Done waiting for other agents. Elapsed: 8.510112285614014 seconds
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 0 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 1 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-11-14_05:50:16
+  host      : gl1510.arc-ts.umich.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1937934)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-11-14_05:50:24
+  host      : gl1515.arc-ts.umich.edu
+  rank      : 1 (local_rank: 0)
+  exitcode  : 1 (pid: 20341)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+[                                                  ] 0/6019, elapsed: 0s, ETA:srun: error: gl1510: task 0: Exited with exit code 1
+srun: error: gl1515: task 1: Exited with exit code 1

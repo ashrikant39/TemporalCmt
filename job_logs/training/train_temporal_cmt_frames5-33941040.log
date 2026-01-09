@@ -1,0 +1,9 @@
+CPUS: 4
+GPUS: 1
+NODES: 2
+Nodes List : gl[1518,1528]
+Job Nodes List: gl[1518,1528]
+Master node is gl1518
+RDZV_ENDPOINT=10.164.15.11
+scripts/prepare_nuscenes_updated.sh: line 58: -files: command not found
+srun: error: gl1528: task 1: Exited with exit code 127

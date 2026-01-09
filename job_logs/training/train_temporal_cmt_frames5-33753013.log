@@ -1,0 +1,11 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1505-1508]
+Job Nodes List: gl[1505-1508]
+Master node is gl1505
+RDZV_ENDPOINT=10.164.10.5
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** JOB 33753013 ON gl1505 CANCELLED AT 2025-10-05T11:27:01 ***
+srun: got SIGCONT
+srun: forcing job termination

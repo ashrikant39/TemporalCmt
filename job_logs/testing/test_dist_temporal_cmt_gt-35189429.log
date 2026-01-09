@@ -1,0 +1,641 @@
+CPUS: 4
+GPUS: 1
+NODES: 4
+Nodes List : gl[1503,1515,1523-1524]
+Job Nodes List: gl[1503,1515,1523-1524]
+Master node is gl1503
+RDZV_ENDPOINT=10.164.10.3
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/test.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 35189429
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.3
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_zcpa8kq2/35189429_8g9p1uf8
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/test.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 35189429
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.3
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_m7i3wase/35189429_y7gqepng
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/test.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 35189429
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.3
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_wvuqf_dj/35189429_7jkmnmb8
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.launcher.api:Starting elastic_operator with launch configs:
+  entrypoint       : tools/test.py
+  min_nodes        : 4
+  max_nodes        : 4
+  nproc_per_node   : 1
+  run_id           : 35189429
+  rdzv_backend     : c10d
+  rdzv_endpoint    : 10.164.10.3
+  rdzv_configs     : {'timeout': 900}
+  max_restarts     : 0
+  monitor_interval : 5
+  log_dir          : None
+  metrics_cfg      : {}
+
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:29400 (errno: 97 - Address family not supported by protocol).
+INFO:torch.distributed.elastic.agent.server.local_elastic_agent:log directory set to: /tmp/torchelastic_vxj7zzpa/35189429_n6t085yd
+INFO:torch.distributed.elastic.agent.server.api:[default] starting workers for entrypoint: python
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous'ing worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1503.arc-ts.umich.edu
+  master_port=48603
+  group_rank=0
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[0]
+  global_ranks=[0]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1503.arc-ts.umich.edu
+  master_port=48603
+  group_rank=1
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[1]
+  global_ranks=[1]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1503.arc-ts.umich.edu
+  master_port=48603
+  group_rank=3
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[3]
+  global_ranks=[3]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.agent.server.api:[default] Rendezvous complete for workers. Result:
+  restart_count=0
+  master_addr=gl1503.arc-ts.umich.edu
+  master_port=48603
+  group_rank=2
+  group_world_size=4
+  local_ranks=[0]
+  role_ranks=[2]
+  global_ranks=[2]
+  role_world_sizes=[4]
+  global_world_sizes=[4]
+
+INFO:torch.distributed.elastic.agent.server.api:[default] Starting worker group
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_zcpa8kq2/35189429_8g9p1uf8/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_wvuqf_dj/35189429_7jkmnmb8/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_vxj7zzpa/35189429_n6t085yd/attempt_0/0/error.json
+INFO:torch.distributed.elastic.multiprocessing:Setting worker0 reply file to: /tmp/torchelastic_m7i3wase/35189429_y7gqepng/attempt_0/0/error.json
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (2.2.3) or chardet (None)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+Parsed Args
+projects.mmdet3d_plugin
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Dist Params: {'backend': 'nccl'}
+[W socket.cpp:401] [c10d] The server socket cannot be initialized on [::]:48603 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+Parsed Args
+Parsed Args
+projects.mmdet3d_plugin
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+projects.mmdet3d_plugin
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Dist Params: {'backend': 'nccl'}
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Dist Params: {'backend': 'nccl'}
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+Parsed Args
+projects.mmdet3d_plugin
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:38: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/utils/setup_env.py:48: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Dist Params: {'backend': 'nccl'}
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+[W socket.cpp:558] [c10d] The client socket cannot be initialized to connect to [gl1503.arc-ts.umich.edu]:48603 (errno: 97 - Address family not supported by protocol).
+Total GPUS: 1
+Total GPUS: 1
+World Size: 4
+World Size: 4
+Total GPUS: 1
+World Size: 4
+Total GPUS: 1
+World Size: 4
+Test Params
+--------------------------------------------------
+{'samples_per_gpu': 8, 'workers_per_gpu': 4, 'dist': True, 'shuffle': False}
+--------------------------------------------------
+Test Params
+--------------------------------------------------
+{'samples_per_gpu': 8, 'workers_per_gpu': 4, 'dist': True, 'shuffle': False}
+--------------------------------------------------
+Test Params
+--------------------------------------------------
+{'samples_per_gpu': 8, 'workers_per_gpu': 4, 'dist': True, 'shuffle': False}
+--------------------------------------------------
+Test Params
+--------------------------------------------------
+{'samples_per_gpu': 8, 'workers_per_gpu': 4, 'dist': True, 'shuffle': False}
+--------------------------------------------------
+gl1503:3905957:3905957 [0] NCCL INFO Bootstrap : Using ib0:10.255.57.229<0>
+gl1503:3905957:3905957 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1503:3905957:3905957 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.57.229<0>
+gl1503:3905957:3905957 [0] NCCL INFO Using network IB
+NCCL version 2.10.3+cuda11.3
+gl1523:2366604:2366604 [0] NCCL INFO Bootstrap : Using ib0:10.255.58.94<0>
+gl1523:2366604:2366604 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1515:700906:700906 [0] NCCL INFO Bootstrap : Using ib0:10.255.57.241<0>
+gl1524:4162016:4162016 [0] NCCL INFO Bootstrap : Using ib0:10.255.58.95<0>
+gl1524:4162016:4162016 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1515:700906:700906 [0] NCCL INFO NET/Plugin : No plugin found (libnccl-net.so), using internal implementation
+gl1524:4162016:4162016 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.58.95<0>
+gl1524:4162016:4162016 [0] NCCL INFO Using network IB
+gl1523:2366604:2366604 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.58.94<0>
+gl1523:2366604:2366604 [0] NCCL INFO Using network IB
+gl1515:700906:700906 [0] NCCL INFO NET/IB : Using [0]mlx5_0:1/IB ; OOB ib0:10.255.57.241<0>
+gl1515:700906:700906 [0] NCCL INFO Using network IB
+gl1503:3905957:3906025 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+gl1503:3905957:3906025 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+gl1503:3905957:3906025 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+gl1515:700906:701088 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+gl1515:700906:701088 [0] NCCL INFO Setting affinity for GPU 0 to c800
+gl1503:3905957:3906025 [0] NCCL INFO Setting affinity for GPU 0 to 03
+gl1524:4162016:4162084 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+gl1524:4162016:4162084 [0] NCCL INFO Setting affinity for GPU 0 to 03
+gl1523:2366604:2366673 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+gl1524:4162016:4162084 [0] NCCL INFO Channel 00 : 2[3f000] -> 3[1b000] [receive] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 00 : 0[1d000] -> 1[21000] [receive] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 00 : 1[21000] -> 2[3f000] [receive] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 00 : 3[1b000] -> 0[1d000] [receive] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Channel 01 : 2[3f000] -> 3[1b000] [receive] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 01 : 0[1d000] -> 1[21000] [receive] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 01 : 1[21000] -> 2[3f000] [receive] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 01 : 3[1b000] -> 0[1d000] [receive] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Channel 00 : 3[1b000] -> 0[1d000] [send] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 00 : 1[21000] -> 2[3f000] [send] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 00 : 2[3f000] -> 3[1b000] [send] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 00 : 0[1d000] -> 1[21000] [send] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Channel 01 : 3[1b000] -> 0[1d000] [send] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 01 : 2[3f000] -> 3[1b000] [send] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 01 : 1[21000] -> 2[3f000] [send] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 01 : 0[1d000] -> 1[21000] [send] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Connected all rings
+gl1523:2366604:2366673 [0] NCCL INFO Connected all rings
+gl1503:3905957:3906025 [0] NCCL INFO Connected all rings
+gl1515:700906:701088 [0] NCCL INFO Connected all rings
+gl1524:4162016:4162084 [0] NCCL INFO Channel 01 : 1[21000] -> 3[1b000] [receive] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 00 : 0[1d000] -> 2[3f000] [receive] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 00 : 2[3f000] -> 0[1d000] [receive] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 01 : 3[1b000] -> 1[21000] [receive] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Channel 01 : 3[1b000] -> 1[21000] [send] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 00 : 2[3f000] -> 0[1d000] [send] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 00 : 0[1d000] -> 2[3f000] [send] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 01 : 1[21000] -> 3[1b000] [send] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 00 : 3[1b000] -> 2[3f000] [receive] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Channel 00 : 3[1b000] -> 2[3f000] [send] via NET/IB/0
+gl1503:3905957:3906025 [0] NCCL INFO Channel 01 : 1[21000] -> 0[1d000] [receive] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 00 : 2[3f000] -> 1[21000] [receive] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 00 : 2[3f000] -> 1[21000] [send] via NET/IB/0
+gl1515:700906:701088 [0] NCCL INFO Channel 01 : 2[3f000] -> 1[21000] [receive] via NET/IB/0
+gl1523:2366604:2366673 [0] NCCL INFO Channel 01 : 2[3f000] -> 1[21000] [send] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO Connected all trees
+gl1524:4162016:4162084 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1524:4162016:4162084 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1515:700906:701088 [0] NCCL INFO Channel 01 : 1[21000] -> 0[1d000] [send] via NET/IB/0
+gl1524:4162016:4162084 [0] NCCL INFO comm 0x1487c8003060 rank 3 nranks 4 cudaDev 0 busId 1b000 - Init COMPLETE
+gl1503:3905957:3906025 [0] NCCL INFO Connected all trees
+gl1503:3905957:3906025 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1503:3905957:3906025 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1503:3905957:3906025 [0] NCCL INFO comm 0x14f83c003060 rank 0 nranks 4 cudaDev 0 busId 1d000 - Init COMPLETE
+gl1503:3905957:3905957 [0] NCCL INFO Launch mode Parallel
+gl1523:2366604:2366673 [0] NCCL INFO Connected all trees
+gl1523:2366604:2366673 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1523:2366604:2366673 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1523:2366604:2366673 [0] NCCL INFO comm 0x14ed00003060 rank 2 nranks 4 cudaDev 0 busId 3f000 - Init COMPLETE
+gl1515:700906:701088 [0] NCCL INFO Connected all trees
+gl1515:700906:701088 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 8/8/512
+gl1515:700906:701088 [0] NCCL INFO 2 coll channels, 2 p2p channels, 1 p2p channels per peer
+gl1515:700906:701088 [0] NCCL INFO comm 0x14e70c003060 rank 1 nranks 4 cudaDev 0 busId 21000 - Init COMPLETE
+Checkpoint: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+load checkpoint from local path: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+Checkpoint: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+load checkpoint from local path: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+Checkpoint: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+load checkpoint from local path: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+Checkpoint: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+load checkpoint from local path: work_dir/train_full_model_temporal_q300_lr1e5_frames5_with_gt_only/best_pts_bbox_NuScenes/mAP_epoch_2.pth
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  bbox_index = indexs // self.num_classes
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:83: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.post_center_range = torch.tensor(
+[                                                  ] 0/6019, elapsed: 0s, ETA:[                              ] 1/6019, 0.0 task/s, elapsed: 45s, ETA: 268853s[                              ] 2/6019, 0.0 task/s, elapsed: 45s, ETA: 134404s[                               ] 3/6019, 0.1 task/s, elapsed: 45s, ETA: 89588s[                               ] 4/6019, 0.1 task/s, elapsed: 45s, ETA: 67180s[                               ] 5/6019, 0.1 task/s, elapsed: 45s, ETA: 53735s[                               ] 6/6019, 0.1 task/s, elapsed: 45s, ETA: 44772s[                               ] 7/6019, 0.2 task/s, elapsed: 45s, ETA: 38369s[                               ] 8/6019, 0.2 task/s, elapsed: 45s, ETA: 33568s[                               ] 9/6019, 0.2 task/s, elapsed: 45s, ETA: 29833s[                              ] 10/6019, 0.2 task/s, elapsed: 45s, ETA: 26845s[                              ] 11/6019, 0.2 task/s, elapsed: 45s, ETA: 24401s[                              ] 12/6019, 0.3 task/s, elapsed: 45s, ETA: 22364s[                              ] 13/6019, 0.3 task/s, elapsed: 45s, ETA: 20640s[                              ] 14/6019, 0.3 task/s, elapsed: 45s, ETA: 19163s[                              ] 15/6019, 0.3 task/s, elapsed: 45s, ETA: 17882s[                              ] 16/6019, 0.4 task/s, elapsed: 45s, ETA: 16762s[                              ] 17/6019, 0.4 task/s, elapsed: 45s, ETA: 15773s[                              ] 18/6019, 0.4 task/s, elapsed: 45s, ETA: 14894s[                              ] 19/6019, 0.4 task/s, elapsed: 45s, ETA: 14108s[                              ] 20/6019, 0.4 task/s, elapsed: 45s, ETA: 13400s[                              ] 21/6019, 0.5 task/s, elapsed: 45s, ETA: 12760s[                              ] 22/6019, 0.5 task/s, elapsed: 45s, ETA: 12178s[                              ] 23/6019, 0.5 task/s, elapsed: 45s, ETA: 11647s[                              ] 24/6019, 0.5 task/s, elapsed: 45s, ETA: 11160s[                              ] 25/6019, 0.6 tas/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  bbox_index = indexs // self.num_classes
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:83: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.post_center_range = torch.tensor(
+/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  bbox_index = indexs // self.num_classes
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:83: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.post_center_range = torch.tensor(
+k/s, elapsed: 45s, ETA: 10711s[                              ] 26/6019, 0.6 task/s, elapsed: 45s, ETA: 10298s[                              ] 27/6019, 0.6 task/s, elapsed: 45s, ETA:  9915s[                              ] 28/6019, 0.6 task/s, elapsed: 45s, ETA:  9559s[                              ] 29/6019, 0.6 task/s, elapsed: 45s, ETA:  9228s[                              ] 30/6019, 0.7 task/s, elapsed: 45s, ETA:  8919s[                              ] 31/6019, 0.7 task/s, elapsed: 45s, ETA:  8630s[                              ] 32/6019, 0.7 task/s, elapsed: 45s, ETA:  8359s[                              ] 33/6019, 0.7 task/s, elapsed: 50s, ETA:  9060s[                              ] 34/6019, 0.7 task/s, elapsed: 50s, ETA:  8792s[                              ] 35/6019, 0.7 task/s, elapsed: 50s, ETA:  8540s[                              ] 36/6019, 0.7 task/s, elapsed: 50s, ETA:  8301s[                              ] 37/6019, 0.7 task/s, elapsed: 50s, ETA:  8076s[                              ] 38/6019, 0.8 task/s, elapsed: 50s, ETA:  7862s[                              ] 39/6019, 0.8 task/s, elapsed: 50s, ETA:  7659s[                              ] 40/6019, 0.8 task/s, elapsed: 50s, ETA:  7466s[                              ] 41/6019, 0.8 task/s, elapsed: 50s, ETA:  7283s[                              ] 42/6019, 0.8 task/s, elapsed: 50s, ETA:  7108s[                              ] 43/6019, 0.9 task/s, elapsed: 50s, ETA:  6942s[                              ] 44/6019, 0.9 task/s, elapsed: 50s, ETA:  6783s[                              ] 45/6019, 0.9 task/s, elapsed: 50s, ETA:  6631s[                              ] 46/6019, 0.9 task/s, elapsed: 50s, ETA:  6486s[                              ] 47/6019, 0.9 task/s, elapsed: 50s, ETA:  6347s[                              ] 48/6019, 1.0 task/s, elapsed: 50s, ETA:  6213s[                              ] 49/6019, 1.0 task/s, elapsed: 50s, ETA:  6086s[                              ] 50/6019, 1.0 task/s, elapsed: 50s, ETA:  5963s[                              ] 51/6019, 1.0 task/s, elapsed: 50s, ETA:  5845s[                              ] 52/6019, 1.0 task/s, elapsed: 50s, ETA:  5732s[                              ] 53/6019, 1.1 task/s, elapsed: 50s, ETA:  5623s[                              ] 54/6019, 1.1 task/s, elapsed: 50s, ETA:  5518s[                              ] 55/6019, 1.1 task/s, elapsed: 50s, ETA:  5416s[                              ] 56/6019, 1.1 task/s, elapsed: 50s, ETA:  5319s[                              ] 57/6019, 1.1 task/s, elapsed: 50s, ETA:  5225s[                              ] 58/6019, 1.2 task/s, elapsed: 50s, ETA:  5134s[                              ] 59/6019, 1.2 task/s, elapsed: 50s, ETA:  5046s[                              ] 60/6019, 1.2 task/s, elapsed: 50s, ETA:  4961s[                              ] 61/6019, 1.2 task/s, elapsed: 50s, ETA:  4879s[                              ] 62/6019, 1.2 task/s, elapsed: 50s, ETA:  4799s[                              ] 63/6019, 1.3 task/s, elapsed: 50s, ETA:  4722s[/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py:478: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /opt/conda/conda-bld/pytorch_1656352465323/work/aten/src/ATen/native/TensorShape.cpp:2894.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/cmt_head.py:45: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
+  bbox_index = indexs // self.num_classes
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:83: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.post_center_range = torch.tensor(
+                              ] 64/6019, 1.3 task/s, elapsed: 50s, ETA:  4648s[                              ] 65/6019, 1.2 task/s, elapsed: 54s, ETA:  4942s[                              ] 66/6019, 1.2 task/s, elapsed: 54s, ETA:  4867s[                              ] 67/6019, 1.2 task/s, elapsed: 54s, ETA:  4793s[                              ] 68/6019, 1.3 task/s, elapsed: 54s, ETA:  4722s[                              ] 69/6019, 1.3 task/s, elapsed: 54s, ETA:  4653s[                              ] 70/6019, 1.3 task/s, elapsed: 54s, ETA:  4585s[                              ] 71/6019, 1.3 task/s, elapsed: 54s, ETA:  4520s[                              ] 72/6019, 1.3 task/s, elapsed: 54s, ETA:  4457s[                              ] 73/6019, 1.4 task/s, elapsed: 54s, ETA:  4395s[                              ] 74/6019, 1.4 task/s, elapsed: 54s, ETA:  4335s[                              ] 75/6019, 1.4 task/s, elapsed: 54s, ETA:  4276s[                              ] 76/6019, 1.4 task/s, elapsed: 54s, ETA:  4219s[                              ] 77/6019, 1.4 task/s, elapsed: 54s, ETA:  4164s[                              ] 78/6019, 1.4 task/s, elapsed: 54s, ETA:  4110s[                              ] 79/6019, 1.5 task/s, elapsed: 54s, ETA:  4057s[                              ] 80/6019, 1.5 task/s, elapsed: 54s, ETA:  4005s[                              ] 81/6019, 1.5 task/s, elapsed: 54s, ETA:  3955s[                              ] 82/6019, 1.5 task/s, elapsed: 54s, ETA:  3906s[                              ] 83/6019, 1.5 task/s, elapsed: 54s, ETA:  3859s[                              ] 84/6019, 1.6 task/s, elapsed: 54s, ETA:  3812s[                              ] 85/6019, 1.6 task/s, elapsed: 54s, ETA:  3767s[                              ] 86/6019, 1.6 task/s, elapsed: 54s, ETA:  3722s[                              ] 87/6019, 1.6 task/s, elapsed: 54s, ETA:  3679s[                              ] 88/6019, 1.6 task/s, elapsed: 54s, ETA:  3636s[                              ] 89/6019, 1.6 task/s, elapsed: 54s, ETA:  3595s[                              ] 90/6019, 1.7 task/s, elapsed: 54s, ETA:  3554s[                              ] 91/6019, 1.7 task/s, elapsed: 54s, ETA:  3515s[                              ] 92/6019, 1.7 task/s, elapsed: 54s, ETA:  3476s[                              ] 93/6019, 1.7 task/s, elapsed: 54s, ETA:  3438s[                              ] 94/6019, 1.7 task/s, elapsed: 54s, ETA:  3401s[                              ] 95/6019, 1.8 task/s, elapsed: 54s, ETA:  3365s[                              ] 96/6019, 1.8 task/s, elapsed: 54s, ETA:  3329s[                              ] 97/6019, 1.7 task/s, elapsed: 59s, ETA:  3586s[                              ] 98/6019, 1.7 task/s, elapsed: 59s, ETA:  3549s[                              ] 99/6019, 1.7 task/s, elapsed: 59s, ETA:  3512s[                             ] 100/6019, 1.7 task/s, elapsed: 59s, ETA:  3477s[                             ] 101/6019, 1.7 task/s, elapsed: 59s, ETA:  3442s[                             ] 102/6019, 1.7 task/s, elapsed: 59s, ETA:  3407s[                             ] 103/6019, 1.8 task/s, elapsed: 59s, ETA:  3374s[                             ] 104/6019, 1.8 task/s, elapsed: 59s, ETA:  3341s[                             ] 105/6019, 1.8 task/s, elapsed: 59s, ETA:  3308s[                             ] 106/6019, 1.8 task/s, elapsed: 59s, ETA:  3277s[                             ] 107/6019, 1.8 task/s, elapsed: 59s, ETA:  3245s[                             ] 108/6019, 1.8 task/s, elapsed: 59s, ETA:  3215s[                             ] 109/6019, 1.9 task/s, elapsed: 59s, ETA:  3185s[                             ] 110/6019, 1.9 task/s, elapsed: 59s, ETA:  3155s[                             ] 111/6019, 1.9 task/s, elapsed: 59s, ETA:  3126s[                             ] 112/6019, 1.9 task/s, elapsed: 59s, ETA:  3098s[                             ] 113/6019, 1.9 task/s, elapsed: 59s, ETA:  3070s[                             ] 114/6019, 1.9 task/s, elapsed: 59s, ETA:  3043s[                             ] 115/6019, 2.0 task/s, elapsed: 59s, ETA:  3016s[                             ] 116/6019, 2.0 task/s, elapsed: 59s, ETA:  2989s[                             ] 117/6019, 2.0 task/s, elapsed: 59s, ETA:  2963s[                             ] 118/6019, 2.0 task/s, elapsed: 59s, ETA:  2937s[                             ] 119/6019, 2.0 task/s, elapsed: 59s, ETA:  2912s[                             ] 120/6019, 2.0 task/s, elapsed: 59s, ETA:  2887s[                             ] 121/6019, 2.1 task/s, elapsed: 59s, ETA:  2863s[                             ] 122/6019, 2.1 task/s, elapsed: 59s, ETA:  2839s[                             ] 123/6019, 2.1 task/s, elapsed: 59s, ETA:  2816s[                             ] 124/6019, 2.1 task/s, elapsed: 59s, ETA:  2792s[                             ] 125/6019, 2.1 task/s, elapsed: 59s, ETA:  2770s[                             ] 126/6019, 2.1 task/s, elapsed: 59s, ETA:  2747s[                             ] 127/6019, 2.2 task/s, elapsed: 59s, ETA:  2725s[                             ] 128/6019, 2.2 task/s, elapsed: 59s, ETA:  2703s[                             ] 129/6019, 1.8 task/s, elapsed: 70s, ETA:  3200s[                             ] 130/6019, 1.9 task/s, elapsed: 70s, ETA:  3175s[                             ] 131/6019, 1.9 task/s, elapsed: 70s, ETA:  3150s[                             ] 132/6019, 1.9 task/s, elapsed: 70s, ETA:  3126s[                             ] 133/6019, 1.9 task/s, elapsed: 70s, ETA:  3102s[                             ] 134/6019, 1.9 task/s, elapsed: 70s, ETA:  3078s[                             ] 135/6019, 1.9 task/s, elapsed: 70s, ETA:  3055s[                             ] 136/6019, 1.9 task/s, elapsed: 70s, ETA:  3032s[                             ] 137/6019, 2.0 task/s, elapsed: 70s, ETA:  3009s[                             ] 138/6019, 2.0 task/s, elapsed: 70s, ETA:  2987s[                             ] 139/6019, 2.0 task/s, elapsed: 70s, ETA:  2965s[                             ] 140/6019, 2.0 task/s, elapsed: 70s, ETA:  2943s[                             ] 141/6019, 2.0 task/s, elapsed: 70s, ETA:  2922s[                             ] 142/6019, 2.0 task/s, elapsed: 70s, ETA:  2901s[                             ] 143/6019, 2.0 task/s, elapsed: 70s, ETA:  2880s[                             ] 144/6019, 2.1 task/s, elapsed: 70s, ETA:  2859s[                             ] 145/6019, 2.1 task/s, elapsed: 70s, ETA:  2839s[                             ] 146/6019, 2.1 task/s, elapsed: 70s, ETA:  2819s[                             ] 147/6019, 2.1 task/s, elapsed: 70s, ETA:  2800s[                             ] 148/6019, 2.1 task/s, elapsed: 70s, ETA:  2780s[                             ] 149/6019, 2.1 task/s, elapsed: 70s, ETA:  2761s[                             ] 150/6019, 2.1 task/s, elapsed: 70s, ETA:  2742s[                             ] 151/6019, 2.2 task/s, elapsed: 70s, ETA:  2724s[                             ] 152/6019, 2.2 task/s, elapsed: 70s, ETA:  2705s[                             ] 153/6019, 2.2 task/s, elapsed: 70s, ETA:  2687s[                             ] 154/6019, 2.2 task/s, elapsed: 70s, ETA:  2669s[                             ] 155/6019, 2.2 task/s, elapsed: 70s, ETA:  2652s[                             ] 156/6019, 2.2 task/s, elapsed: 70s, ETA:  2634s[                             ] 157/6019, 2.2 task/s, elapsed: 70s, ETA:  2617s[                             ] 158/6019, 2.3 task/s, elapsed: 70s, ETA:  2600s[                             ] 159/6019, 2.3 task/s, elapsed: 70s, ETA:  2583s[                             ] 160/6019, 2.3 task/s, elapsed: 70s, ETA:  2567s[                             ] 161/6019, 2.1 task/s, elapsed: 75s, ETA:  2730s[                             ] 162/6019, 2.2 task/s, elapsed: 75s, ETA:  2713s[                             ] 163/6019, 2.2 task/s, elapsed: 75s, ETA:  2696s[                             ] 164/6019, 2.2 task/s, elapsed: 75s, ETA:  2679s[                             ] 165/6019, 2.2 task/s, elapsed: 75s, ETA:  2662s[                             ] 166/6019, 2.2 task/s, elapsed: 75s, ETA:  2646s[                             ] 167/6019, 2.2 task/s, elapsed: 75s, ETA:  2629s[                             ] 168/6019, 2.2 task/s, elapsed: 75s, ETA:  2613s[                             ] 169/6019, 2.3 task/s, elapsed: 75s, ETA:  2597s[                             ] 170/6019, 2.3 task/s, elapsed: 75s, ETA:  2582s[                             ] 171/6019, 2.3 task/s, elapsed: 75s, ETA:  2566s[                             ] 172/6019, 2.3 task/s, elapsed: 75s, ETA:  2551s[                             ] 173/6019, 2.3 task/s, elapsed: 75s, ETA:  2536s[                             ] 174/6019, 2.3 task/s, elapsed: 75s, ETA:  2521s[                             ] 175/6019, 2.3 task/s, elapsed: 75s, ETA:  2506s[                             ] 176/6019, 2.3 task/s, elapsed: 75s, ETA:  2491s[                             ] 177/6019, 2.4 task/s, elapsed: 75s, ETA:  2477s[                             ] 178/6019, 2.4 task/s, elapsed: 75s, ETA:  2462s[                             ] 179/6019, 2.4 task/s, elapsed: 75s, ETA:  2448s[                             ] 180/6019, 2.4 task/s, elapsed: 75s, ETA:  2434s[                             ] 181/6019, 2.4 task/s, elapsed: 75s, ETA:  2420s[                             ] 182/6019, 2.4 task/s, elapsed: 75s, ETA:  2406s[                             ] 183/6019, 2.4 task/s, elapsed: 75s, ETA:  2393s[                             ] 184/6019, 2.5 task/s, elapsed: 75s, ETA:  2379s[                             ] 185/6019, 2.5 task/s, elapsed: 75s, ETA:  2366s[                             ] 186/6019, 2.5 task/s, elapsed: 75s, ETA:  2353s[                             ] 187/6019, 2.5 task/s, elapsed: 75s, ETA:  2340s[                             ] 188/6019, 2.5 task/s, elapsed: 75s, ETA:  2327s[                             ] 189/6019, 2.5 task/s, elapsed: 75s, ETA:  2315s[                             ] 190/6019, 2.5 task/s, elapsed: 75s, ETA:  2302s[                             ] 191/6019, 2.5 task/s, elapsed: 75s, ETA:  2290s[                             ] 192/6019, 2.6 task/s, elapsed: 75s, ETA:  2277s[                             ] 193/6019, 2.4 task/s, elapsed: 80s, ETA:  2416s[                             ] 194/6019, 2.4 task/s, elapsed: 80s, ETA:  2404s[                             ] 195/6019, 2.4 task/s, elapsed: 80s, ETA:  2391s[                             ] 196/6019, 2.4 task/s, elapsed: 80s, ETA:  2378s[                             ] 197/6019, 2.5 task/s, elapsed: 80s, ETA:  2366s[                             ] 198/6019, 2.5 task/s, elapsed: 80s, ETA:  2353s[                             ] 199/6019, 2.5 task/s, elapsed: 80s, ETA:  2341s[                             ] 200/6019, 2.5 task/s, elapsed: 80s, ETA:  2329s[                             ] 201/6019, 2.5 task/s, elapsed: 80s, ETA:  2317s[                             ] 202/6019, 2.5 task/s, elapsed: 80s, ETA:  2305s[                             ] 203/6019, 2.5 task/s, elapsed: 80s, ETA:  2294s[                             ] 204/6019, 2.5 task/s, elapsed: 80s, ETA:  2282s[                             ] 205/6019, 2.6 task/s, elapsed: 80s, ETA:  2270s[                             ] 206/6019, 2.6 task/s, elapsed: 80s, ETA:  2259s[                             ] 207/6019, 2.6 task/s, elapsed: 80s, ETA:  2248s[>                            ] 208/6019, 2.6 task/s, elapsed: 80s, ETA:  2236s[>                            ] 209/6019, 2.6 task/s, elapsed: 80s, ETA:  2225s[>                            ] 210/6019, 2.6 task/s, elapsed: 80s, ETA:  2214s[>                            ] 211/6019, 2.6 task/s, elapsed: 80s, ETA:  2204s[>                            ] 212/6019, 2.6 task/s, elapsed: 80s, ETA:  2193s[>                            ] 213/6019, 2.7 task/s, elapsed: 80s, ETA:  2182s[>                            ] 214/6019, 2.7 task/s, elapsed: 80s, ETA:  2172s[>                            ] 215/6019, 2.7 task/s, elapsed: 80s, ETA:  2161s[>                            ] 216/6019, 2.7 task/s, elapsed: 80s, ETA:  2151s[>                            ] 217/6019, 2.7 task/s, elapsed: 80s, ETA:  2140s[>                            ] 218/6019, 2.7 task/s, elapsed: 80s, ETA:  2130s[>                            ] 219/6019, 2.7 task/s, elapsed: 80s, ETA:  2120s[>                            ] 220/6019, 2.7 task/s, elapsed: 80s, ETA:  2110s[>                            ] 221/6019, 2.8 task/s, elapsed: 80s, ETA:  2100s[>                            ] 222/6019, 2.8 task/s, elapsed: 80s, ETA:  2090s[>                            ] 223/6019, 2.8 task/s, elapsed: 80s, ETA:  2081s[>                            ] 224/6019, 2.8 task/s, elapsed: 80s, ETA:  2071s[>                            ] 225/6019, 2.6 task/s, elapsed: 85s, ETA:  2197s[>                            ] 226/6019, 2.6 task/s, elapsed: 85s, ETA:  2187s[>                            ] 227/6019, 2.7 task/s, elapsed: 85s, ETA:  2177s[>                            ] 228/6019, 2.7 task/s, elapsed: 85s, ETA:  2167s[>                            ] 229/6019, 2.7 task/s, elapsed: 85s, ETA:  2157s[>                            ] 230/6019, 2.7 task/s, elapsed: 85s, ETA:  2148s[>                            ] 231/6019, 2.7 task/s, elapsed: 85s, ETA:  2138s[>                            ] 232/6019, 2.7 task/s, elapsed: 85s, ETA:  2128s[>                            ] 233/6019, 2.7 task/s, elapsed: 85s, ETA:  2119s[>                            ] 234/6019, 2.7 task/s, elapsed: 85s, ETA:  2110s[>                            ] 235/6019, 2.8 task/s, elapsed: 85s, ETA:  2100s[>                            ] 236/6019, 2.8 task/s, elapsed: 85s, ETA:  2091s[>                            ] 237/6019, 2.8 task/s, elapsed: 85s, ETA:  2082s[>                            ] 238/6019, 2.8 task/s, elapsed: 85s, ETA:  2073s[>                            ] 239/6019, 2.8 task/s, elapsed: 85s, ETA:  2064s[>                            ] 240/6019, 2.8 task/s, elapsed: 85s, ETA:  2055s[>                            ] 241/6019, 2.8 task/s, elapsed: 85s, ETA:  2046s[>                            ] 242/6019, 2.8 task/s, elapsed: 85s, ETA:  2037s[>                            ] 243/6019, 2.8 task/s, elapsed: 85s, ETA:  2028s[>                            ] 244/6019, 2.9 task/s, elapsed: 85s, ETA:  2020s[>                            ] 245/6019, 2.9 task/s, elapsed: 85s, ETA:  2011s[>                            ] 246/6019, 2.9 task/s, elapsed: 85s, ETA:  2002s[>                            ] 247/6019, 2.9 task/s, elapsed: 85s, ETA:  1994s[>                            ] 248/6019, 2.9 task/s, elapsed: 85s, ETA:  1986s[>                            ] 249/6019, 2.9 task/s, elapsed: 85s, ETA:  1977s[>                            ] 250/6019, 2.9 task/s, elapsed: 85s, ETA:  1969s[>                            ] 251/6019, 2.9 task/s, elapsed: 85s, ETA:  1961s[>                            ] 252/6019, 3.0 task/s, elapsed: 85s, ETA:  1953s[>                            ] 253/6019, 3.0 task/s, elapsed: 85s, ETA:  1945s[>                            ] 254/6019, 3.0 task/s, elapsed: 85s, ETA:  1937s[>                            ] 255/6019, 3.0 task/s, elapsed: 85s, ETA:  1929s[Traceback (most recent call last):
+  File "tools/test.py", line 324, in <module>
+    main()
+  File "tools/test.py", line 298, in main
+    outputs = multi_gpu_test(model, data_loader, args.tmpdir,
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/mmcv_custom/utils/multi_gpu_test.py", line 38, in multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1008, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 969, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 110, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 62, in forward
+    return self.forward_test(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 606, in forward_test
+    return self.simple_test(reference[0], queries[0], pred_results[0], points[0], img_metas[0], img[0], gt_bboxes_3d=gt_bboxes_3d, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 637, in simple_test
+    bbox_pts = self.simple_test_pts(reference, queries, pred_results, pts_feats, img_feats, img_metas, rescale=rescale, gt_bboxes_3d=gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 198, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 618, in simple_test_pts
+    outs, _, _ = self.pts_bbox_head(x, x_img, img_metas, [reference], [queries], [pred], gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2810, in forward
+    return multi_apply(self.forward_single, pts_feats, img_feats, img_metas, reference, queries, pred_results, gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/utils/misc.py", line 30, in multi_apply
+    return tuple(map(list, zip(*map_results)))
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2800, in forward_single
+    ret_dicts = self.get_ret_dicts(outs_dec, final_reference, mask_dict, added_noise)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2821, in get_ret_dicts
+    data = mmcv.load("mse_vals.pkl")
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/fileio/io.py", line 61, in load
+    obj = handler.load_from_fileobj(f, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/fileio/handlers/pickle_handler.py", line 12, in load_from_fileobj
+    return pickle.load(file, **kwargs)
+EOFError: Ran out of input
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 2366604) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+>                            ] 256/6019, 3.0 task/s, elapsed: 85s, ETA:  1921s[>                            ] 257/6019, 2.6 task/s, elapsed: 99s, ETA:  2222s[>                            ] 258/6019, 2.6 task/s, elapsed: 99s, ETA:  2213s[>                            ] 259/6019, 2.6 task/s, elapsed: 99s, ETA:  2205s[>                            ] 260/6019, 2.6 task/s, elapsed: 99s, ETA:  2196s[>                            ] 261/6019, 2.6 task/s, elapsed: 99s, ETA:  2187s[>                            ] 262/6019, 2.6 task/s, elapsed: 99s, ETA:  2178s[>                            ] 263/6019, 2.7 task/s, elapsed: 99s, ETA:  2169s[>                            ] 264/6019, 2.7 task/s, elapsed: 99s, ETA:  2161s[>                            ] 265/6019, 2.7 task/s, elapsed: 99s, ETA:  2152s[>                            ] 266/6019, 2.7 task/s, elapsed: 99s, ETA:  2144s[>                            ] 267/6019, 2.7 task/s, elapsed: 99s, ETA:  2136s[>                            ] 268/6019, 2.7 task/s, elapsed: 99s, ETA:  2127s[>                            ] 269/6019, 2.7 task/s, elapsed: 99s, ETA:  2119s[>                            ] 270/6019, 2.7 task/s, elapsed: 99s, ETA:  2111s[>                            ] 271/6019, 2.7 task/s, elapsed: 99s, ETA:  2103s[>                            ] 272/6019, 2.7 task/s, elapsed: 99s, ETA:  2095s[>                            ] 273/6019, 2.8 task/s, elapsed: 99s, ETA:  2087s[>                            ] 274/6019, 2.8 task/s, elapsed: 99s, ETA:  2079s[>                            ] 275/6019, 2.8 task/s, elapsed: 99s, ETA:  2071s[>                            ] 276/6019, 2.8 task/s, elapsed: 99s, ETA:  2063s[>                            ] 277/6019, 2.8 task/s, elapsed: 99s, ETA:  2055s[>                            ] 278/6019, 2.8 task/s, elapsed: 99s, ETA:  2047s[>                            ] 279/6019, 2.8 task/s, elapsed: 99s, ETA:  2040s[>                            ] 280/6019, 2.8 task/s, elapsed: 99s, ETA:  2032s[>                            ] 281/6019, 2.8 task/s, elapsed: 99s, ETA:  2024s[>                            ] 282/6019, 2.8 task/s, elapsed: 99s, ETA:  2017s[>                            ] 283/6019, 2.9 task/s, elapsed: 99s, ETA:  2009s[>                            ] 284/6019, 2.9 task/s, elapsed: 99s, ETA:  2002s[>                            ] 285/6019, 2.9 task/s, elapsed: 99s, ETA:  1995s[>                            ] 286/6019, 2.9 task/s, elapsed: 99s, ETA:  1987s[>                            ] 287/6019, 2.9 task/s, elapsed: 99s, ETA:  1980s[>                            ] 288/6019, 2.9 task/s, elapsed: 99s, ETA:  1973s[>                           ] 289/6019, 2.8 task/s, elapsed: 103s, ETA:  2050s[>                           ] 290/6019, 2.8 task/s, elapsed: 103s, ETA:  2042s[>                           ] 291/6019, 2.8 task/s, elapsed: 103s, ETA:  2035s[>                           ] 292/6019, 2.8 task/s, elapsed: 103s, ETA:  2028s[>                           ] 293/6019, 2.8 task/s, elapsed: 103s, ETA:  2021s[>                           ] 294/6019, 2.8 task/s, elapsed: 103s, ETA:  2013s[>                           ] 295/6019, 2.9 task/s, elapsed: 103s, ETA:  2006s[>                           ] 296/6019, 2.9 task/s, elapsed: 103s, ETA:  1999s[>                           ] 297/6019, 2.9 task/s, elapsed: 103s, ETA:  1992s[>                           ] 298/6019, 2.9 task/s, elapsed: 103s, ETA:  1985s[>                           ] 299/6019, 2.9 task/s, elapsed: 103s, ETA:  1978s[>                           ] 300/6019, 2.9 task/s, elapsed: 103s, ETA:  1971s[>                           ] 301/6019, 2.9 task/s, elapsed: 103s, ETA:  1964s[>                           ] 302/6019, 2.9 task/s, elapsed: 103s, ETA:  1957s[>                           ] 303/6019, 2.9 task/s, elapsed: 103s, ETA:  1950s[>                           ] 304/6019, 2.9 task/s, elapsed: 103s, ETA:  1944s[>                           ] 305/6019, 2.9 task/s, elapsed: 103s, ETA:  1937s[>                           ] 306/6019, 3.0 task/s, elapsed: 103s, ETA:  1930s[>                           ] 307/6019, 3.0 task/s, elapsed: 103s, ETA:  1924s[>                           ] 308/6019, 3.0 task/s, elapsed: 103s, ETA:  1917s[>                           ] 309/6019, 3.0 task/s, elapsed: 103s, ETA:  1911s[>                           ] 310/6019, 3.0 task/s, elapsed: 103s, ETA:  1904s[>                           ] 311/6019, 3.0 task/s, elapsed: 103s, ETA:  1898s[>                           ] 312/6019, 3.0 task/s, elapsed: 103s, ETA:  1891s[>                           ] 313/6019, 3.0 task/s, elapsed: 103s, ETA:  1885s[>                           ] 314/6019, 3.0 task/s, elapsed: 103s, ETA:  1878s[>                           ] 315/6019, 3.0 task/s, elapsed: 103s, ETA:  1872s[>                           ] 316/6019, 3.1 task/s, elapsed: 103s, ETA:  1866s[>                           ] 317/6019, 3.1 task/s, elapsed: 103s, ETA:  1860s[>                           ] 318/6019, 3.1 task/s, elapsed: 103s, ETA:  1854s[>                           ] 319/6019, 3.1 task/s, elapsed: 103s, ETA:  1847s[>                           ] 320/6019, 3.1 task/s, elapsed: 103s, ETA:  1841s[>                           ] 321/6019, 2.8 task/s, elapsed: 116s, ETA:  2063s[>                           ] 322/6019, 2.8 task/s, elapsed: 116s, ETA:  2056s[>                           ] 323/6019, 2.8 task/s, elapsed: 116s, ETA:  2050s[>                           ] 324/6019, 2.8 task/s, elapsed: 116s, ETA:  2043s[>                           ] 325/6019, 2.8 task/s, elapsed: 116s, ETA:  2036s[>                           ] 326/6019, 2.8 task/s, elapsed: 116s, ETA:  2030s[>                           ] 327/6019, 2.8 task/s, elapsed: 116s, ETA:  2023s[>                           ] 328/6019, 2.8 task/s, elapsed: 116s, ETA:  2017s[>                           ] 329/6019, 2.8 task/s, elapsed: 116s, ETA:  2010s[>                           ] 330/6019, 2.8 task/s, elapsed: 116s, ETA:  2004s[>                           ] 331/6019, 2.8 task/s, elapsed: 116s, ETA:  1997s[>                           ] 332/6019, 2.9 task/s, elapsed: 116s, ETA:  1991s[>                           ] 333/6019, 2.9 task/s, elapsed: 116s, ETA:  1985s[>                           ] 334/6019, 2.9 task/s, elapsed: 116s, ETA:  1978s[>                           ] 335/6019, 2.9 task/s, elapsed: 116s, ETA:  1972s[>                           ] 336/6019, 2.9 task/s, elapsed: 116s, ETA:  1966s[>                           ] 337/6019, 2.9 task/s, elapsed: 116s, ETA:  1960s[>                           ] 338/6019, 2.9 task/s, elapsed: 116s, ETA:  1954s[>                           ] 339/6019, 2.9 task/s, elapsed: 116s, ETA:  1947s[>                           ] 340/6019, 2.9 task/s, elapsed: 116s, ETA:  1941s[>                           ] 341/6019, 2.9 task/s, elapsed: 116s, ETA:  1935s[>                           ] 342/6019, 2.9 task/s, elapsed: 116s, ETA:  1929s[>                           ] 343/6019, 3.0 task/s, elapsed: 116s, ETA:  1923s[>                           ] 344/6019, 3.0 task/s, elapsed: 116s, ETA:  1917s[>                           ] 345/6019, 3.0 task/s, elapsed: 116s, ETA:  1912s[>                           ] 346/6019, 3.0 task/s, elapsed: 116s, ETA:  1906s[>                           ] 347/6019, 3.0 task/s, elapsed: 116s, ETA:  1900s[>                           ] 348/6019, 3.0 task/s, elapsed: 116s, ETA:  1894s[>                           ] 349/6019, 3.0 task/s, elapsed: 116s, ETA:  1888s[>                           ] 350/6019, 3.0 task/s, elapsed: 116s, ETA:  1883s[>                           ] 351/6019, 3.0 task/s, elapsed: 116s, ETA:  1877s[>                           ] 352/6019, 3.0 task/s, elapsed: 116s, ETA:  1871s[>                           ] 353/6019, 2.9 task/s, elapsed: 121s, ETA:  1937s[>                           ] 354/6019, 2.9 task/s, elapsed: 121s, ETA:  1932s[>                           ] 355/6019, 2.9 task/s, elapsed: 121s, ETA:  1926s[>                           ] 356/6019, 2.9 task/s, elapsed: 121s, ETA:  1920s[>                           ] 357/6019, 3.0 task/s, elapsed: 121s, ETA:  1914s[>                           ] 358/6019, 3.0 task/s, elapsed: 121s, ETA:  1909s[>                           ] 359/6019, 3.0 task/s, elapsed: 121s, ETA:  1903s[>                           ] 360/6019, 3.0 task/s, elapsed: 121s, ETA:  1897s[>                           ] 361/6019, 3.0 task/s, elapsed: 121s, ETA:  1892s[>                           ] 362/6019, 3.0 task/s, elapsed: 121s, ETA:  1886s[>                           ] 363/6019, 3.0 task/s, elapsed: 121s, ETA:  1881s[>                           ] 364/6019, 3.0 task/s, elapsed: 121s, ETA:  1875s[>                           ] 365/6019, 3.0 task/s, elapsed: 121s, ETA:  1870s[>                           ] 366/6019, 3.0 task/s, elapsed: 121s, ETA:  1864s[>                           ] 367/6019, 3.0 task/s, elapsed: 121s, ETA:  1859s[>                           ] 368/6019, 3.0 task/s, elapsed: 121s, ETA:  1854s[>                           ] 369/6019, 3.1 task/s, elapsed: 121s, ETA:  1848s[>                           ] 370/6019, 3.1 task/s, elapsed: 121s, ETA:  1843s[>                           ] 371/6019, 3.1 task/s, elapsed: 121s, ETA:  1838s[>                           ] 372/6019, 3.1 task/s, elapsed: 121s, ETA:  1832s[>                           ] 373/6019, 3.1 task/s, elapsed: 121s, ETA:  1827s[>                           ] 374/6019, 3.1 task/s, elapsed: 121s, ETA:  1822s[>                           ] 375/6019, 3.1 task/s, elapsed: 121s, ETA:  1817s[>                           ] 376/6019, 3.1 task/s, elapsed: 121s, ETA:  1812s[>                           ] 377/6019, 3.1 task/s, elapsed: 121s, ETA:  1806s[>                           ] 378/6019, 3.1 task/s, elapsed: 121s, ETA:  1801s[>                           ] 379/6019, 3.1 task/s, elapsed: 121s, ETA:  1796s[>                           ] 380/6019, 3.1 task/s, elapsed: 121s, ETA:  1791s[>                           ] 381/6019, 3.2 task/s, elapsed: 121s, ETA:  1786s[>                           ] 382/6019, 3.2 task/s, elapsed: 121s, ETA:  1781s[>                           ] 383/6019, 3.2 task/s, elapsed: 121s, ETA:  1776s[>                           ] 384/6019, 3.2 task/s, elapsed: 121s, ETA:  1771s[>                           ] 385/6019, 3.0 task/s, elapsed: 129s, ETA:  1882s[>                           ] 386/6019, 3.0 task/s, elapsed: 129s, ETA:  1877s[>                           ] 387/6019, 3.0 task/s, elapsed: 129s, ETA:  1872s[>                           ] 388/6019, 3.0 task/s, elapsed: 129s, ETA:  1867s[>                           ] 389/6019, 3.0 task/s, elapsed: 129s, ETA:  1862s[>                           ] 390/6019, 3.0 task/s, elapsed: 129s, ETA:  1857s[>                           ] 391/6019, 3.0 task/s, elapsed: 129s, ETA:  1852s[>                           ] 392/6019, 3.0 task/s, elapsed: 129s, ETA:  1846s[>                           ] 393/6019, 3.1 task/s, elapsed: 129s, ETA:  1841s[>                           ] 394/6019, 3.1 task/s, elapsed: 129s, ETA:  1836s[>                           ] 395/6019, 3.1 task/s, elapsed: 129s, ETA:  1831s[>                           ] 396/6019, 3.1 task/s, elapsed: 129s, ETA:  1827s[>                           ] 397/6019, 3.1 task/s, elapsed: 129s, ETA:  1822s[>                           ] 398/6019, 3.1 task/s, elapsed: 129s, ETA:  1817s[>                           ] 399/6019, 3.1 task/s, elapsed: 129s, ETA:  1812s[>                           ] 400/6019, 3.1 task/s, elapsed: 129s, ETA:  1807s[>                           ] 401/6019, 3.1 task/s, elapsed: 129s, ETA:  1802s[>                           ] 402/6019, 3.1 task/s, elapsed: 129s, ETA:  1797s[>                           ] 403/6019, 3.1 task/s, elapsed: 129s, ETA:  1793s[>                           ] 404/6019, 3.1 task/s, elapsed: 129s, ETA:  1788s[>                           ] 405/6019, 3.1 task/s, elapsed: 129s, ETA:  1783s[>                           ] 406/6019, 3.2 task/s, elapsed: 129s, ETA:  1778s[>                           ] 407/6019, 3.2 task/s, elapsed: 129s, ETA:  1774s[>                           ] 408/6019, 3.2 task/s, elapsed: 129s, ETA:  1769s[>                           ] 409/6019, 3.2 task/s, elapsed: 129s, ETA:  1764s[>                           ] 410/6019, 3.2 task/s, elapsed: 129s, ETA:  1760s[>                           ] 411/6019, 3.2 task/s, elapsed: 129s, ETA:  1755s[>                           ] 412/6019, 3.2 task/s, elapsed: 129s, ETA:  1751s[>                           ] 413/6019, 3.2 task/s, elapsed: 129s, ETA:  1746s[>                           ] 414/6019, 3.2 task/s, elapsed: 129s, ETA:  1742s[>                           ] 415/6019, 3.2 task/s, elapsed: 129s, ETA:  1737s[>                           ] 416/6019, 3.2 task/s, elapsed: 129s, ETA:  1733s[>                           ] 417/6019, 3.1 task/s, elapsed: 137s, ETA:  1836s[>                           ] 418/6019, 3.1 task/s, elapsed: 137s, ETA:  1831s[>                           ] 419/6019, 3.1 task/s, elapsed: 137s, ETA:  1827s[>                           ] 420/6019, 3.1 task/s, elapsed: 137s, ETA:  1822s[>                           ] 421/6019, 3.1 task/s, elapsed: 137s, ETA:  1817s[>                           ] 422/6019, 3.1 task/s, elapsed: 137s, ETA:  1813s[>                           ] 423/6019, 3.1 task/s, elapsed: 137s, ETA:  1808s[>                           ] 424/6019, 3.1 task/s, elapsed: 137s, ETA:  1803s[>                           ] 425/6019, 3.1 task/s, elapsed: 137s, ETA:  1799s[>                           ] 426/6019, 3.1 task/s, elapsed: 137s, ETA:  1794s[>                           ] 427/6019, 3.1 task/s, elapsed: 137s, ETA:  1790s[>                           ] 428/6019, 3.1 task/s, elapsed: 137s, ETA:  1785s[>                           ] 429/6019, 3.1 task/s, elapsed: 137s, ETA:  1781s[>>                          ] 430/6019, 3.1 task/s, elapsed: 137s, ETA:  1776s[>>                          ] 431/6019, 3.2 task/s, elapsed: 137s, ETA:  1772s[>>                          ] 432/6019, 3.2 task/s, elapsed: 137s, ETA:  1767s[>>                          ] 433/6019, 3.2 task/s, elapsed: 137s, ETA:  1763s[>>                          ] 434/6019, 3.2 task/s, elapsed: 137s, ETA:  1759s[>>                          ] 435/6019, 3.2 task/s, elapsed: 137s, ETA:  1754s[>>                          ] 436/6019, 3.2 task/s, elapsed: 137s, ETA:  1750s[>>                          ] 437/6019, 3.2 task/s, elapsed: 137s, ETA:  1746s[>>                          ] 438/6019, 3.2 task/s, elapsed: 137s, ETA:  1741s[>>                          ] 439/6019, 3.2 task/s, elapsed: 137s, ETA:  1737s[>>                          ] 440/6019, 3.2 task/s, elapsed: 137s, ETA:  1733s[>>                          ] 441/6019, 3.2 task/s, elapsed: 137s, ETA:  1729s[>>                          ] 442/6019, 3.2 task/s, elapsed: 137s, ETA:  1724s[>>                          ] 443/6019, 3.2 task/s, elapsed: 137s, ETA:  1720s[>>                          ] 444/6019, 3.2 task/s, elapsed: 137s, ETA:  1716s[>>                          ] 445/6019, 3.3 task/s, elapsed: 137s, ETA:  1712s[>>                          ] 446/6019, 3.3 task/s, elapsed: 137s, ETA:  1708s[>>                          ] 447/6019, 3.3 task/s, elapsed: 137s, ETA:  1704s[/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:2822: UserWarning: Using a target size (torch.Size([7, 300, 2])) that is different to the input size (torch.Size([8, 300, 2])). This will likely lead to incorrect results due to broadcasting. Please ensure they have the same size.
+  mse_mean = F.mse_loss(outs['center'][-1][:, 600:, :], noise[:,:, :2]).detach().cpu().numpy()
+/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py:2822: UserWarning: Using a target size (torch.Size([7, 300, 2])) that is different to the input size (torch.Size([8, 300, 2])). This will likely lead to incorrect results due to broadcasting. Please ensure they have the same size.
+  mse_mean = F.mse_loss(outs['center'][-1][:, 600:, :], noise[:,:, :2]).detach().cpu().numpy()
+Traceback (most recent call last):
+  File "tools/test.py", line 324, in <module>
+    main()
+  File "tools/test.py", line 298, in main
+    outputs = multi_gpu_test(model, data_loader, args.tmpdir,
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/mmcv_custom/utils/multi_gpu_test.py", line 38, in multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1008, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 969, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 110, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 62, in forward
+    return self.forward_test(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 606, in forward_test
+    return self.simple_test(reference[0], queries[0], pred_results[0], points[0], img_metas[0], img[0], gt_bboxes_3d=gt_bboxes_3d, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 637, in simple_test
+    bbox_pts = self.simple_test_pts(reference, queries, pred_results, pts_feats, img_feats, img_metas, rescale=rescale, gt_bboxes_3d=gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 198, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 618, in simple_test_pts
+    outs, _, _ = self.pts_bbox_head(x, x_img, img_metas, [reference], [queries], [pred], gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2810, in forward
+    return multi_apply(self.forward_single, pts_feats, img_feats, img_metas, reference, queries, pred_results, gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/utils/misc.py", line 30, in multi_apply
+    return tuple(map(list, zip(*map_results)))
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2800, in forward_single
+    ret_dicts = self.get_ret_dicts(outs_dec, final_reference, mask_dict, added_noise)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2822, in get_ret_dicts
+    mse_mean = F.mse_loss(outs['center'][-1][:, 600:, :], noise[:,:, :2]).detach().cpu().numpy()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/functional.py", line 3279, in mse_loss
+    expanded_input, expanded_target = torch.broadcast_tensors(input, target)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py", line 73, in broadcast_tensors
+    return _VF.broadcast_tensors(tensors)  # type: ignore[attr-defined]
+RuntimeError: The size of tensor a (8) must match the size of tensor b (7) at non-singleton dimension 0
+Traceback (most recent call last):
+  File "tools/test.py", line 324, in <module>
+    main()
+  File "tools/test.py", line 298, in main
+    outputs = multi_gpu_test(model, data_loader, args.tmpdir,
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/mmcv_custom/utils/multi_gpu_test.py", line 38, in multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1008, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 969, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 110, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet3d/models/detectors/base.py", line 62, in forward
+    return self.forward_test(**kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 606, in forward_test
+    return self.simple_test(reference[0], queries[0], pred_results[0], points[0], img_metas[0], img[0], gt_bboxes_3d=gt_bboxes_3d, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 637, in simple_test
+    bbox_pts = self.simple_test_pts(reference, queries, pred_results, pts_feats, img_feats, img_metas, rescale=rescale, gt_bboxes_3d=gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmcv/runner/fp16_utils.py", line 198, in new_func
+    return old_func(*args, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/detectors/temporal_cmt.py", line 618, in simple_test_pts
+    outs, _, _ = self.pts_bbox_head(x, x_img, img_metas, [reference], [queries], [pred], gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2810, in forward
+    return multi_apply(self.forward_single, pts_feats, img_feats, img_metas, reference, queries, pred_results, gt_bboxes_3d)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/mmdet/core/utils/misc.py", line 30, in multi_apply
+    return tuple(map(list, zip(*map_results)))
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2800, in forward_single
+    ret_dicts = self.get_ret_dicts(outs_dec, final_reference, mask_dict, added_noise)
+  File "/home/ashri/TemporalCmt/projects/mmdet3d_plugin/models/dense_heads/temporal_cmt_head.py", line 2822, in get_ret_dicts
+    mse_mean = F.mse_loss(outs['center'][-1][:, 600:, :], noise[:,:, :2]).detach().cpu().numpy()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/nn/functional.py", line 3279, in mse_loss
+    expanded_input, expanded_target = torch.broadcast_tensors(input, target)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/functional.py", line 73, in broadcast_tensors
+    return _VF.broadcast_tensors(tensors)  # type: ignore[attr-defined]
+RuntimeError: The size of tensor a (8) must match the size of tensor b (7) at non-singleton dimension 0
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 3905957) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 700906) of binary: /home/ashri/.conda/envs/cmt/bin/python
+INFO:torch.distributed.elastic.agent.server.api:Local worker group finished (FAILED). Waiting 300 seconds for other agents to finish
+ERROR:torch.distributed.elastic.agent.server.api:Error waiting on exit barrier. Elapsed: 307.6864194869995 seconds
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 906, in _exit_barrier
+    store_util.barrier(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 78, in barrier
+    synchronize(store, data, rank, world_size, key_prefix, barrier_timeout)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 64, in synchronize
+    agent_data = get_all(store, rank, key_prefix, world_size)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 34, in get_all
+    data = store.get(f"{prefix}{idx}")
+RuntimeError: Socket Timeout
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 0 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-11-01_12:35:27
+  host      : gl1503.arc-ts.umich.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3905957)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+ERROR:torch.distributed.elastic.agent.server.api:Error waiting on exit barrier. Elapsed: 302.72472500801086 seconds
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 906, in _exit_barrier
+    store_util.barrier(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 78, in barrier
+    synchronize(store, data, rank, world_size, key_prefix, barrier_timeout)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 64, in synchronize
+    agent_data = get_all(store, rank, key_prefix, world_size)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 34, in get_all
+    data = store.get(f"{prefix}{idx}")
+RuntimeError: Connection reset by peer
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1515.arc-ts.umich.edu_700867_0' has failed to send a keep-alive heartbeat to the rendezvous '35189429' due to an error of type RendezvousConnectionError.
+ERROR:torch.distributed.elastic.agent.server.api:Error waiting on exit barrier. Elapsed: 377.8069944381714 seconds
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 906, in _exit_barrier
+    store_util.barrier(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 78, in barrier
+    synchronize(store, data, rank, world_size, key_prefix, barrier_timeout)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 64, in synchronize
+    agent_data = get_all(store, rank, key_prefix, world_size)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/utils/store.py", line 34, in get_all
+    data = store.get(f"{prefix}{idx}")
+RuntimeError: Connection reset by peer
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1523.arc-ts.umich.edu_2366577_0' has failed to send a keep-alive heartbeat to the rendezvous '35189429' due to an error of type RendezvousConnectionError.
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1515.arc-ts.umich.edu_700867_0' has failed to shutdown the rendezvous '35189429' due to an error of type RendezvousConnectionError.
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 1 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-11-01_12:35:32
+  host      : gl1515.arc-ts.umich.edu
+  rank      : 1 (local_rank: 0)
+  exitcode  : 1 (pid: 700906)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1523.arc-ts.umich.edu_2366577_0' has failed to shutdown the rendezvous '35189429' due to an error of type RendezvousConnectionError.
+INFO:torch.distributed.elastic.multiprocessing.errors:local_rank 2 FAILED with no error file. Decorate your entrypoint fn with @record for traceback info. See: https://pytorch.org/docs/stable/elastic/errors.html
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 245, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-11-01_12:34:17
+  host      : gl1523.arc-ts.umich.edu
+  rank      : 2 (local_rank: 0)
+  exitcode  : 1 (pid: 2366604)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+>>                          ] 448/6019, 3.3 task/s, elapsed: 137s, ETA:  1699ssrun: error: gl1503: task 0: Exited with exit code 1
+srun: error: gl1523: task 2: Exited with exit code 1
+srun: error: gl1515: task 1: Exited with exit code 1
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1524.arc-ts.umich.edu_4161989_0' has failed to send a keep-alive heartbeat to the rendezvous '35189429' due to an error of type RendezvousConnectionError.
+WARNING:torch.distributed.elastic.multiprocessing.api:Sending process 4162016 closing signal SIGTERM
+WARNING:torch.distributed.elastic.rendezvous.dynamic_rendezvous:The node 'gl1524.arc-ts.umich.edu_4161989_0' has failed to shutdown the rendezvous '35189429' due to an error of type RendezvousConnectionError.
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/rendezvous/c10d_rendezvous_backend.py", line 113, in _call_store
+    return getattr(self._store, store_op)(*args, **kwargs)
+RuntimeError: Broken pipe
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ashri/.conda/envs/cmt/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==1.12.0', 'console_scripts', 'torchrun')())
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 761, in main
+    run(args)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/run.py", line 752, in run
+    elastic_launch(
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 236, in launch_agent
+    result = agent.run()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/metrics/api.py", line 125, in wrapper
+    result = f(*args, **kwargs)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 709, in run
+    result = self._invoke_run(role)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 881, in _invoke_run
+    num_nodes_waiting = rdzv_handler.num_nodes_waiting()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/rendezvous/dynamic_rendezvous.py", line 1079, in num_nodes_waiting
+    self._state_holder.sync()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/rendezvous/dynamic_rendezvous.py", line 408, in sync
+    get_response = self._backend.get_state()
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/rendezvous/c10d_rendezvous_backend.py", line 73, in get_state
+    base64_state: bytes = self._call_store("get", self._key)
+  File "/home/ashri/.conda/envs/cmt/lib/python3.8/site-packages/torch/distributed/elastic/rendezvous/c10d_rendezvous_backend.py", line 115, in _call_store
+    raise RendezvousConnectionError(
+torch.distributed.elastic.rendezvous.api.RendezvousConnectionError: The connection to the C10d store has failed. See inner exception for details.
+srun: error: gl1524: task 3: Exited with exit code 1

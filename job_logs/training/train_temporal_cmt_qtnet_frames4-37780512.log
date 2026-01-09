@@ -1,0 +1,9 @@
+CPUS: 4
+GPUS: 1
+NODES: 2
+Nodes List : gl[1524,1527]
+Job Nodes List: gl[1524,1527]
+Master node is gl1524
+RDZV_ENDPOINT=10.164.10.123
+mkdir: cannot create directory ‘/tmpssd’: Permission denied
+srun: error: gl1527: task 1: Exited with exit code 1
